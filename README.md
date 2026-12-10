@@ -12,6 +12,7 @@ Interactive, hands-on courses for the software the Jamieson group uses on **Wood
 | **Python for Chemists (part 1)** | You want to script and automate your work: environments, the basics, files, FASTA and CSV, tables and plots. Runs on Woody. Part 2 (RDKit, batch automation) is planned. | 13 |
 | **AlphaFold3 on Woody** | You need to predict a structure or a protein-ligand complex. | 21 |
 | **Boltz-2 on Woody** | You want a second predictor, or binding-affinity prediction. | 16 |
+| **Claude Science** | You want to set up Claude Science (Anthropic's research tools in Claude) and learn habits for trustworthy results. A short quick start. | 6 |
 
 Using Woody covers connecting, the terminal, files and storage, environments, tmux and shared-machine etiquette. Python for Chemists teaches the Python needed for the rest, with real drugs and proteins, and ends by turning a FASTA file into a folder of AlphaFold3 input files. The AlphaFold3 and Boltz-2 courses cover setting up a run, every parameter and how to tune it per experiment, and reading the results. They include interactive tools: an input builder, a parameter explorer, a command builder, a confidence-score trainer using real FFA4 outputs, and a triage game.
 
@@ -103,6 +104,7 @@ The self-test loads every lesson of every course in headless Firefox, checks for
 - The ChimeraX and PyMOL commands in the AlphaFold3 viewing lesson were checked against the real output files but not run in the viewers.
 - Boltz-2 is installed in a personal scratch folder on Woody. It has not been tested from a second account, and `/scratch` is not backed up.
 - The courses have not yet had a cold read-through by a real newcomer.
+- The Claude Science course was written from Anthropic's documentation on 2026-12-10, not from a walk-through in a real account. Claude Science is in beta, so its menu names may change. Connecting Woody to it as remote compute has not been tried or agreed.
 
 ## Maintenance
 

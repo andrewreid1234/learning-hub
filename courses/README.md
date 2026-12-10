@@ -12,6 +12,7 @@ The content of the Learning Hub. Each course is a plain JavaScript file that reg
 | `alphafold3-widgets.js` | The interactive tools used by the AlphaFold3 course: `jsonbuilder` (input JSON builder), `paramref` (parameter explorer, reused by other courses through `Hub.paramSets`), `cmdbuilder` (command builder with per-experiment recipes), `scorecalc` (ranking-score calculator), `resulttrainer` (results trainer) and `triage` (triage game), and `samplesdemo` (what more diffusion samples do, using real scores). |
 | `boltz.js` | **Boltz-2 on Woody** (16 lessons, 7 modules). Includes MSA handling, affinity prediction, cyclic peptides and constraints. |
 | `boltz-widgets.js` | The Boltz-2 tools: `boltzyaml` (YAML builder), `boltzcmd` (command and parameter builder) and `boltzscore` (confidence-score calculator). |
+| `claude-science.js` | **Claude Science** (6 lessons, 2 modules). A short quick start for Claude Science in Claude (claude.ai/science): turning it on, a first session, habits for checking results, data and compute. Written from the official docs on 2026-12-10; re-check menu names against them, as the product is in beta. |
 | `real-examples.js` | **Generated file. Do not edit by hand.** Real AlphaFold3 confidence data (PAE and per-residue pLDDT) for the FFA4 monomer and FFA4 with TUG-891, used by the results trainer. Produced by `../tools/extract_examples.py`. |
 
 ## Load order
