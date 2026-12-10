@@ -31,7 +31,7 @@ function tick() { return new Promise(function (r) { setTimeout(r, 30); }); }
     if (/Widget error|Missing widget/.test(m.textContent)) R.errors.push('widget problem in ' + ids[i] + ': ' + m.textContent.match(/(Widget error|Missing widget)[^\n]{0,80}/)[0]);
     if (!m.querySelector('h1')) R.errors.push('no h1 ' + ids[i]);
   }
-  ok('lessons rendered', R.lessons >= 71, R.lessons);
+  ok('lessons rendered', R.lessons >= 84, R.lessons);
 
   // JSON builder presets
   location.hash = '#/alphafold3/ubiquitin'; await tick();
