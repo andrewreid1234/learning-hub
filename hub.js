@@ -117,17 +117,20 @@
     quiz: function (b, ctx) {
       var card = el('div', { class: 'card quiz' }, '<h4>Check yourself</h4><div>' + b.q + '</div>');
       var why = el('div', { class: 'why' }); why.hidden = true;
-      var btns = [];
+      var btns = [], k = ctx.cid + '/' + ctx.lid + '/' + b.q;
+      function show(i) {
+        btns.forEach(function (x, j) { x.disabled = true; if (j === b.answer) x.classList.add('right'); });
+        if (i !== b.answer) btns[i].classList.add('wrong');
+        why.hidden = false; why.innerHTML = (i === b.answer ? '<strong>Correct.</strong> ' : '<strong>Not quite.</strong> ') + b.why;
+      }
       b.opts.forEach(function (o, i) {
         var bt = el('button', { class: 'opt', type: 'button' }, o);
-        bt.onclick = function () {
-          btns.forEach(function (x, j) { x.disabled = true; if (j === b.answer) x.classList.add('right'); });
-          if (i !== b.answer) bt.classList.add('wrong');
-          why.hidden = false; why.innerHTML = (i === b.answer ? '<strong>Correct.</strong> ' : '<strong>Not quite.</strong> ') + b.why;
-        };
+        bt.onclick = function () { store._quiz = store._quiz || {}; store._quiz[k] = i; save(); show(i); };
         btns.push(bt); card.appendChild(bt);
       });
       card.appendChild(why);
+      var saved = store._quiz && store._quiz[k];
+      if (typeof saved === 'number' && btns[saved]) show(saved);
       return card;
     },
     /* os: {t:'os', win:[blocks], mac:[blocks], linux:[blocks], other:[blocks]} shows the set for the reader's chosen OS */
@@ -177,15 +180,36 @@
     prof.names = prof.names.filter(function (x) { return x !== gone; }); delete prof.prefs[gone]; prof.cur = prof.names[0];
     saveProf(); loadStore(); applyPrefs(); route_();
   }
+  /* Checklists and quiz answers are keyed "<course>/<lesson>/<title or question>". */
+  function savedKeys(bucket, cid, lids) {
+    return Object.keys(store[bucket] || {}).filter(function (k) {
+      if (k.indexOf(cid + '/') !== 0) return false;
+      return !lids || lids.indexOf(k.slice(cid.length + 1).split('/')[0]) >= 0;
+    });
+  }
+  function moduleHasProgress(c, m) {
+    var lids = m.lessons.map(function (l) { return l.id; });
+    return lids.some(function (lid) { return isDone(c.id, lid); }) ||
+      savedKeys('_checks', c.id, lids).some(function (k) { return Object.keys(store._checks[k]).some(function (i) { return store._checks[k][i]; }); }) ||
+      savedKeys('_quiz', c.id, lids).length > 0;
+  }
+  function clearProgress(cid, lids) {
+    if (lids) { if (store[cid]) lids.forEach(function (lid) { delete store[cid][lid]; }); } else delete store[cid];
+    ['_checks', '_quiz'].forEach(function (b) { savedKeys(b, cid, lids).forEach(function (k) { delete store[b][k]; }); });
+  }
+  function resetModule(c, m) {
+    if (!confirm('Reset "' + m.title + '" in ' + c.title + '? This clears its completed lessons, ticked checkpoints and quiz answers. The rest of the course is not affected.')) return;
+    clearProgress(c.id, m.lessons.map(function (l) { return l.id; }));
+    save(); route_(true);
+  }
   function resetCourse(c) {
-    if (!confirm('Reset your progress and checklists for "' + c.title + '"? Other courses are not affected.')) return;
-    delete store[c.id];
-    if (store._checks) Object.keys(store._checks).forEach(function (k) { if (k.indexOf(c.id + '/') === 0) delete store._checks[k]; });
+    if (!confirm('Reset your progress, checklists and quiz answers for "' + c.title + '"? Other courses are not affected.')) return;
+    clearProgress(c.id);
     if (store._last && store._last.cid === c.id) delete store._last;
     save(); route_();
   }
   function resetAll() {
-    if (!confirm('Reset ALL progress and checklists for "' + prof.cur + '"? Your name and preferences are kept.')) return;
+    if (!confirm('Reset ALL progress, checklists and quiz answers for "' + prof.cur + '"? Your name and preferences are kept.')) return;
     store = {}; save(); route_();
   }
   function exportProfile() {
@@ -229,7 +253,13 @@
       if (!route.cid || route.cid !== c.id) return;
       side.appendChild(el('h3', null, esc(c.title)));
       c.modules.forEach(function (m) {
-        side.appendChild(el('div', { style: 'font-size:.8rem;color:var(--muted);margin:10px 8px 2px' }, esc(m.title) + (m.skippable ? '<span class="modtag">skippable</span>' : '')));
+        var mh = el('div', { class: 'modhead' }, '<span>' + esc(m.title) + (m.skippable ? '<span class="modtag">skippable</span>' : '') + '</span>');
+        if (moduleHasProgress(c, m)) {
+          var rb = el('button', { type: 'button', class: 'modreset', title: 'Reset this module', 'aria-label': 'Reset ' + m.title }, '&#8634; Reset');
+          rb.onclick = function () { resetModule(c, m); };
+          mh.appendChild(rb);
+        }
+        side.appendChild(mh);
         m.lessons.forEach(function (l) {
           var a = el('a', { class: 'nav' + (isDone(c.id, l.id) ? ' done' : '') + (route.lid === l.id ? ' active' : ''), href: '#/' + c.id + '/' + l.id },
             '<span class="tick">&#10003;</span><span>' + esc(l.title) + '</span>');
@@ -302,7 +332,7 @@
     var ib = el('button', { type: 'button', class: 'btn small ghost' }, 'Import progress'); ib.onclick = function () { imp.click(); };
     [ra, ex, ib, imp].forEach(function (x) { r2.appendChild(x); });
     c3.appendChild(r2);
-    c3.appendChild(el('p', { class: 'muted small' }, 'Resetting clears completed lessons and ticked checklists, not your name or preferences. To move your progress to another computer, export a file and import it there.'));
+    c3.appendChild(el('p', { class: 'muted small' }, 'Resetting clears completed lessons, ticked checklists and quiz answers, not your name or preferences. To reset one module, use the Reset button next to its name in the course menu. To move your progress to another computer, export a file and import it there.'));
     main.appendChild(c3);
 
     /* print */
@@ -323,7 +353,7 @@
     window.scrollTo(0, 0);
   }
   function hasChecks(c) {
-    return !!(store._checks && Object.keys(store._checks).some(function (k) { return k.indexOf(c.id + '/') === 0; }));
+    return savedKeys('_checks', c.id).length > 0 || savedKeys('_quiz', c.id).length > 0;
   }
 
   function plain(html) { return String(html || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\[\[|\]\]/g, ''); }
