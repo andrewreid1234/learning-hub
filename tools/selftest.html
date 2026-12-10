@@ -188,6 +188,26 @@ function tick() { return new Promise(function (r) { setTimeout(r, 30); }); }
   await go('#/woody/what-is-woody'); btn(mainEl2, 'Mark complete').click(); await tick();
   await go('#/settings'); btn(mainEl2, 'Reset all progress').click(); await tick();
   ok('reset all', mainEl2.textContent.indexOf('1 of 16') < 0);
+  // ---- per-module reset: clears that module's lessons, checkpoints and quiz answers only ----
+  await go('#/woody/what-is-woody');
+  ok('no module reset when empty', sideEl.querySelectorAll('.modreset').length === 0, sideEl.querySelectorAll('.modreset').length);
+  btn(mainEl2, 'Mark complete').click(); await tick();
+  await go('#/woody/what-is-woody');
+  var cb0 = mainEl2.querySelector('.checklist input'); cb0.checked = true; cb0.onchange();
+  mainEl2.querySelector('.quiz .opt').click(); await tick();
+  await go('#/woody/access'); btn(mainEl2, 'Mark complete').click(); await tick();
+  await go('#/woody/what-is-woody');
+  ok('quiz answer persists', !!mainEl2.querySelector('.quiz .opt.wrong') && !mainEl2.querySelector('.quiz .why').hidden);
+  ok('checkpoint persists', mainEl2.querySelector('.checklist input').checked);
+  var mods = Array.from(sideEl.querySelectorAll('.modhead'));
+  ok('module reset buttons', !!mods[0].querySelector('.modreset') && !!mods[1].querySelector('.modreset') && !mods[2].querySelector('.modreset'));
+  mods[0].querySelector('.modreset').click(); await tick();
+  ok('module reset clears lesson', !sideEl.querySelector('a.nav.done[href="#/woody/what-is-woody"]'));
+  ok('module reset clears checkpoint and quiz', !mainEl2.querySelector('.checklist input').checked && !mainEl2.querySelector('.quiz .opt[disabled]') && mainEl2.querySelector('.quiz .why').hidden);
+  ok('module reset leaves other modules', !!sideEl.querySelector('a.nav.done[href="#/woody/access"]') && !sideEl.querySelectorAll('.modhead')[0].querySelector('.modreset'));
+  sideEl.querySelectorAll('.modhead')[1].querySelector('.modreset').click(); await tick();
+  ok('second module reset', sideEl.querySelectorAll('a.nav.done').length === 0 && sideEl.querySelectorAll('.modreset').length === 0);
+  await go('#/settings');
   var pr = mainEl2.querySelectorAll('.setcard select')[1]; ok('print picker lists lessons', pr && pr.options.length >= 50, pr && pr.options.length);
   var allText = ''; R.pyblocks = [];
   for (var q = 0; q < ids.length; q++) {

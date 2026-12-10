@@ -23,7 +23,7 @@ Woody is reachable from the University wifi or through the Cisco VPN.
 - **Windows / Mac / Linux.** Steps that run on the learner's own computer follow their operating system (WinSCP on Windows, Cyberduck or `rsync` on Mac, an `sftp://` file manager or `rsync` on Linux).
 - **Checkpoints and quizzes** at the end of lessons, and a cheat sheet for each course.
 - **Landing page** with course cards, progress, a "continue where you left off" button and lesson search.
-- **Profiles and Settings** (the cog at the bottom left of the sidebar): a name keeps progress, operating system and theme separate for each person using a browser. Progress can be reset per course or in full, and exported or imported as a file.
+- **Profiles and Settings** (the cog at the bottom left of the sidebar): a name keeps progress, operating system and theme separate for each person using a browser. Progress (completed lessons, ticked checkpoints and quiz answers) can be reset per module with the Reset button beside the module's name in the course menu, per course or in full in Settings, and exported or imported as a file.
 - **Light and dark themes**, a phone-width layout, and print styles.
 - **No build step, no dependencies, no network calls.** It is plain HTML, CSS and JavaScript, and works offline.
 
