@@ -146,6 +146,16 @@
     return this;
   };
 
+  /* A token names a place electrons come from or go to: an atom ('n2') or a bond
+     ('i:j' an existing one, 'i~j' one being formed). hitId turns either into the id
+     used by the clickable overlay, so a click can be compared with an arrow. */
+  function hitId(tok) {
+    if (Object.prototype.toString.call(tok) === '[object Array]') return null;
+    var m = String(tok).split(/[:~]/);
+    if (m.length === 2) return 'b|' + m.slice().sort().join('-');
+    return 'a|' + tok;
+  }
+
   function arw(from, to, o) {
     o = o || {};
     return { from: from, to: to, bow: o.bow === undefined ? 0.35 : o.bow, lbl: o.lbl || '',
@@ -192,7 +202,8 @@
     svg.setAttribute('style', 'aspect-ratio:' + (w / h).toFixed(3) + ';max-width:' + Math.round(w * 1.06) + 'px');
 
     var gBond = sv('g', { class: 'mb' }), gAtom = sv('g', { class: 'ma' }), gArr = sv('g', { class: 'mr' });
-    svg.appendChild(gBond); svg.appendChild(gAtom); svg.appendChild(gArr);
+    var gHit = sv('g', { class: 'mh' });
+    svg.appendChild(gBond); svg.appendChild(gAtom); svg.appendChild(gArr); svg.appendChild(gHit);
 
     /* bonds */
     mol.bo.forEach(function (b) {
@@ -320,6 +331,34 @@
       });
     }
 
+    /* clickable overlay: one target per bond and per atom, plus any bond that is about to
+       be formed (passed in as opts.ghosts), so a learner can point at it before it exists */
+    var seen = {};
+    function hitLine(i, j) {
+      var A = mol.at[i], B = mol.at[j];
+      if (!A || !B) return;
+      var id = 'b|' + [i, j].sort().join('-');
+      if (seen[id]) return;
+      seen[id] = 1;
+      /* a band around the bond rather than a line: a vertical line has a zero-width box,
+         which some browsers and test drivers will not treat as a target */
+      var dx = B.x - A.x, dy = B.y - A.y, L = Math.sqrt(dx * dx + dy * dy) || 1;
+      var nx = -dy / L * 7, ny = dx / L * 7;
+      var pts = [[A.x + nx, A.y + ny], [B.x + nx, B.y + ny], [B.x - nx, B.y - ny], [A.x - nx, A.y - ny]];
+      var l = sv('polygon', { points: pts.map(function (q) { return q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join(' '),
+        class: 'hit hitbond' });
+      l.setAttribute('data-hit', id);
+      gHit.appendChild(l);
+    }
+    mol.bo.forEach(function (b) { hitLine(b.i, b.j); });
+    (opts.ghosts || []).forEach(function (g) { hitLine(g[0], g[1]); });
+    Object.keys(mol.at).forEach(function (k) {
+      var a = mol.at[k];
+      var c = sv('circle', { cx: a.x, cy: a.y, r: a.label ? 14 : 10, class: 'hit hitatom' });
+      c.setAttribute('data-hit', 'a|' + k);
+      gHit.appendChild(c);
+    });
+
     var defs = sv('defs');
     [['mhFull', 'M0,0 L8,3 L0,6 Z'], ['mhHalf', 'M0,0 L8,3 L1,3 Z']].forEach(function (d) {
       var mk = sv('marker', { id: d[0], viewBox: '0 0 9 6', refX: 7, refY: 3, markerWidth: 7, markerHeight: 5,
@@ -331,5 +370,5 @@
     return svg;
   }
 
-  Hub.mech = { Mol: Mol, arw: arw, frame: frame, render: render, list: {} };
+  Hub.mech = { Mol: Mol, arw: arw, frame: frame, render: render, hitId: hitId, list: {} };
 })();

@@ -13,11 +13,11 @@ Interactive, hands-on courses for the software the Jamieson group uses on **Wood
 | **AlphaFold3 on Woody** | You need to predict a structure or a protein-ligand complex. | 21 |
 | **Boltz-2 on Woody** | You want a second predictor, or binding-affinity prediction. | 16 |
 | **Claude Science** | You want to set up Claude Science (Anthropic's research tools in Claude) and learn habits for trustworthy results. A short quick start. | 6 |
-| **Solid Phase Peptide Synthesis** | You are joining the lab and will make peptides. Interactive mechanisms, protecting-group strategy, side reactions and troubleshooting. | 26 |
+| **Solid Phase Peptide Synthesis** | You are joining the lab and will make peptides. Draw the mechanisms yourself, plus protecting-group strategy, side reactions and troubleshooting. | 22 |
 
 Using Woody covers connecting, the terminal, files and storage, environments, tmux and shared-machine etiquette. Python for Chemists teaches the Python needed for the rest, with real drugs and proteins, and ends by turning a FASTA file into a folder of AlphaFold3 input files. The AlphaFold3 and Boltz-2 courses cover setting up a run, every parameter and how to tune it per experiment, and reading the results. They include interactive tools: an input builder, a parameter explorer, a command builder, a confidence-score trainer using real FFA4 outputs, and a triage game.
 
-Solid Phase Peptide Synthesis is the bench course: eight mechanisms you step through arrow by arrow (Fmoc removal, uronium and carbodiimide coupling, loading a trityl resin, TFA cleavage, racemisation, aspartimide, diketopiperazine), plus an amino-acid reference, a protecting-group orthogonality checker, a strategy picker for cyclic, stapled and labelled peptides, a cleavage-cocktail builder, a scale calculator, a peptide-mass calculator and a troubleshooting game.
+Solid Phase Peptide Synthesis is the bench course: eight mechanisms in which the learner draws the curly arrows themselves &ndash; click where the electrons come from, then where they go, and each arrow is checked (Fmoc removal, uronium and carbodiimide coupling, loading a trityl resin, TFA cleavage, racemisation, aspartimide, diketopiperazine) &ndash; plus an amino-acid reference, a protecting-group orthogonality checker, a strategy picker for cyclic, stapled and labelled peptides, a cleavage-cocktail builder, a scale calculator, a peptide-mass calculator and a troubleshooting game.
 
 Woody is reachable from the University wifi or through the Cisco VPN.
 
