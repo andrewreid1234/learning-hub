@@ -9,7 +9,7 @@ Interactive, hands-on courses for the software the Jamieson group uses on **Wood
 | Course | Start here if | Lessons |
 |---|---|---|
 | **Using Woody** | You are new to Woody or to the Linux terminal. Take this first. | 16 |
-| **Python for Chemists (part 1)** | You want to script and automate your work: environments, the basics, files, FASTA and CSV, tables and plots. Runs on Woody. Part 2 (RDKit, batch automation) is planned. | 13 |
+| **Python for Chemists (part 1)** | You want to script and automate your work: installing Python, the basics, files, FASTA and CSV, tables and plots. Runs on your own computer, with a short last module on moving the work to Woody. Part 2 (RDKit, batch automation) is planned. | 14 |
 | **AlphaFold3 on Woody** | You need to predict a structure or a protein-ligand complex. | 21 |
 | **Boltz-2 on Woody** | You want a second predictor, or binding-affinity prediction. | 16 |
 | **Claude Science** | You want to set up Claude Science (Anthropic's research tools in Claude) and learn habits for trustworthy results. A short quick start. | 6 |
