@@ -9,6 +9,10 @@
 <script src="../courses/boltz-widgets.js"></script>
 <script src="../courses/boltz.js"></script>
 <script src="../courses/claude-science.js"></script>
+<script src="../courses/spps-mech.js"></script>
+<script src="../courses/spps-mechanisms.js"></script>
+<script src="../courses/spps-widgets.js"></script>
+<script src="../courses/spps.js"></script>
 <script>
 var R = {errors: [], lessons: 0, checks: []};
 window.onerror = function (m, s, l) { R.errors.push(m + ' @' + (s||'').split('/').pop() + ':' + l); };
@@ -17,11 +21,11 @@ function tick() { return new Promise(function (r) { setTimeout(r, 30); }); }
 (async function () {
   Hub.start();
   var ids = [];
-  ok('landing hero', !!document.querySelector('.landing h1') && document.querySelectorAll('.coursecard').length === 5, document.querySelectorAll('.coursecard').length);
+  ok('landing hero', !!document.querySelector('.landing h1') && document.querySelectorAll('.coursecard').length === 6, document.querySelectorAll('.coursecard').length);
   var inp = document.querySelector('.searchbox input'); inp.value = 'tmux'; inp.oninput(); await tick();
   ok('search finds tmux', document.querySelectorAll('.result').length >= 2, document.querySelectorAll('.result').length);
   inp.value = 'zzzqqq'; inp.oninput(); ok('search no match', document.querySelectorAll('.result').length === 0);
-    for (var ci = 0, cs = ['woody', 'python', 'alphafold3', 'boltz', 'claude-science']; ci < cs.length; ci++) {
+    for (var ci = 0, cs = ['woody', 'python', 'alphafold3', 'boltz', 'claude-science', 'spps']; ci < cs.length; ci++) {
     location.hash = '#/' + cs[ci] + '/x'; await tick();
     document.querySelectorAll('#side a.nav').forEach(function (a) { var h = a.getAttribute('href'); if (h.split('/').length === 3 && h.indexOf('#/' + cs[ci] + '/') === 0 && ids.indexOf(h) < 0) ids.push(h); });
   }
@@ -31,7 +35,7 @@ function tick() { return new Promise(function (r) { setTimeout(r, 30); }); }
     if (/Widget error|Missing widget/.test(m.textContent)) R.errors.push('widget problem in ' + ids[i] + ': ' + m.textContent.match(/(Widget error|Missing widget)[^\n]{0,80}/)[0]);
     if (!m.querySelector('h1')) R.errors.push('no h1 ' + ids[i]);
   }
-  ok('lessons rendered', R.lessons >= 85, R.lessons);
+  ok('lessons rendered', R.lessons >= 111, R.lessons);
 
   // JSON builder presets
   location.hash = '#/alphafold3/ubiquitin'; await tick();
