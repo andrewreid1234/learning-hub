@@ -58,6 +58,97 @@
   .modreset{flex:none;background:none;border:0;padding:0 2px;font:inherit;font-size:.75rem;color:var(--danger);cursor:pointer;opacity:.8}
   .modreset:hover{opacity:1;text-decoration:underline}
   @media print{.modreset{display:none}}
+  .mechbox{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-raised);padding:14px 16px;margin:14px 0}
+  .mechbox h4{margin:0 0 2px;font-size:1rem}
+  .mechbox .msub{color:var(--muted);font-size:.86rem;margin:0 0 10px}
+  .mechstage{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:8px;overflow:hidden}
+  .mechsvg{width:100%;max-width:660px;display:block;margin:0 auto;height:auto}
+  .mechsvg .bond{stroke:var(--ink);stroke-width:1.7;stroke-linecap:round}
+  .mechsvg .bond.thin{stroke-width:1.5}
+  .mechsvg .bond.hl{stroke:var(--amber);stroke-width:2.6}
+  .mechsvg .bond.dim{stroke:var(--muted-2);stroke-width:1.3}
+  .mechsvg .wedge{fill:var(--ink);stroke:var(--ink);stroke-width:.6}
+  .mechsvg .wedge.hl{fill:var(--amber);stroke:var(--amber)}
+  .mechsvg .alab{font-family:var(--sans);font-size:14.5px;font-weight:500;fill:var(--ink)}
+  .mechsvg .alab.dim{fill:var(--muted)}
+  .mechsvg .sub{font-size:10px}
+  .mechsvg .chg{font-size:13px;fill:var(--teal-dark);font-weight:600}
+  .mechsvg .lp{fill:var(--ink)}
+  .mechsvg .ahl{fill:var(--amber);opacity:.16}
+  .mechsvg .mtxt{font-family:var(--sans);fill:var(--muted);font-size:12px}
+  .mechsvg .mtxt.hl{fill:var(--amber)}
+  .mechsvg .curly{fill:none;stroke:var(--teal);stroke-width:1.9}
+  .mechsvg .curlyhead{fill:var(--teal);stroke:none}
+  .mechsvg .arrlbl{font-family:var(--sans);font-size:11px;fill:var(--teal)}
+
+  /* SPPS course widgets */
+  .mechbox h4{margin:0 0 2px;font-size:1rem}
+  .mechbox .msub{color:var(--muted);font-size:.86rem;margin:0 0 10px}
+  .mechdots{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 6px;justify-content:center}
+  .mechdot{width:26px;height:26px;border-radius:50%;border:1px solid var(--line-strong);background:var(--paper);color:var(--muted);font-size:.78rem}
+  .mechdot.past{border-color:var(--teal);color:var(--teal)}
+  .mechdot.on{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+  .mechcap{margin:6px 0 2px;font-weight:600}
+  .mechcap .stepno{display:inline-block;color:var(--muted);font-weight:400;font-size:.8rem;margin-right:6px}
+  .mechnote{margin:2px 0 8px;font-size:.94rem}
+  .mechask{border-left:3px solid var(--amber);padding:2px 0 2px 12px;margin:10px 0}
+  .mechask .askq{margin:4px 0;font-size:.92rem}
+  .mechask .askans{margin:8px 0 2px;font-size:.92rem;color:var(--muted)}
+  .mechbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .btn{background:var(--paper);border:1px solid var(--line-strong);border-radius:6px;padding:5px 12px;color:var(--ink)}
+  .btn.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+  .btn.small{font-size:.85rem}
+  .btn[disabled]{opacity:.45;cursor:default}
+  .cyclerow{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+  .cyclestep{display:flex;align-items:center;gap:6px;background:var(--paper);border:1px solid var(--line-strong);border-radius:16px;padding:4px 12px;font-size:.84rem;color:var(--ink)}
+  .cyclestep .n{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--line);font-size:.72rem;color:var(--ink)}
+  .cyclestep.on{background:var(--teal);border-color:var(--teal);color:#fff}
+  .cyclestep.on .n{background:rgba(255,255,255,.25);color:#fff}
+  .cyclebody{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);padding:10px 14px;margin-top:8px}
+  .cyclebody h5{margin:2px 0 8px;font-size:.98rem}
+  .cyclebody p{margin:6px 0;font-size:.93rem}
+  .cyclebody .warn{color:var(--danger)}
+  .cyclebody .ok{color:var(--good)}
+  .cyclebody .muted{color:var(--muted);font-size:.86rem}
+  .cyclebody .recipe{font-family:var(--mono);font-size:.9rem;background:var(--teal-bg);padding:8px 10px;border-radius:6px}
+  .stratsteps{font-size:.93rem;margin:6px 0 6px 18px}
+  .aagrid{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+  .aabtn{display:flex;flex-direction:column;align-items:center;width:54px;padding:5px 2px;border:1px solid var(--line-strong);border-radius:6px;background:var(--paper);color:var(--ink)}
+  .aabtn .one{font-weight:600}
+  .aabtn .three{font-size:.72rem;color:var(--muted)}
+  .aabtn.on{background:var(--teal);border-color:var(--teal);color:#fff}
+  .aabtn.on .three{color:rgba(255,255,255,.8)}
+  .aabtn.acidic{border-bottom:3px solid var(--danger)}
+  .aabtn.basic{border-bottom:3px solid var(--teal)}
+  .aabtn.aromatic{border-bottom:3px solid var(--amber)}
+  .aabtn.polar{border-bottom:3px solid var(--good)}
+  .aacard{border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);padding:10px 14px}
+  .aacard h5{margin:2px 0 6px;font-size:1rem}
+  .aatab{width:100%;border-collapse:collapse;font-size:.9rem}
+  .aatab th{text-align:left;width:40%;color:var(--muted);font-weight:500;vertical-align:top;padding:3px 8px 3px 0}
+  .aatab td{padding:3px 0}
+  .aanote{font-size:.92rem;margin:8px 0 2px}
+  .pgtable{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:var(--radius);margin:8px 0}
+  .pgrow{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line)}
+  .pgrow:last-child{border-bottom:0}
+  .pgname{font-weight:600;font-size:.92rem}
+  .pgcls{display:block;font-weight:400;font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .pgbody p{margin:2px 0;font-size:.88rem}
+  .pgbody .pgnote{color:var(--muted);margin-top:4px}
+  .verdict{border-radius:var(--radius);padding:10px 12px;font-size:.92rem;margin-top:8px}
+  .verdict.good{background:var(--good-bg)}
+  .verdict.warn{background:var(--amber-bg)}
+  .verdict.bad{background:var(--danger-bg)}
+  .calctab{width:100%;border-collapse:collapse;font-size:.92rem}
+  .calctab th{text-align:left;width:38%;color:var(--muted);font-weight:500;vertical-align:top;padding:4px 10px 4px 0;border-bottom:1px solid var(--line)}
+  .calctab td{padding:4px 0;border-bottom:1px solid var(--line)}
+  .triopts{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+  .triopt{text-align:left;background:var(--paper);border:1px solid var(--line-strong);border-radius:6px;padding:7px 12px;color:var(--ink);font-size:.92rem}
+  .triopt.right{background:var(--good-bg);border-color:var(--good)}
+  .triopt.wrong{background:var(--danger-bg);border-color:var(--danger)}
+  .case{font-size:.95rem}
+  @media (max-width:640px){.pgrow{grid-template-columns:1fr}}
+
   .modtag{font-size:.7rem;color:var(--amber);border:1px solid var(--amber);border-radius:10px;padding:0 6px;margin-left:6px;white-space:nowrap}
   .osblock{border-left:3px solid var(--line-strong);padding-left:14px;margin:1em 0}
   .osq{background:none;border:1px solid var(--line-strong);color:var(--muted);border-radius:12px;padding:0 10px;margin:0 3px;font-size:.78rem}
@@ -3620,6 +3711,2172 @@ window.AF3_REAL = {"ffa4_monomer":{"name":"ffa4_monomer","n":297,"tokenChains":[
               co('safety', 'Data, and the one hard line', '<p>Files you attach are uploaded to your Claude account, and by default code runs on Anthropic\'s cloud. Before attaching <strong>unpublished</strong> data, structures or sequences, check with your supervisor that it is allowed for that project and follow the University\'s guidance on AI tools and research data. Never put in passwords, API keys, or anything identifying a person: Claude Science is not HIPAA eligible and must not receive protected health information. It is a research tool, not for clinical or diagnostic use. And do not connect Woody without agreement.</p>'),
               p('Official documentation: ' + a(DOCS + 'overview', 'overview') + ', ' + a(DOCS + 'get-started', 'getting started') + ', ' + a(DOCS + 'connectors-and-skills', 'connectors and skills') + ', ' + a(DOCS + 'your-own-compute', 'your own compute') + ', ' + a(DOCS + 'artifacts', 'artifacts') + '. Chemistry white paper: ' + a('https://www.anthropic.com/research/making-claude-a-chemist', 'Making Claude a chemist') + ' (5 June 2026).'),
               check('Checkpoint', ['I have the four habits', 'I know the chemistry traps to ask against', 'I know what must not go into a chat'])
+            ]
+          }
+        ]
+      }
+    ]
+  });
+})();
+
+</script>
+<script>
+/* SPPS course: the mechanism engine and the mechanisms themselves.
+ *
+ * Structures are drawn as SVG from plain data, so there is no chemistry library and nothing
+ * loads from the network. A mechanism is a list of frames; each frame is a molecule plus the
+ * curly arrows that turn it into the next one.
+ *
+ *   var m = Mol().a('c1', 0, 0, 'N').b('c1', 'c2', { n: 2 })   atoms and bonds
+ *   frames.push(frame(m, { arrows: [arw('c1', 'c2:c3')], caption: '...', note: '...' }))
+ *
+ * Arrow endpoints: 'id' (an atom or its lone pair), 'i:j' (the middle of a bond),
+ * 'i~j' (the middle of a bond that is not there yet), or [x, y].
+ */
+(function () {
+  'use strict';
+  var NS = 'http://www.w3.org/2000/svg';
+  function sv(tag, attrs) {
+    var n = document.createElementNS(NS, tag);
+    if (attrs) for (var k in attrs) n.setAttribute(k, attrs[k]);
+    return n;
+  }
+  function deg(d) { return d * Math.PI / 180; }
+
+  /* ---------------- molecule builder ---------------- */
+  function Mol() {
+    if (!(this instanceof Mol)) return new Mol();
+    this.at = {}; this.bo = []; this.tx = []; this.order = [];
+  }
+  Mol.prototype.a = function (id, x, y, label, o) {
+    o = o || {};
+    this.at[id] = { id: id, x: x, y: y, label: label || '', charge: o.charge || '', cdir: o.cdir || 45,
+      lp: o.lp || null, hl: o.hl || false, dim: !!o.dim, sz: o.sz || 0 };
+    this.order.push(id);
+    return this;
+  };
+  /* a chain of carbons / labelled atoms laid out as a zigzag */
+  Mol.prototype.zig = function (pre, x, y, steps) {
+    /* steps: array of [dx, dy, label] */
+    var px = x, py = y, prev = null;
+    for (var i = 0; i < steps.length; i++) {
+      var s = steps[i], id = pre + i;
+      px += s[0]; py += s[1];
+      this.a(id, px, py, s[2] || '');
+      if (prev) this.b(prev, id);
+      prev = id;
+    }
+    return this;
+  };
+  Mol.prototype.b = function (i, j, o) {
+    o = o || {};
+    this.bo.push({ i: i, j: j, n: o.n || 1, s: o.s || '', side: o.side || 0, cen: o.cen || null,
+      hl: !!o.hl, dim: !!o.dim, dash: !!o.dash });
+    return this;
+  };
+  Mol.prototype.t = function (x, y, text, o) {
+    o = o || {};
+    this.tx.push({ x: x, y: y, text: text, sz: o.sz || 13, anchor: o.anchor || 'middle',
+      muted: !!o.muted, bold: !!o.bold, box: !!o.box, hl: !!o.hl });
+    return this;
+  };
+  /* a ring: n atoms, ids pre+0..n-1, radius r, first vertex at angle rot (degrees, 0 = right) */
+  /* a caption, centred under everything placed so far */
+  Mol.prototype.cap = function (text, o) {
+    o = o || {};
+    var xs = [], ys = [], self = this;
+    Object.keys(this.at).forEach(function (k) { xs.push(self.at[k].x); ys.push(self.at[k].y + 12); });
+    this.tx.forEach(function (t) { xs.push(t.x); ys.push(t.y + t.sz / 2); });
+    if (!xs.length) { xs = [0]; ys = [0]; }
+    var cx = (Math.min.apply(null, xs) + Math.max.apply(null, xs)) / 2;
+    var by = Math.max.apply(null, ys) + (o.gap === undefined ? 24 : o.gap);
+    return this.t(o.x === undefined ? cx : o.x, by, text, { muted: o.muted !== false, sz: o.sz || 12 });
+  };
+  Mol.prototype.ring = function (pre, n, cx, cy, r, rot, o) {
+    o = o || {};
+    var labels = o.labels || {}, i;
+    for (i = 0; i < n; i++) {
+      var th = deg(rot + i * 360 / n);
+      this.a(pre + i, cx + r * Math.cos(th), cy + r * Math.sin(th), labels[i] || '', (o.opts || {})[i]);
+    }
+    for (i = 0; i < n; i++) {
+      var k = (i + 1) % n, dbl = o.arom && (i % 2 === 0);
+      this.b(pre + i, pre + k, { n: dbl ? 2 : 1, cen: [cx, cy] });
+    }
+    return this;
+  };
+  /* fuse a benzene ring onto the existing bond a-b, on the side given by sign (+1 / -1) */
+  Mol.prototype.benzo = function (pre, a, b, sign, o) {
+    o = o || {};
+    var A = this.at[a], B = this.at[b];
+    var ux = B.x - A.x, uy = B.y - A.y, s = Math.sqrt(ux * ux + uy * uy);
+    ux /= s; uy /= s;
+    var pts = [[A.x, A.y], [B.x, B.y]], dx = ux, dy = uy, px = B.x, py = B.y, i;
+    for (i = 0; i < 4; i++) {
+      var th = deg(60 * sign), nx = dx * Math.cos(th) - dy * Math.sin(th), ny = dx * Math.sin(th) + dy * Math.cos(th);
+      dx = nx; dy = ny; px += dx * s; py += dy * s;
+      pts.push([px, py]);
+    }
+    var cx = 0, cy = 0;
+    for (i = 0; i < 6; i++) { cx += pts[i][0] / 6; cy += pts[i][1] / 6; }
+    var ids = [a, b];
+    for (i = 0; i < 4; i++) { var id = pre + i; this.a(id, pts[i + 2][0], pts[i + 2][1], ''); ids.push(id); }
+    for (i = 1; i < 6; i++) this.b(ids[i], ids[(i + 1) % 6], { n: i % 2 === 1 ? 1 : 2, cen: [cx, cy] });
+    if (!o.keepBond) this.setBond(a, b, { n: 2, cen: [cx, cy] });
+    return this;
+  };
+  Mol.prototype.clone = function () {
+    var m = new Mol(), k, i;
+    for (k in this.at) { m.at[k] = JSON.parse(JSON.stringify(this.at[k])); }
+    m.order = this.order.slice();
+    for (i = 0; i < this.bo.length; i++) m.bo.push(JSON.parse(JSON.stringify(this.bo[i])));
+    for (i = 0; i < this.tx.length; i++) m.tx.push(JSON.parse(JSON.stringify(this.tx[i])));
+    return m;
+  };
+  Mol.prototype.find = function (i, j) {
+    for (var k = 0; k < this.bo.length; k++) {
+      var b = this.bo[k];
+      if ((b.i === i && b.j === j) || (b.i === j && b.j === i)) return b;
+    }
+    return null;
+  };
+  Mol.prototype.setBond = function (i, j, o) { var b = this.find(i, j); if (b) for (var k in o) b[k] = o[k]; return this; };
+  Mol.prototype.del = function (i, j) {
+    var b = this.find(i, j);
+    if (b) this.bo.splice(this.bo.indexOf(b), 1);
+    return this;
+  };
+  Mol.prototype.set = function (id, o) { var a = this.at[id]; if (a) for (var k in o) a[k] = o[k]; return this; };
+  Mol.prototype.drop = function (id) {
+    delete this.at[id];
+    var i = this.order.indexOf(id); if (i >= 0) this.order.splice(i, 1);
+    this.bo = this.bo.filter(function (b) { return b.i !== id && b.j !== id; });
+    return this;
+  };
+  /* move a whole set of atoms (ids given as a prefix test) */
+  Mol.prototype.shift = function (test, dx, dy) {
+    var self = this;
+    Object.keys(this.at).forEach(function (id) {
+      if (typeof test === 'string' ? id.indexOf(test) === 0 : test(id)) { self.at[id].x += dx; self.at[id].y += dy; }
+    });
+    return this;
+  };
+  Mol.prototype.clearHl = function () {
+    var self = this;
+    Object.keys(this.at).forEach(function (id) { self.at[id].hl = false; });
+    this.bo.forEach(function (b) { b.hl = false; });
+    this.tx.forEach(function (t) { t.hl = false; });
+    return this;
+  };
+
+  function arw(from, to, o) {
+    o = o || {};
+    return { from: from, to: to, bow: o.bow === undefined ? 0.35 : o.bow, lbl: o.lbl || '',
+      pad: o.pad === undefined ? 11 : o.pad, half: !!o.half };
+  }
+  function frame(mol, o) {
+    o = o || {};
+    return { mol: mol, arrows: o.arrows || [], caption: o.caption || '', note: o.note || '',
+      ask: o.ask || '', ans: o.ans || '' };
+  }
+
+  /* ---------------- renderer ---------------- */
+  function atomRadii(a) {
+    if (!a.label) return [3, 3];
+    var n = a.label.replace(/<[^>]*>/g, '').length;
+    return [6.5 + 4.6 * Math.min(n, 4), 11];
+  }
+  /* where a line from (x,y) towards an atom should stop */
+  function trim(a, fromx, fromy, extra) {
+    var r = atomRadii(a), dx = a.x - fromx, dy = a.y - fromy, L = Math.sqrt(dx * dx + dy * dy) || 1;
+    var rx = r[0] + (extra || 0), ry = r[1] + (extra || 0);
+    var t = 1 / Math.sqrt((dx / L / rx) * (dx / L / rx) + (dy / L / ry) * (dy / L / ry));
+    return [a.x - dx / L * t, a.y - dy / L * t];
+  }
+
+  function render(mol, arrows, opts) {
+    opts = opts || {};
+    var pad = 26, xs = [], ys = [];
+    Object.keys(mol.at).forEach(function (k) {
+      var a = mol.at[k], r = atomRadii(a);
+      xs.push(a.x - r[0] - 6, a.x + r[0] + 6); ys.push(a.y - r[1] - 6, a.y + r[1] + 6);
+    });
+    mol.tx.forEach(function (t) {
+      var w2 = t.text.replace(/<[^>]*>/g, '').length * t.sz * 0.52;
+      var l = t.anchor === 'start' ? 0 : t.anchor === 'end' ? w2 : w2 / 2;
+      xs.push(t.x - l, t.x - l + w2); ys.push(t.y - t.sz, t.y + t.sz);
+    });
+    if (!xs.length) { xs = [0]; ys = [0]; }
+    var minx = Math.min.apply(null, xs) - pad, maxx = Math.max.apply(null, xs) + pad;
+    var miny = Math.min.apply(null, ys) - pad, maxy = Math.max.apply(null, ys) + pad;
+    var w = maxx - minx, h = maxy - miny;
+    var svg = sv('svg', { viewBox: minx + ' ' + miny + ' ' + w + ' ' + h, class: 'mechsvg',
+      preserveAspectRatio: 'xMidYMid meet', role: 'img' });
+    svg.setAttribute('style', 'aspect-ratio:' + (w / h).toFixed(3) + ';max-width:' + Math.round(w * 1.06) + 'px');
+
+    var gBond = sv('g', { class: 'mb' }), gAtom = sv('g', { class: 'ma' }), gArr = sv('g', { class: 'mr' });
+    svg.appendChild(gBond); svg.appendChild(gAtom); svg.appendChild(gArr);
+
+    /* bonds */
+    mol.bo.forEach(function (b) {
+      var A = mol.at[b.i], B = mol.at[b.j];
+      if (!A || !B) return;
+      var p = trim(A, B.x, B.y, 1.5), q = trim(B, A.x, A.y, 1.5);
+      var ax = p[0], ay = p[1], bx = q[0], by = q[1];
+      var dx = bx - ax, dy = by - ay, L = Math.sqrt(dx * dx + dy * dy) || 1;
+      var nx = -dy / L, ny = dx / L;
+      if (b.cen) {
+        var mx = (ax + bx) / 2, my = (ay + by) / 2;
+        if ((b.cen[0] - mx) * nx + (b.cen[1] - my) * ny < 0) { nx = -nx; ny = -ny; }
+      } else if (b.side) { nx *= b.side; ny *= b.side; }
+      var cls = 'bond' + (b.hl ? ' hl' : '') + (b.dim ? ' dim' : '');
+      function line(x1, y1, x2, y2, extra) {
+        var l = sv('line', { x1: x1, y1: y1, x2: x2, y2: y2, class: cls + (extra || '') });
+        if (b.dash) l.setAttribute('stroke-dasharray', '5 4');
+        gBond.appendChild(l);
+      }
+      if (b.s === 'wedge' || b.s === 'hash') {
+        var wsp = 5;
+        if (b.s === 'wedge') {
+          gBond.appendChild(sv('path', { d: 'M' + ax + ',' + ay + ' L' + (bx + nx * wsp) + ',' + (by + ny * wsp) +
+            ' L' + (bx - nx * wsp) + ',' + (by - ny * wsp) + ' Z', class: 'wedge' + (b.hl ? ' hl' : '') }));
+        } else {
+          for (var k = 1; k <= 5; k++) {
+            var f = k / 5.4, cxp = ax + dx * f, cyp = ay + dy * f, ww = wsp * f;
+            line(cxp + nx * ww, cyp + ny * ww, cxp - nx * ww, cyp - ny * ww, ' thin');
+          }
+        }
+        return;
+      }
+      if (b.n === 1) { line(ax, ay, bx, by); return; }
+      if (b.n === 2) {
+        var off = 4.4;
+        if (b.cen || b.side) {
+          line(ax, ay, bx, by);
+          var s2 = 0.16;
+          line(ax + nx * off + dx * s2, ay + ny * off + dy * s2, bx + nx * off - dx * s2, by + ny * off - dy * s2);
+        } else {
+          line(ax + nx * 2.6, ay + ny * 2.6, bx + nx * 2.6, by + ny * 2.6);
+          line(ax - nx * 2.6, ay - ny * 2.6, bx - nx * 2.6, by - ny * 2.6);
+        }
+        return;
+      }
+      line(ax, ay, bx, by);
+      line(ax + nx * 4.4, ay + ny * 4.4, bx + nx * 4.4, by + ny * 4.4);
+      line(ax - nx * 4.4, ay - ny * 4.4, bx - nx * 4.4, by - ny * 4.4);
+    });
+
+    /* atoms */
+    mol.order.forEach(function (id) {
+      var a = mol.at[id];
+      if (!a) return;
+      if (a.hl) gAtom.appendChild(sv('circle', { cx: a.x, cy: a.y, r: a.label ? 15 : 9, class: 'ahl' }));
+      if (a.label) {
+        var t = sv('text', { x: a.x, y: a.y, class: 'alab' + (a.dim ? ' dim' : ''), 'text-anchor': 'middle',
+          'dominant-baseline': 'central' });
+        if (a.sz) t.setAttribute('font-size', a.sz);
+        t.innerHTML = a.label.replace(/_(\d)/g, '<tspan class="sub" dy="4">$1</tspan><tspan dy="-4"></tspan>');
+        gAtom.appendChild(t);
+      }
+      if (a.charge) {
+        var r = atomRadii(a), th = deg(a.cdir);
+        var cx2 = a.x + Math.cos(th) * (r[0] + 4), cy2 = a.y + Math.sin(th) * (r[1] + 4);
+        var ct = sv('text', { x: cx2, y: cy2, class: 'chg', 'text-anchor': 'middle', 'dominant-baseline': 'central' });
+        ct.textContent = a.charge === '+' ? '⊕' : a.charge === '-' ? '⊖' : a.charge;
+        gAtom.appendChild(ct);
+      }
+      if (a.lp) {
+        a.lp.forEach(function (ang) {
+          var r2 = atomRadii(a), th2 = deg(ang);
+          var bx2 = a.x + Math.cos(th2) * (r2[0] + 4.5), by2 = a.y + Math.sin(th2) * (r2[1] + 4.5);
+          var px2 = -Math.sin(th2) * 3.2, py2 = Math.cos(th2) * 3.2;
+          gAtom.appendChild(sv('circle', { cx: bx2 + px2, cy: by2 + py2, r: 1.8, class: 'lp' }));
+          gAtom.appendChild(sv('circle', { cx: bx2 - px2, cy: by2 - py2, r: 1.8, class: 'lp' }));
+        });
+      }
+    });
+
+    /* free text */
+    mol.tx.forEach(function (t) {
+      var n = sv('text', { x: t.x, y: t.y, class: 'mtxt' + (t.muted ? ' dim' : '') + (t.hl ? ' hl' : ''),
+        'text-anchor': t.anchor, 'dominant-baseline': 'central', 'font-size': t.sz });
+      if (t.bold) n.setAttribute('font-weight', '600');
+      n.innerHTML = t.text.replace(/_(\d)/g, '<tspan class="sub" dy="4">$1</tspan><tspan dy="-4"></tspan>');
+      gArr.appendChild(n);
+    });
+
+    /* curly arrows */
+    function point(tok, mol2) {
+      if (Object.prototype.toString.call(tok) === '[object Array]') return [tok[0], tok[1]];
+      var mm = String(tok).split(/[:~]/);
+      if (mm.length === 2) {
+        var A = mol2.at[mm[0]], B = mol2.at[mm[1]];
+        if (!A || !B) return null;
+        return [(A.x + B.x) / 2, (A.y + B.y) / 2];
+      }
+      var a = mol2.at[tok];
+      if (!a) return null;
+      if (a.lp && a.lp.length) {
+        var th = deg(a.lp[0]), r = atomRadii(a);
+        return [a.x + Math.cos(th) * (r[0] + 5), a.y + Math.sin(th) * (r[1] + 5)];
+      }
+      return [a.x, a.y];
+    }
+    if (!opts.hideArrows) {
+      (arrows || []).forEach(function (ar) {
+        var P = point(ar.from, mol), Q = point(ar.to, mol);
+        if (!P || !Q) return;
+        var dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.sqrt(dx * dx + dy * dy) || 1;
+        var ux = dx / L, uy = dy / L, p0 = [P[0] + ux * ar.pad, P[1] + uy * ar.pad];
+        var p1 = [Q[0] - ux * ar.pad, Q[1] - uy * ar.pad];
+        var mx = (p0[0] + p1[0]) / 2, my = (p0[1] + p1[1]) / 2;
+        var c = [mx - uy * L * ar.bow, my + ux * L * ar.bow];
+        var path = sv('path', { d: 'M' + p0[0] + ',' + p0[1] + ' Q' + c[0] + ',' + c[1] + ' ' + p1[0] + ',' + p1[1],
+          class: 'curly' + (ar.half ? ' half' : ''), 'marker-end': ar.half ? 'url(#mhHalf)' : 'url(#mhFull)' });
+        gArr.appendChild(path);
+        if (ar.lbl) {
+          var lt = sv('text', { x: (mx + c[0]) / 2, y: (my + c[1]) / 2, class: 'arrlbl', 'text-anchor': 'middle',
+            'dominant-baseline': 'central' });
+          lt.textContent = ar.lbl;
+          gArr.appendChild(lt);
+        }
+      });
+    }
+
+    var defs = sv('defs');
+    [['mhFull', 'M0,0 L8,3 L0,6 Z'], ['mhHalf', 'M0,0 L8,3 L1,3 Z']].forEach(function (d) {
+      var mk = sv('marker', { id: d[0], viewBox: '0 0 9 6', refX: 7, refY: 3, markerWidth: 7, markerHeight: 5,
+        orient: 'auto-start-reverse', markerUnits: 'strokeWidth' });
+      mk.appendChild(sv('path', { d: d[1], class: 'curlyhead' }));
+      defs.appendChild(mk);
+    });
+    svg.insertBefore(defs, svg.firstChild);
+    return svg;
+  }
+
+  Hub.mech = { Mol: Mol, arw: arw, frame: frame, render: render, list: {} };
+})();
+
+</script>
+<script>
+/* SPPS course: the mechanisms, as data for the engine in spps-mech.js.
+ * Each entry: { title, sub, frames: [...] }. Frames are drawn in order; the arrows on a frame
+ * are the ones that produce the next frame. */
+(function () {
+  'use strict';
+  var M = Hub.mech, Mol = M.Mol, arw = M.arw, frame = M.frame;
+  var L = M.list;
+
+  /* ============================================================ 1. Fmoc deprotection */
+  (function () {
+    /* fluorene: five-membered ring with C9 at the bottom, two benzo rings fused above */
+    function base() {
+      var m = Mol();
+      m.a('c9', 0, 0, '').a('c9a', -31, -23, '').a('c4b', -19, -60, '').a('c4a', 19, -60, '').a('c9b', 31, -23, '');
+      m.b('c9', 'c9a').b('c9a', 'c4b').b('c4b', 'c4a').b('c4a', 'c9b').b('c9b', 'c9');
+      m.benzo('la', 'c4b', 'c9a', 1);
+      m.benzo('rb', 'c9b', 'c4a', 1);
+      m.a('h9', -6, 38, 'H');
+      m.b('c9', 'h9');
+      /* CH2-O-C(=O)-NH-peptide */
+      m.a('ch2', 36, 20, '').a('o1', 70, 0, 'O', { lp: [250] }).a('cc', 104, 20, '')
+       .a('o2', 104, 58, 'O').a('n', 138, 0, 'N').a('hn', 138, -30, 'H');
+      m.b('c9', 'ch2').b('ch2', 'o1').b('o1', 'cc').b('cc', 'o2', { n: 2 }).b('cc', 'n').b('n', 'hn');
+      m.a('pep', 176, 20, 'Pep', { sz: 13 });
+      m.b('n', 'pep');
+      return m;
+    }
+    function piperidine(m, cx, cy, nlp) {
+      m.ring('pi', 6, cx, cy, 30, -90, { labels: { 0: 'N' } });
+      m.set('pi0', { lp: [nlp === undefined ? 90 : nlp] });
+      m.a('pih', cx, cy - 56, 'H');
+      m.b('pi0', 'pih');
+      return m;
+    }
+
+    var f1 = base();
+    piperidine(f1, -92, 84, 20);
+    f1.set('h9', { hl: true });
+    f1.t(-150, -70, 'Fmoc group', { muted: true, sz: 12 });
+
+    var f2 = base();
+    piperidine(f2, -92, 84, 20);
+    f2.drop('h9');
+    f2.set('c9', { charge: '-', cdir: 235, hl: true, lp: [200] });
+    f2.set('pi0', { charge: '+', cdir: -30, lp: null });
+    f2.a('pih2', -92, 28, 'H');
+    f2.b('pi0', 'pih2');
+
+    var f3 = Mol();
+    /* dibenzofulvene */
+    f3.a('c9', 0, 0, '').a('c9a', -31, -23, '').a('c4b', -19, -60, '').a('c4a', 19, -60, '').a('c9b', 31, -23, '');
+    f3.b('c9', 'c9a').b('c9a', 'c4b').b('c4b', 'c4a').b('c4a', 'c9b').b('c9b', 'c9');
+    f3.benzo('la', 'c4b', 'c9a', 1);
+    f3.benzo('rb', 'c9b', 'c4a', 1);
+    f3.a('ch2', 36, 20, '');
+    f3.b('c9', 'ch2', { n: 2, side: 1, hl: true });
+    f3.t(0, 62, 'dibenzofulvene', { muted: true, sz: 12 });
+    /* carbamate anion, to the right */
+    f3.a('o1', 150, 0, 'O', { charge: '-', cdir: 250, lp: [200, 300] }).a('cc', 184, 20, '')
+      .a('o2', 184, 58, 'O').a('n', 218, 0, 'N').a('hn', 218, -30, 'H').a('pep', 256, 20, 'Pep');
+    f3.b('o1', 'cc').b('cc', 'o2', { n: 2 }).b('cc', 'n').b('n', 'hn').b('n', 'pep');
+    f3.t(210, 92, 'carbamate anion', { muted: true, sz: 12 });
+
+    var f4 = Mol();
+    f4.a('co', 0, 0, '').a('cob', -36, 0, 'O').a('coc', 36, 0, 'O');
+    f4.b('co', 'cob', { n: 2 }).b('co', 'coc', { n: 2 });
+    f4.t(0, 40, 'carbon dioxide', { muted: true, sz: 12 });
+    f4.a('n2', 150, 0, 'H_2N', { hl: true, lp: [90] }).a('pep2', 190, 20, 'Pep');
+    f4.b('n2', 'pep2');
+    f4.t(170, 54, 'free amine, ready to couple', { muted: true, sz: 12 });
+
+    var f5 = Mol();
+    f5.a('c9', 0, 0, '').a('c9a', -31, -23, '').a('c4b', -19, -60, '').a('c4a', 19, -60, '').a('c9b', 31, -23, '');
+    f5.b('c9', 'c9a').b('c9a', 'c4b').b('c4b', 'c4a').b('c4a', 'c9b').b('c9b', 'c9');
+    f5.benzo('la', 'c4b', 'c9a', 1);
+    f5.benzo('rb', 'c9b', 'c4a', 1);
+    f5.a('ch2', 36, 20, '');
+    f5.b('c9', 'ch2');
+    f5.ring('pi', 6, 72, 46, 30, -90, { labels: { 0: 'N' } });
+    f5.b('ch2', 'pi0', { hl: true });
+    f5.a('h9', -6, 38, 'H');
+    f5.b('c9', 'h9');
+    f5.t(20, 108, 'DBF&ndash;piperidine adduct: the by-product you wash away', { muted: true, sz: 12 });
+    f5.set('ch2', { hl: true });
+
+    L.fmoc = {
+      title: 'Fmoc removal: E1cb elimination',
+      sub: '20% piperidine in DMF (or NBP), 2 &times; 5 min. This is the reaction you run most often.',
+      frames: [
+        frame(f1, {
+          arrows: [arw('pi0', 'h9', { bow: -0.2 }), arw('c9:h9', 'c9', { bow: 0.4 })],
+          caption: 'Piperidine takes the C9 proton',
+          note: 'The fluorene C9&ndash;H has a pK<sub>a</sub> around 22 because the carbanion it leaves behind is spread over both aromatic rings. Piperidine (pK<sub>aH</sub> 11) cannot deprotonate an ordinary C&ndash;H, but it can touch this one. Everything else about Fmoc follows from that single acidic proton.',
+          ask: 'Why is piperidine the base rather than, say, triethylamine?',
+          ans: 'Two reasons. It is a cyclic secondary amine, so it is a stronger and less hindered base than a trialkylamine, and it is also a good nucleophile, which matters in the last step: it mops up the dibenzofulvene by-product.'
+        }),
+        frame(f2, {
+          arrows: [arw('c9', 'c9~ch2', { bow: 0.3 }), arw('ch2:o1', 'o1', { bow: 0.35 })],
+          caption: 'The carbanion pushes out the carbamate',
+          note: 'The lone pair on C9 forms the C9=CH<sub>2</sub> &pi; bond and, in the same step, the CH<sub>2</sub>&ndash;O bond breaks. This is E1cb: deprotonate first (conjugate base), then eliminate. The driving force is that the leaving group is a stabilised carbamate anion.',
+          ask: 'What is the leaving group here?',
+          ans: 'The carbamate anion, Pep-NH-CO-O<sup>&minus;</sup>. Its negative charge is delocalised over two oxygens and the nitrogen, which is why a weak base is enough to set the whole cascade off.'
+        }),
+        frame(f3, {
+          arrows: [arw('o1', 'o1~cc', { bow: 0.3 }), arw('cc:n', 'n', { bow: -0.35 })],
+          caption: 'The carbamate loses CO<sub>2</sub>',
+          note: 'Carbamic acids and their salts are not isolable: the oxygen lone pair pushes in to make a second C=O and the C&ndash;N bond breaks, releasing carbon dioxide. That decarboxylation is spontaneous and fast at room temperature.',
+          ask: 'Where does the gas in your reaction vessel come from?',
+          ans: 'This step. On a big scale, or with an automated synthesiser, the CO<sub>2</sub> released during Fmoc removal is real and needs to vent.'
+        }),
+        frame(f4, {
+          arrows: [],
+          caption: 'A free amine and one equivalent of CO<sub>2</sub>',
+          note: 'The amine is picked up as the free base in the excess piperidine, not as a salt, so it is nucleophilic and ready for the next coupling. <strong>Do not neutralise anything.</strong> This is the key advantage of Fmoc over Boc chemistry, where every deprotection leaves an ammonium salt that has to be neutralised with base.',
+          ask: 'Compare this to Boc removal. What does Boc chemistry need that Fmoc does not?',
+          ans: 'Boc comes off with acid (TFA), so the amine is left as a TFA salt and needs a separate neutralisation step with a tertiary amine. Fmoc removal under basic conditions hands you the free amine directly, which is why Fmoc/tBu became the standard.'
+        }),
+        frame(f5, {
+          arrows: [],
+          caption: 'Piperidine mops up the dibenzofulvene',
+          note: 'Dibenzofulvene is a reactive Michael acceptor, and would otherwise alkylate your peptide&rsquo;s free amine. The excess piperidine adds to it instead and the adduct is washed away. That adduct is also what you are watching when a synthesiser monitors Fmoc removal by UV at 301 nm: the absorbance tells you how much Fmoc came off, and so how well the previous coupling went.',
+          ask: 'Your synthesiser reports a much smaller UV peak at residue 12 than at residue 11. What does that say?',
+          ans: 'Less Fmoc came off, so there was less Fmoc there to remove: coupling 11 was incomplete. It is a warning about the <em>previous</em> step, not this one. Repeat the coupling (double couple) before going on.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 2. Uronium activation + coupling */
+  (function () {
+    function acid(m, deprot) {
+      m.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('ob', 34, -20, 'O', { lp: [250, 330] })
+       .a('cal', -34, -20, '').a('r1', -34, -58, 'R', { sz: 13 }).a('nh', -74, 0, 'NHFmoc', { sz: 12.5 });
+      m.b('ca', 'oa', { n: 2 }).b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh');
+      if (!deprot) { m.a('oh', 68, 0, 'H'); m.b('ob', 'oh'); }
+      return m;
+    }
+    /* HBTU drawn as its reactive core: (Me2N)2C(+)-OBt */
+    function uronium(m, x, y) {
+      m.a('uc', x, y, '').a('un1', x - 44, y - 26, 'Me_2N', { sz: 12 })
+       .a('un2', x - 44, y + 26, 'Me_2N', { sz: 12, charge: '+', cdir: 90 })
+       .a('uo', x + 36, y, 'O', { lp: [90] }).a('bt', x + 76, y, 'Bt', { sz: 13 });
+      m.b('uc', 'un1').b('uc', 'un2', { n: 2 }).b('uc', 'uo').b('uo', 'bt');
+      return m;
+    }
+
+    var g1 = acid(Mol(), false);
+    g1.a('bn', 0, 110, 'N', { lp: [0] }).a('bi1', -40, 130, 'iPr', { sz: 12 }).a('bi2', 40, 130, 'iPr', { sz: 12 })
+      .a('be', 0, 72, 'Et', { sz: 12 });
+    g1.b('bn', 'bi1').b('bn', 'bi2').b('bn', 'be');
+    g1.set('oh', { hl: true });
+    g1.cap('DIPEA takes the acidic proton; nothing is activated yet');
+
+    var g2 = acid(Mol(), true);
+    g2.set('ob', { charge: '-', cdir: 0, lp: [250, 330] });
+    g2.set('oa', { hl: true }); g2.set('ob', { hl: true });
+    uronium(g2, 184, 74);
+    g2.t(260, 40, 'HBTU core', { muted: true, sz: 11.5 });
+    g2.cap('a carboxylate and a very electrophilic uronium carbon');
+
+    var g3 = Mol();
+    g3.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('ob', 34, -20, 'O').a('cal', -34, -20, '')
+      .a('r1', -34, -58, 'R').a('nh', -74, 0, 'NHFmoc', { sz: 12.5 });
+    g3.b('ca', 'oa', { n: 2 }).b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh');
+    g3.a('uc', 68, 0, '').a('un1', 108, -24, 'NMe_2', { sz: 12 }).a('un2', 108, 24, 'NMe_2', { sz: 12, charge: '+', cdir: 90 });
+    g3.b('ob', 'uc').b('uc', 'un1').b('uc', 'un2', { n: 2 });
+    g3.set('ca', { hl: true }); g3.set('ob', { hl: true });
+    g3.a('bt', -30, -110, 'Bt', { sz: 13, charge: '-', cdir: 0, lp: [180] });
+    g3.t(-30, -136, 'benzotriazolate, released', { muted: true, sz: 11.5 });
+    g3.cap('O-acylisouronium: too reactive to meet your peptide');
+
+    var g4 = Mol();
+    g4.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('ob', 34, -20, 'O').a('cal', -34, -20, '')
+      .a('r1', -34, -58, 'R').a('nh', -74, 0, 'NHFmoc', { sz: 12.5 }).a('bt', 72, -20, 'Bt', { sz: 13 });
+    g4.b('ca', 'oa', { n: 2 }).b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh').b('ob', 'bt');
+    g4.set('ca', { hl: true });
+    g4.a('tc', 190, -60, '').a('tn1', 150, -84, 'Me_2N', { sz: 12 }).a('tn2', 230, -84, 'NMe_2', { sz: 12 })
+      .a('to', 190, -22, 'O');
+    g4.b('tc', 'tn1').b('tc', 'tn2').b('tc', 'to', { n: 2 });
+    g4.t(190, 6, 'tetramethylurea', { muted: true, sz: 11.5 });
+    /* incoming amine on resin */
+    g4.a('n', 10, 104, 'H_2N', { lp: [90] }).a('pep', 58, 124, 'Pep', { sz: 13 }).a('res', 110, 104, 'resin', { sz: 12 });
+    g4.b('n', 'pep').b('pep', 'res', { dash: true, dim: true });
+    g4.set('n', { hl: true });
+    g4.cap('OBt active ester (left) meets the resin-bound amine (below)');
+
+    var g5 = Mol();
+    g5.a('ca', 0, 0, '').a('oa', -14, -42, 'O', { charge: '-', cdir: 180, lp: [60, 120] })
+      .a('ob', 40, -22, 'O').a('bt', 80, -22, 'Bt', { sz: 13 })
+      .a('cal', -38, 24, '').a('r1', -38, 62, 'R', { sz: 13 }).a('nh', -78, 4, 'NHFmoc', { sz: 12.5 })
+      .a('n', 28, 36, 'N', { charge: '+', cdir: 0 }).a('hn', 6, 70, 'H').a('pep', 62, 62, 'Pep', { sz: 13 });
+    g5.b('ca', 'oa').b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh').b('ob', 'bt')
+      .b('ca', 'n', { hl: true }).b('n', 'hn').b('n', 'pep');
+    g5.cap('tetrahedral intermediate');
+
+    var g6 = Mol();
+    g6.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('cal', -34, -20, '').a('r1', -34, -58, 'R')
+      .a('nh', -74, 0, 'NHFmoc', { sz: 12.5 }).a('n', 34, -20, 'N', { hl: true }).a('hn', 34, -52, 'H')
+      .a('pep', 72, 0, 'Pep', { sz: 13 }).a('res', 118, -20, 'resin', { sz: 12 });
+    g6.b('ca', 'oa', { n: 2 }).b('ca', 'cal').b('cal', 'r1').b('cal', 'nh').b('ca', 'n', { hl: true })
+      .b('n', 'hn').b('n', 'pep').b('pep', 'res', { dash: true, dim: true });
+    g6.cap('new amide bond; HOBt is released and washed away');
+
+    L.coupling = {
+      title: 'Coupling with a uronium salt (HBTU / HATU / COMU)',
+      sub: 'Fmoc-AA-OH + HBTU + DIPEA in DMF, then the resin-bound amine. The workhorse of the lab.',
+      frames: [
+        frame(g1, {
+          arrows: [arw('bn', 'oh', { bow: -0.3 }), arw('ob:oh', 'ob', { bow: 0.35 })],
+          caption: 'DIPEA deprotonates the acid',
+          note: 'Nothing happens until the acid is a carboxylate: a neutral COOH is a poor nucleophile. DIPEA (H&uuml;nig&rsquo;s base) is chosen because it is a strong base but too hindered to attack any of the electrophiles floating around. You normally use about 2 equivalents of base to 1 of coupling reagent.',
+          ask: 'What goes wrong if you use far too much DIPEA?',
+          ans: 'Excess base promotes racemisation (through the oxazolone, mechanism 4) and, with uronium reagents, can speed up guanidinylation of your free amine. More base is not more coupling.'
+        }),
+        frame(g2, {
+          arrows: [arw('ob', 'uc', { bow: -0.3 })],
+          caption: 'The carboxylate attacks the uronium carbon',
+          note: 'HBTU, HATU and COMU all present the same electrophile: a carbon flanked by two NMe<sub>2</sub> groups and carrying a good leaving group (OBt, OAt or Oxyma). The carboxylate oxygen attacks it and displaces the benzotriazolate.',
+          ask: 'HBTU is drawn here as the uronium (O-bound) form. Does the aminium (N-bound) form matter?',
+          ans: 'Only a little in practice: crystallography showed HBTU and HATU are mostly the N-bound guanidinium form in the solid state, but both forms deliver the same active ester. The form matters for one thing &ndash; the N-bound form is the one that caps your peptide as a guanidine if you pre-mix wrongly.'
+        }),
+        frame(g3, {
+          arrows: [arw('bt', 'ca', { bow: 0.38 }), arw('ca:oa', 'oa', { bow: 0.35 })],
+          caption: 'Benzotriazolate swaps in to give the active ester',
+          note: 'The O-acylisouronium is far too reactive to meet your peptide directly: it would racemise and over-react. The released HOBt anion attacks it, expelling tetramethylurea, and you get a clean, well-behaved OBt ester. HOBt/HOAt are therefore not just additives, they are the real acylating species.',
+          ask: 'Why does HATU couple faster and more cleanly than HBTU?',
+          ans: 'HATU uses HOAt, which has a ring nitrogen next to the ester oxygen. That nitrogen hydrogen-bonds to the incoming amine and delivers it to the carbonyl (a neighbouring-group effect), so the ester is both more reactive and less prone to racemisation.'
+        }),
+        frame(g4, {
+          arrows: [arw('n', 'ca', { bow: -0.3 })],
+          caption: 'The resin-bound amine attacks the active ester',
+          note: 'This is the only step that involves your growing peptide. It is a nucleophilic acyl substitution: the amine adds to the carbonyl carbon. Everything before it was about making a carbonyl electrophilic enough for a neutral amine to attack at room temperature.',
+          ask: 'The amine is on the resin and the ester is in solution. What does that mean practically?',
+          ans: 'You use a large excess of the activated amino acid (typically 3&ndash;5 equivalents) to drive the reaction, because you cannot purify the resin-bound product &ndash; you can only wash it. Excess reagent is the price of not being able to chromatograph.'
+        }),
+        frame(g5, {
+          arrows: [arw('oa', 'ca~oa', { bow: 0.5, pad: 7 }), arw('ca:ob', 'ob', { bow: 0.4, pad: 7 })],
+          caption: 'The tetrahedral intermediate collapses',
+          note: 'The alkoxide pushes back down to re-form the C=O and ejects the OBt. A proton is lost from the nitrogen along the way (to HOBt or DIPEA), giving the neutral amide.',
+          ask: 'Why is OBt a good leaving group when a plain alkoxide is not?',
+          ans: 'Its negative charge is delocalised into the benzotriazole ring system, so HOBt is a weak acid (pK<sub>a</sub> ~4.6) and its conjugate base is stable. The same logic explains pentafluorophenyl and NHS esters.'
+        }),
+        frame(g6, {
+          arrows: [],
+          caption: 'The amide bond is made',
+          note: 'The chain is one residue longer and still carries an Fmoc group, ready for the next deprotection. Wash, test with Kaiser or chloranil, and move on. This cycle &ndash; deprotect, wash, couple, wash &ndash; is the whole of linear SPPS.',
+          ask: 'Your Kaiser test after this coupling is still blue. What are your options?',
+          ans: 'Blue means free amine, so the coupling is incomplete. Couple again (double couple), this time with fresh reagent and possibly a stronger one such as HATU or PyAOP, or heat it; if it still will not go, cap with acetic anhydride so the failed chains stop growing and give a clean truncated impurity instead of a deletion.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 3. Carbodiimide / Oxyma */
+  (function () {
+    var d1 = Mol();
+    d1.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('ob', 34, -20, 'O', { charge: '-', cdir: 300, lp: [60, 180] })
+      .a('cal', -34, -20, '').a('r1', -34, -58, 'R').a('nh', -74, 0, 'NHFmoc', { sz: 12.5 });
+    d1.b('ca', 'oa', { n: 2 }).b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh');
+    d1.a('dn1', 130, -40, 'N').a('dc', 170, -40, '').a('dn2', 210, -40, 'N')
+      .a('di1', 130, -78, 'iPr', { sz: 12 }).a('di2', 210, -78, 'iPr', { sz: 12 });
+    d1.b('dn1', 'dc', { n: 2 }).b('dc', 'dn2', { n: 2 }).b('dn1', 'di1').b('dn2', 'di2');
+    d1.t(170, -8, 'DIC', { muted: true, sz: 12 });
+    d1.set('dc', { hl: true });
+    d1.cap('a carboxylate and a carbodiimide');
+
+    var d2 = Mol();
+    d2.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('ob', 34, -20, 'O').a('cal', -34, -20, '')
+      .a('r1', -34, -58, 'R').a('nh', -74, 0, 'NHFmoc', { sz: 12.5 });
+    d2.b('ca', 'oa', { n: 2 }).b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh');
+    d2.a('dc', 68, 0, '').a('dn1', 68, 40, 'N').a('dh', 36, 62, 'H').a('di1', 108, 62, 'iPr', { sz: 12 })
+      .a('dn2', 102, -22, 'N', { lp: [330] }).a('di2', 142, -4, 'iPr', { sz: 12 });
+    d2.b('ob', 'dc').b('dc', 'dn1').b('dn1', 'dh').b('dn1', 'di1').b('dc', 'dn2', { n: 2 }).b('dn2', 'di2');
+    d2.set('ca', { hl: true });
+    d2.a('ox', -84, 76, 'Oxyma&ndash;O', { sz: 12.5, charge: '-', cdir: 180, lp: [20] });
+    d2.set('ox', { hl: true });
+    d2.cap('O-acylisourea: reactive, and the cause of every side reaction below');
+
+    var d3 = Mol();
+    d3.a('ca', 0, 0, '').a('oa', 0, 38, 'O').a('ob', 34, -20, 'O').a('cal', -34, -20, '')
+      .a('r1', -34, -58, 'R').a('nh', -74, 0, 'NHFmoc', { sz: 12.5 }).a('ox', 92, -20, 'Oxyma', { sz: 12.5 });
+    d3.b('ca', 'oa', { n: 2 }).b('ca', 'ob').b('ca', 'cal').b('cal', 'r1').b('cal', 'nh').b('ob', 'ox');
+    d3.set('ca', { hl: true });
+    d3.cap('Oxyma active ester, plus diisopropylurea (the white solid in your syringe)');
+
+    var d4 = Mol();
+    d4.a('n', 0, 0, 'N').a('i1', -40, 22, 'iPr', { sz: 12 })
+      .a('uc', 0, -40, '').a('uo', -36, -62, 'O').a('un', 36, -62, 'NH').a('ui', 76, -40, 'iPr', { sz: 12 })
+      .a('ac', 40, 24, '').a('ao', 40, 62, 'O').a('cal', 80, 2, '').a('r', 80, -36, 'R')
+      .a('nf', 122, 24, 'NHFmoc', { sz: 12.5 });
+    d4.b('n', 'i1').b('n', 'uc').b('uc', 'uo', { n: 2 }).b('uc', 'un').b('un', 'ui')
+      .b('n', 'ac', { hl: true }).b('ac', 'ao', { n: 2 }).b('ac', 'cal').b('cal', 'r').b('cal', 'nf');
+    d4.cap('N-acylurea: the acyl group has migrated to nitrogen and is lost for good');
+
+    L.carbodiimide = {
+      title: 'Carbodiimide coupling: DIC with Oxyma',
+      sub: 'The cheaper, safer route, and the standard for green SPPS in NBP. Same chemistry, no explosive triazoles.',
+      frames: [
+        frame(d1, {
+          arrows: [arw('ob', 'dc', { bow: -0.3 }), arw('dc:dn1', 'dn1', { bow: 0.3 })],
+          caption: 'The carboxylate adds across the carbodiimide',
+          note: 'A carbodiimide is a dehydrating agent: its central carbon is electrophilic and the nitrogens are basic. The carboxylate adds to that carbon and picks up the proton, giving an O-acylisourea.',
+          ask: 'DIC rather than DCC. Why?',
+          ans: 'Both work, but dicyclohexylurea from DCC is a solid that clogs frits and is almost impossible to wash out of resin; diisopropylurea from DIC is far more soluble in DMF. DIC is also a liquid, so it is easy to dispense.'
+        }),
+        frame(d2, {
+          arrows: [arw('ox', 'ca', { bow: -0.35 }), arw('ca:oa', 'oa', { bow: 0.3 })],
+          caption: 'Oxyma converts it to a tamer active ester',
+          note: 'Left alone, the O-acylisourea racemises and rearranges. Oxyma (ethyl cyano(hydroxyimino)acetate) traps it immediately as an active ester, exactly as HOBt does in the uronium route. Oxyma is as effective as HOBt and is not explosive, which is why it has largely replaced it.',
+          ask: 'Why not just add the O-acylisourea to the resin and save a reagent?',
+          ans: 'You would get racemisation and N-acylurea (the next frame). The additive is not optional in practice &ndash; DIC alone gives noticeably more epimerisation, especially for Cys and His.'
+        }),
+        frame(d3, {
+          arrows: [],
+          caption: 'Coupling then proceeds as before',
+          note: 'The amine attacks this ester exactly as in the uronium mechanism. The group&rsquo;s own work shows this coupling runs well in N-butyl-2-pyrrolidinone (NBP) instead of DMF, including for the on-resin steps that come after the linear chain is built (Malone et al., <em>Org. Biomol. Chem.</em> 2026, DOI 10.1039/d5ob01890k).',
+          ask: 'Why does the solvent matter so much here?',
+          ans: 'DMF is a reproductive toxin and is under REACH restriction, and SPPS uses enormous volumes of it for washing. NBP and similar amides solvate the resin and dissolve the reagents well enough to replace it, which is the single biggest change you can make to the environmental footprint of a synthesis.'
+        }),
+        frame(d4, {
+          arrows: [],
+          caption: 'The side reaction to know: N-acylurea',
+          note: 'If the O-acylisourea lingers, the acyl group migrates from oxygen to the neighbouring nitrogen. The resulting N-acylurea is unreactive: that amino acid is wasted and the chain does not grow. The fix is always the same &ndash; add the additive, keep the pre-activation time short, and do not pre-activate in a solvent such as DCM where the intermediate is long-lived.',
+          ask: 'You see a persistent deletion of one residue and a white solid in the syringe. Diagnosis?',
+          ans: 'The white solid is just diisopropylurea, which is normal. The deletion is the real problem: suspect N-acylurea formation or simple steric failure. Pre-activate for 1&ndash;2 minutes only, use fresh Oxyma, and double couple.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 4. Racemisation via the oxazolone */
+  (function () {
+    function act(m) {
+      m.a('pep', -168, 20, 'Pep', { sz: 13 }).a('cam', -124, 0, '').a('oam', -124, -40, 'O', { lp: [100] })
+       .a('nam', -80, 20, 'N').a('hn', -80, 58, 'H').a('cal', -40, 0, '')
+       .a('r1', -56, -38, 'R', { sz: 13 }).a('hal', -16, 36, 'H')
+       .a('ca', 0, 20, '').a('oa', 0, 60, 'O').a('lg', 40, 0, 'OBt', { sz: 12.5 });
+      m.b('pep', 'cam').b('cam', 'oam', { n: 2 }).b('cam', 'nam').b('nam', 'hn').b('nam', 'cal')
+       .b('cal', 'r1').b('cal', 'hal', { s: 'wedge' }).b('cal', 'ca').b('ca', 'oa', { n: 2 }).b('ca', 'lg');
+      return m;
+    }
+    var r1 = act(Mol());
+    r1.set('oam', { hl: true }); r1.set('ca', { hl: true });
+    r1.cap('an activated residue whose nitrogen carries an acyl group');
+
+    /* oxazolone */
+    function oxaz(m, cx, cy) {
+      m.ring('ox', 5, cx, cy, 34, -90, { labels: { 0: '', 1: 'O', 2: '', 3: 'N' } });
+      /* ox0 = C4 (top), ox1 = O1, ox2 = C2?? keep simple: map below */
+      return m;
+    }
+    var r2 = Mol();
+    /* five-membered oxazol-5(4H)-one: C5(=O)-O1-C2(=N3)-... draw explicitly */
+    r2.a('c5', 0, 0, '').a('o1', 32, -23, 'O').a('c2', 20, -62, '').a('n3', -20, -62, 'N').a('c4', -32, -23, '');
+    r2.b('c5', 'o1').b('o1', 'c2').b('c2', 'n3', { n: 2, cen: [0, -34] }).b('n3', 'c4').b('c4', 'c5');
+    r2.a('o5', 0, 40, 'O');
+    r2.b('c5', 'o5', { n: 2 });
+    r2.a('c2r', 46, -92, 'Pep', { sz: 13 });
+    r2.b('c2', 'c2r');
+    r2.a('h4', -58, 6, 'H').a('r4', -72, -46, 'R', { sz: 13 });
+    r2.b('c4', 'h4', { s: 'wedge', hl: true }).b('c4', 'r4');
+    r2.set('c4', { hl: true });
+    r2.cap('oxazol-5(4H)-one: the C4&ndash;H is now very acidic');
+    r2.a('bn', -136, 30, 'B', { sz: 13, charge: '-', cdir: 180, lp: [20] });
+
+    var r3 = Mol();
+    r3.a('c5', 0, 0, '').a('o1', 32, -23, 'O').a('c2', 20, -62, '').a('n3', -20, -62, 'N').a('c4', -32, -23, '');
+    r3.b('c5', 'o1').b('o1', 'c2').b('c2', 'n3').b('n3', 'c4', { n: 2, cen: [0, -34], hl: true }).b('c4', 'c5');
+    r3.a('o5', 0, 40, 'O');
+    r3.b('c5', 'o5', { n: 2 });
+    r3.a('c2r', 46, -92, 'Pep', { sz: 13 });
+    r3.b('c2', 'c2r');
+    r3.a('r4', -70, -16, 'R', { sz: 13 });
+    r3.b('c4', 'r4');
+    r3.set('n3', { label: 'N' });
+    r3.cap('flat, conjugated enol: the stereocentre is gone');
+    r3.set('c4', { hl: true });
+    r3.a('bh', -124, -40, 'B&ndash;H', { sz: 12.5 });
+
+    var r4 = Mol();
+    r4.a('c5', 0, 0, '').a('o1', 32, -23, 'O').a('c2', 20, -62, '').a('n3', -20, -62, 'N').a('c4', -32, -23, '');
+    r4.b('c5', 'o1').b('o1', 'c2').b('c2', 'n3', { n: 2, cen: [0, -34] }).b('n3', 'c4').b('c4', 'c5');
+    r4.a('o5', 0, 40, 'O');
+    r4.b('c5', 'o5', { n: 2 });
+    r4.a('c2r', 46, -92, 'Pep', { sz: 13 });
+    r4.b('c2', 'c2r');
+    r4.a('h4', -58, 6, 'H').a('r4', -72, -46, 'R', { sz: 13 });
+    r4.b('c4', 'h4', { s: 'hash', hl: true }).b('c4', 'r4');
+    r4.set('c4', { hl: true });
+    r4.cap('reprotonation on either face: a D/L mixture, which the amine then opens');
+
+    L.racemisation = {
+      title: 'Racemisation through the oxazolone',
+      sub: 'The side reaction that quietly ruins stereochemistry. Worst for Cys and His, and for any pre-formed segment.',
+      frames: [
+        frame(r1, {
+          arrows: [arw('oam', 'ca', { bow: -0.42 }), arw('ca:lg', 'lg', { bow: 0.4 })],
+          caption: 'The neighbouring amide oxygen cyclises onto the activated carbonyl',
+          note: 'An activated acid whose nitrogen carries an <em>acyl</em> group (a peptide, an acetyl, a Bz) can cyclise: the amide oxygen is nucleophilic enough to displace the leaving group and close a five-membered ring. A carbamate nitrogen (Fmoc, Boc) does this far less readily, which is the deep reason Fmoc amino acids are relatively safe to activate.',
+          ask: 'Why do single Fmoc-amino acids racemise much less than peptide fragments?',
+          ans: 'Fmoc is a carbamate, so the oxygen that would have to attack is part of a delocalised carbamate and the resulting oxazolone is destabilised. Couple a <em>fragment</em>, where the N-terminus of the activated residue is a real amide, and oxazolone formation becomes easy &ndash; which is why fragment condensation is done at glycine or proline junctions where there is no stereocentre to lose.'
+        }),
+        frame(r2, {
+          arrows: [arw('bn', 'h4', { bow: -0.25 }), arw('c4:h4', 'c4', { bow: 0.35 })],
+          caption: 'The ring makes C4&ndash;H acidic, and base removes it',
+          note: 'In the oxazolone, the C4 proton sits between a C=N and a C=O: deprotonation gives a fully conjugated, aromatic-like anion. Any base present &ndash; DIPEA, the incoming amine, piperidine &ndash; can take it.',
+          ask: 'Which amino acids are worst, and why?',
+          ans: 'Cysteine and histidine. Cys because the &beta;-thioether/thiol stabilises the carbanion and its C&alpha;&ndash;H is more acidic; His because its own imidazole nitrogen acts as an internal base and deprotonates C&alpha; intramolecularly. Both are usually coupled with less base, at lower temperature, and with DIC/Oxyma rather than a uronium salt plus a lot of DIPEA.'
+        }),
+        frame(r3, {
+          arrows: [arw('bh', 'c4', { bow: 0.3, lbl: '' })],
+          caption: 'The stereocentre has been destroyed',
+          note: 'The planar intermediate has no memory of which face the R group was on. Everything from here is a coin toss.',
+          ask: 'If racemisation is reversible deprotonation, why does the damage accumulate?',
+          ans: 'Because the protonation is not selective. Each cycle through the flat intermediate scrambles a little more, so long pre-activation times, excess base and heat all raise the D content. Time at the activated stage is the variable you control.'
+        }),
+        frame(r4, {
+          arrows: [],
+          caption: 'An epimer you cannot separate later',
+          note: 'The D-epimer has the same mass as your product, so mass spectrometry will not see it. It shows as a shoulder or a second peak by analytical HPLC, or needs chiral analysis of the hydrolysate to quantify. Prevention is the only cure: short pre-activation, the minimum base, HOAt/Oxyma additives, room temperature or below for Cys and His, and never activate a peptide fragment at a stereocentre.',
+          ask: 'Your HPLC shows two peaks of equal mass after coupling Cys. What do you change first?',
+          ans: 'Drop the base (use DIC/Oxyma with no tertiary amine at all, or 1 equivalent of a weaker base such as 2,4,6-collidine), keep the coupling at room temperature or below, and shorten pre-activation. Pre-formed Fmoc-Cys(Trt)-OPfp or a DIC/Oxyma protocol is the standard answer.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 5. Aspartimide */
+  (function () {
+    var a1 = Mol();
+    /* backbone left to right, Asp side chain hanging below */
+    a1.a('pep1', -196, 0, 'Pep', { sz: 13 }).a('n1', -152, -20, 'N').a('h1', -152, -58, 'H')
+      .a('ca', -112, 0, '').a('cc', -72, -20, '').a('oc', -72, -58, 'O')
+      .a('n2', -32, 0, 'N').a('h2', -32, 40, 'H').a('cn', 8, -20, '').a('pep2', 52, 0, 'Pep', { sz: 13 });
+    a1.b('pep1', 'n1').b('n1', 'h1').b('n1', 'ca').b('ca', 'cc').b('cc', 'oc', { n: 2 }).b('cc', 'n2')
+      .b('n2', 'h2').b('n2', 'cn').b('cn', 'pep2');
+    a1.a('cb', -112, 46, '').a('cg', -148, 68, '').a('og', -148, 108, 'O').a('tbu', -188, 46, 'OtBu', { sz: 12.5 });
+    a1.b('ca', 'cb').b('cb', 'cg').b('cg', 'og', { n: 2 }).b('cg', 'tbu');
+    a1.set('n2', { hl: true }); a1.set('cg', { hl: true });
+    a1.cap('Asp(OtBu): the side-chain ester and the next amide NH are close in space');
+
+    var a2 = Mol();
+    a2.ring('s', 5, 0, 0, 44, -90, { labels: { 0: 'N' } });
+    a2.a('o1', 96, -4, 'O').a('o4', -96, -4, 'O');
+    a2.b('s1', 'o1', { n: 2 }).b('s4', 'o4', { n: 2 });
+    a2.a('pepn', 0, -86, 'Pep', { sz: 13 }).a('nca', -44, 76, 'HN', { sz: 13 }).a('pepc', -84, 96, 'Pep', { sz: 13 });
+    a2.b('s0', 'pepn').b('s3', 'nca').b('nca', 'pepc');
+    a2.set('s0', { hl: true }); a2.set('s1', { hl: true }); a2.set('s4', { hl: true });
+    a2.a('nuR', 150, 50, 'Nu', { sz: 13, charge: '-', cdir: 0, lp: [160] });
+    a2.a('nuL', -150, 50, 'Nu', { sz: 13, charge: '-', cdir: 180, lp: [20] });
+    a2.cap('aspartimide: a five-membered imide built into the backbone');
+
+    var a3 = Mol();
+    a3.t(0, -86, 'the ring opens at either carbonyl', { sz: 13, bold: true, muted: false });
+    a3.t(-150, -40, '&alpha;-peptide: what you wanted', { muted: true, sz: 12 });
+    a3.t(-150, -16, 'attack at the backbone carbonyl', { muted: true, sz: 11.5 });
+    a3.t(150, -40, '&beta;-peptide: backbone one atom longer', { muted: true, sz: 12 });
+    a3.t(150, -16, 'attack at the side-chain carbonyl', { muted: true, sz: 11.5 });
+    a3.t(0, 26, 'roughly 1 : 2 in favour of the &beta;-isomer, plus the piperidide', { sz: 12.5, muted: false });
+    a3.t(0, 56, 'all of them have your peptide&rsquo;s mass (+67 for the piperidide)', { muted: true, sz: 12 });
+    a3.t(0, 82, 'and the C&alpha; can racemise while the ring is open', { muted: true, sz: 12 });
+
+    L.aspartimide = {
+      title: 'Aspartimide formation',
+      sub: 'The classic Asp problem. Asp-Gly is the worst sequence in peptide chemistry.',
+      frames: [
+        frame(a1, {
+          arrows: [arw('n2', 'cg', { bow: 0.42 }), arw('cg:tbu', 'tbu', { bow: -0.55, pad: 9 })],
+          caption: 'The downstream amide nitrogen attacks the side-chain ester',
+          note: 'Piperidine deprotonates the backbone amide NH, and the resulting amide anion is perfectly placed to close a five-membered ring onto the Asp side-chain ester, expelling tert-butoxide. Five-membered rings form fast: this is intramolecular, so it competes easily with anything intermolecular.',
+          ask: 'Why is Asp-Gly so much worse than, say, Asp-Val?',
+          ans: 'Glycine has no side chain, so there is nothing to block the nitrogen&rsquo;s approach and no conformational penalty to cyclisation. &beta;-branched or bulky following residues slow it down a lot. Asn-Gly can do the same thing, and Asn-Gly deamidation in proteins has exactly this mechanism.'
+        }),
+        frame(a2, {
+          arrows: [arw('nuR', 's1', { bow: 0.3 }), arw('nuL', 's4', { bow: -0.3 })],
+          caption: 'Nucleophiles open the imide at either end',
+          note: 'The aspartimide itself is a transient species: piperidine, hydroxide or water opens it. But the ring is symmetric in the sense that both carbonyls are available, so you get a mixture of the &alpha;-peptide (the one you wanted) and the &beta;-peptide, in which the backbone now runs through the side-chain carbon. Piperidine gives a piperidide, +67 Da.',
+          ask: 'Every Fmoc deprotection exposes the peptide to piperidine. What does that imply?',
+          ans: 'That aspartimide accumulates with each remaining cycle, so the damage is worst when Asp is near the C-terminus of a long peptide. Every subsequent deprotection is another chance to cyclise.'
+        }),
+        frame(a3, {
+          arrows: [],
+          caption: 'How to stop it',
+          note: 'In order of how often you will use them: swap OtBu for a more hindered ester (OMpe, or the 3-methylpent-3-yl ester); add 0.1 M Oxyma or 5% formic acid to the piperidine solution, or use piperazine, to cut the basicity; protect the offending backbone amide with Dmb or Hmb (Fmoc-Asp(OtBu)-(Dmb)Gly-OH is sold as a dipeptide for exactly this); keep deprotections short and at room temperature.',
+          ask: 'You find a +67 Da peak and a pair of closely eluting isomers. What happened, and can you fix it after the fact?',
+          ans: 'Aspartimide, opened by piperidine (+67) and by water (the &alpha;/&beta; pair). You cannot fix it afterwards &ndash; the &beta;-peptide is a different molecule and usually co-elutes. Resynthesise with Dmb on the following glycine or with OMpe protection.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 6. Diketopiperazine */
+  (function () {
+    var k1 = Mol();
+    k1.a('n', -40, 0, 'N', { lp: [120], hl: true }).a('h1', -40, -34, 'H').a('h1b', -74, 20, 'H')
+      .a('ca2', -6, 20, '').a('r2', -6, 58, 'R', { sz: 13 }).a('cc2', 28, 0, '').a('o2', 28, -38, 'O')
+      .a('n1', 62, 20, 'N').a('hn1', 62, 58, 'H').a('ca1', 96, 0, '').a('r1', 96, -38, 'R', { sz: 13 })
+      .a('cc1', 130, 20, '').a('o1', 130, 58, 'O').a('oe', 164, 0, 'O').a('res', 200, 20, 'resin', { sz: 12.5 });
+    k1.b('n', 'h1').b('n', 'h1b').b('n', 'ca2').b('ca2', 'r2').b('ca2', 'cc2').b('cc2', 'o2', { n: 2 })
+      .b('cc2', 'n1').b('n1', 'hn1').b('n1', 'ca1').b('ca1', 'r1').b('ca1', 'cc1').b('cc1', 'o1', { n: 2 })
+      .b('cc1', 'oe').b('oe', 'res');
+    k1.set('cc1', { hl: true });
+    k1.t(60, 92, 'the dipeptide stage: a free amine and an ester, six atoms apart', { muted: true, sz: 12 });
+
+    var k2 = Mol();
+    k2.ring('d', 6, 0, 0, 40, -90, { labels: { 0: 'N', 3: 'N' } });
+    k2.a('oa', 70, -44, 'O').a('ob', -70, 44, 'O');
+    k2.b('d1', 'oa', { n: 2 }).b('d4', 'ob', { n: 2 });
+    k2.a('ha', 0, -66, 'H').a('hb', 0, 66, 'H');
+    k2.b('d0', 'ha').b('d3', 'hb');
+    k2.a('ra', -56, -46, 'R', { sz: 13 }).a('rb', 56, 46, 'R', { sz: 13 });
+    k2.b('d5', 'ra').b('d2', 'rb');
+    k2.t(0, 96, 'diketopiperazine: your dipeptide, cleaved off the resin as a cyclic by-product', { muted: true, sz: 12 });
+    k2.a('oh', 120, 10, 'HO&ndash;resin', { sz: 12.5, dim: true });
+
+    L.dkp = {
+      title: 'Diketopiperazine formation',
+      sub: 'Loses your first two residues off the resin, at exactly one point in the synthesis: after the second Fmoc removal.',
+      frames: [
+        frame(k1, {
+          arrows: [arw('n', 'cc1', { bow: -0.35 }), arw('cc1:o1', 'o1', { bow: 0.3 })],
+          caption: 'The new N-terminal amine attacks the resin ester',
+          note: 'After the second Fmoc removal, the free &alpha;-amine and the ester that anchors residue 1 to the resin are set up for a six-membered transition state. The amine attacks, the resin leaves as an alkoxide, and the dipeptide walks off the solid support as a cyclic diamide.',
+          ask: 'Why is this a problem only at the dipeptide stage?',
+          ans: 'Because only then is the amine six atoms from the ester. Once residue 3 is on, the amine is too far away and the ring that would form is too large. The risk window is one deprotection long &ndash; but if it happens, you lose a large fraction of your chains.'
+        }),
+        frame(k2, {
+          arrows: [],
+          caption: 'A clean, unreactive ring and a bare resin',
+          note: 'The worst sequences are those that favour the cis-amide needed to close the ring: Pro or Gly at position 2, and D-amino acids at position 1. Remedies: use 2-chlorotrityl resin (bulky, and the ester is much more hindered), introduce the first two residues as a pre-formed Fmoc-dipeptide, shorten the second deprotection, or neutralise and couple residue 3 immediately in the same pot.',
+          ask: 'You are making a peptide ending in -Gly-Pro on a Wang resin and recover almost nothing. What is the single best change?',
+          ans: 'Move to 2-chlorotrityl chloride resin. It both suppresses DKP sterically and lets you cleave with very dilute acid later. Coupling residue 3 straight after deprotection, without a long wash, also helps.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 7. TFA cleavage and scavengers */
+  (function () {
+    var c1 = Mol();
+    /* tBu ester on a Glu side chain + TFA */
+    c1.a('cg', -70, 0, '').a('og', -70, 38, 'O').a('o', -36, -20, 'O').a('cq', -2, 0, '')
+      .a('m1', -2, 38, 'Me', { sz: 12 }).a('m2', 32, -20, 'Me', { sz: 12 }).a('m3', -2, -38, 'Me', { sz: 12 })
+      .a('pep', -104, -20, 'Pep', { sz: 13 });
+    c1.b('cg', 'og', { n: 2 }).b('cg', 'o').b('o', 'cq').b('cq', 'm1').b('cq', 'm2').b('cq', 'm3').b('cg', 'pep');
+    c1.set('o', { lp: [250], hl: true });
+    c1.a('tfa', -58, 96, 'F_3C&ndash;CO&ndash;O', { sz: 13 }).a('tfah', 10, 96, 'H');
+    c1.b('tfa', 'tfah');
+    c1.t(-30, 126, 'TFA (95%)', { muted: true, sz: 11.5 });
+    c1.t(-40, -70, 'tert-butyl ester on an Asp/Glu side chain', { muted: true, sz: 12 });
+
+    var c2 = Mol();
+    c2.a('cg', -70, 0, '').a('og', -70, 38, 'O').a('o', -36, -20, 'O', { charge: '+', cdir: -90 })
+      .a('oh', -36, -58, 'H').a('cq', -2, 0, '').a('m1', -2, 38, 'Me', { sz: 12 })
+      .a('m2', 32, -20, 'Me', { sz: 12 }).a('m3', -2, -38, 'Me', { sz: 12 }).a('pep', -104, -20, 'Pep', { sz: 13 });
+    c2.b('cg', 'og', { n: 2 }).b('cg', 'o').b('o', 'oh').b('o', 'cq', { hl: true }).b('cq', 'm1').b('cq', 'm2')
+     .b('cq', 'm3').b('cg', 'pep');
+    c2.drop('m3');
+    c2.a('m3', 24, 30, 'Me', { sz: 12 });
+    c2.b('cq', 'm3');
+    c2.t(-30, 80, 'protonated ester: now the C&ndash;O bond can ionise', { muted: true, sz: 12 });
+
+    var c3 = Mol();
+    c3.a('cq', 0, -16, '', { charge: '+', cdir: -90, hl: true }).a('m1', -34, 4, 'Me', { sz: 12 })
+      .a('m2', 34, 4, 'Me', { sz: 12 }).a('m3', 0, -54, 'Me', { sz: 12 });
+    c3.b('cq', 'm1').b('cq', 'm2').b('cq', 'm3');
+    c3.t(0, 40, 'tert-butyl cation: stable and very electrophilic', { muted: true, sz: 12 });
+    c3.a('acid', -210, -16, 'Pep&ndash;CO_2H', { sz: 13 });
+    c3.t(-210, 14, 'free side chain', { muted: true, sz: 11.5 });
+    c3.a('trp', 190, -74, 'Trp / Tyr / Met', { sz: 13, hl: true });
+    c3.t(190, -48, 'ready to be alkylated', { muted: true, sz: 11.5 });
+    c3.a('sc', 190, 42, 'TIPS, H_2O, EDT', { sz: 13 });
+    c3.t(190, 70, 'scavengers, there to get in the way', { muted: true, sz: 11.5 });
+
+    var c4 = Mol();
+    c4.a('si', 0, 0, 'Si').a('i1', -40, -24, 'iPr', { sz: 12 }).a('i2', 40, -24, 'iPr', { sz: 12 })
+      .a('i3', 0, 44, 'iPr', { sz: 12 }).a('h', -40, 24, 'H');
+    c4.b('si', 'i1').b('si', 'i2').b('si', 'i3').b('si', 'h', { hl: true });
+    c4.a('cq', -140, 0, '', { charge: '+', cdir: -90 }).a('m1', -174, 20, 'Me', { sz: 12 })
+      .a('m2', -106, 20, 'Me', { sz: 12 }).a('m3', -140, -38, 'Me', { sz: 12 });
+    c4.b('cq', 'm1').b('cq', 'm2').b('cq', 'm3');
+    c4.t(-60, 86, 'TIPS hands over a hydride; the cation becomes isobutane and is gone', { muted: true, sz: 12 });
+
+    L.cleavage = {
+      title: 'TFA cleavage: acidolysis and why you need scavengers',
+      sub: '95:2.5:2.5 TFA / TIPS / water, 2&ndash;3 h. One cocktail removes tBu, Boc, Trt, Pbf and the linker.',
+      frames: [
+        frame(c1, {
+          arrows: [arw('o', 'tfah', { bow: -0.3 })],
+          caption: 'TFA protonates the ester oxygen',
+          note: 'Trifluoroacetic acid is strong enough (pK<sub>a</sub> 0.23) to protonate an ester oxygen in bulk. Nothing special happens to amides at this stage, which is the whole basis of the Fmoc/tBu strategy: the permanent protecting groups are acid-labile <em>ethers, esters and carbamates of tertiary carbons</em>, while the backbone is amides.',
+          ask: 'Why do the peptide bonds survive 95% TFA for hours?',
+          ans: 'Amide hydrolysis needs water as a nucleophile and is slow even with acid catalysis at room temperature; here there is almost no water and only a few hours. The tert-butyl groups go by a unimolecular ionisation that does not need a nucleophile at all, so there is a huge rate difference.'
+        }),
+        frame(c2, {
+          arrows: [arw('o:cq', 'cq', { bow: 0.3, half: false })],
+          caption: 'The C&ndash;O bond ionises (S<sub>N</sub>1)',
+          note: 'The bond breaks heterolytically because the carbocation it produces is tertiary and well stabilised. That is the design: every acid-labile protecting group in Fmoc SPPS &ndash; tBu, Boc, Trt, Pbf, Mtt &ndash; releases a tertiary or benzylic/trityl cation. The more stabilised the cation, the milder the acid needed, which is exactly what gives you the Mtt/Mmt and 2-chlorotrityl gradations.',
+          ask: 'Rank Trt, tBu and Mtt for how much acid they need.',
+          ans: 'Trityl-type cations are the most stabilised, so they go first: Mmt &lt; Mtt &lt; Trt &lt; tBu/Boc &lt; Pbf. In practice 1% TFA in DCM removes Mtt and takes a peptide off 2-chlorotrityl resin, while tBu, Boc and Pbf need 95% TFA.'
+        }),
+        frame(c3, {
+          arrows: [arw('sc', 'trp', { bow: -0.3, lbl: '' })],
+          caption: 'The cation is loose in your cleavage mixture',
+          note: 'A tert-butyl or trityl cation will alkylate anything electron-rich: the indole of Trp, the phenol of Tyr, the thioether of Met, the thiol of Cys. That is why a cleavage cocktail is never just TFA. Water and TIPS (triisopropylsilane) are the default scavengers; add EDT or thioanisole when the peptide contains Cys, Met or several Trp.',
+          ask: 'What does Pbf release, and why is that a problem for Trp?',
+          ans: 'The Pbf group on arginine releases a stabilised sulfonyl-aryl cation that is a potent alkylating agent for indole. A Trp-containing peptide with several arginines is a classic case for a long cleavage with a rich scavenger cocktail (TFA/thioanisole/EDT/phenol/water, &ldquo;Reagent K&rdquo;-style) and for using Boc-protected Trp.'
+        }),
+        frame(c4, {
+          arrows: [arw('si:h', 'cq', { bow: 0.35 })],
+          caption: 'TIPS quenches the cation with a hydride',
+          note: 'Silanes are hydride donors: the Si&ndash;H bond is weak and polarised, and the silyl cation produced is captured by trifluoroacetate. Water does the same job by trapping the cation as tert-butanol. TIPS replaced the older triethylsilane and phenol mixtures because it is more effective per equivalent and smells less.',
+          ask: 'Your cleaved peptide shows a +56 Da satellite. What is it, and how do you prevent it?',
+          ans: '+56 is a tert-butyl group on Trp, Tyr, Met or Cys. More scavenger: raise the TIPS and water, add EDT for sulfur-containing residues, keep the cleavage cold at the start, and do not extend it far past the time needed to remove Pbf.'
+        })
+      ]
+    };
+  })();
+
+  /* ============================================================ 8. Loading 2-chlorotrityl resin */
+  (function () {
+    var t1 = Mol();
+    t1.a('cq', 0, 0, '').a('cl', -6, 42, 'Cl', { lp: [250, 300] });
+    t1.b('cq', 'cl', { hl: true });
+    t1.a('ph1', -44, -22, 'Ph', { sz: 12.5 }).a('ph2', 44, -22, 'Ph', { sz: 12.5 }).a('resin', 0, -44, 'resin', { sz: 12.5 });
+    t1.b('cq', 'ph1').b('cq', 'ph2').b('cq', 'resin');
+    t1.t(0, 80, '2-chlorotrityl chloride resin', { muted: true, sz: 12 });
+    t1.a('ac', 210, 0, '').a('ao', 210, 38, 'O').a('oo', 244, -20, 'O', { charge: '-', cdir: 20, lp: [250, 330] })
+      .a('cal', 176, -20, '').a('r', 176, -58, 'R', { sz: 13 }).a('nf', 136, 0, 'NHFmoc', { sz: 12 });
+    t1.b('ac', 'ao', { n: 2 }).b('ac', 'oo').b('ac', 'cal').b('cal', 'r').b('cal', 'nf');
+    t1.t(200, 80, 'Fmoc-AA-O&minus; (made with DIPEA, in DCM)', { muted: true, sz: 12 });
+
+    var t2 = Mol();
+    t2.a('cq', 0, 0, '', { charge: '+', cdir: -30, hl: true });
+    t2.a('ph1', -40, 22, 'Ph', { sz: 12.5 }).a('ph2', 40, 22, 'Ph', { sz: 12.5 }).a('resin', 0, -42, 'resin', { sz: 12.5 });
+    t2.b('cq', 'ph1').b('cq', 'ph2').b('cq', 'resin');
+    t2.t(0, 60, 'trityl cation, stabilised by three aryl rings', { muted: true, sz: 12 });
+    t2.a('cl', -90, 0, 'Cl', { charge: '-', cdir: 200, sz: 13 });
+    t2.a('ac', 212, -40, '').a('ao', 212, -2, 'O').a('oo', 178, -60, 'O', { charge: '-', cdir: 250, lp: [160, 230] })
+      .a('cal', 252, -60, '').a('r', 252, -98, 'R', { sz: 13 }).a('nf', 292, -40, 'NHFmoc', { sz: 12 });
+    t2.b('ac', 'ao', { n: 2 }).b('ac', 'oo').b('ac', 'cal').b('cal', 'r').b('cal', 'nf');
+
+    var t3 = Mol();
+    t3.a('cq', 0, 0, '').a('ph1', -40, 22, 'Ph', { sz: 12.5 }).a('ph2', 40, 22, 'Ph', { sz: 12.5 })
+      .a('resin', 0, -42, 'resin', { sz: 12.5 }).a('oo', 44, -12, 'O').a('ac', 78, -32, '')
+      .a('ao', 78, -70, 'O').a('cal', 112, -12, '').a('r', 112, 26, 'R', { sz: 13 }).a('nf', 146, -32, 'NHFmoc', { sz: 12 });
+    t3.b('cq', 'ph1').b('cq', 'ph2').b('cq', 'resin').b('cq', 'oo', { hl: true }).b('oo', 'ac').b('ac', 'ao', { n: 2 })
+     .b('ac', 'cal').b('cal', 'r').b('cal', 'nf');
+    t3.cap('loaded resin: a very hindered, very acid-labile ester');
+
+    L.loading = {
+      title: 'Loading the first residue: 2-chlorotrityl chloride resin',
+      sub: 'Fmoc-AA-OH, 2 eq DIPEA, DCM, 1 h, then cap with MeOH. No activation, no racemisation, no DKP.',
+      frames: [
+        frame(t1, {
+          arrows: [arw('cq:cl', 'cl', { bow: 0.3 })],
+          caption: 'The resin ionises',
+          note: 'The benzylic C&ndash;Cl bond of a trityl chloride ionises on its own in DCM: three aryl rings and an ortho-chlorine make the cation very stable. You are not activating the amino acid at all here, only the resin.',
+          ask: 'The amino acid is a carboxylate, not an active ester. Why does that matter?',
+          ans: 'Because the carbonyl is never activated, the C&alpha; stereocentre is never at risk. Loading by the trityl route gives no epimerisation, unlike esterifying a Wang resin with an activated amino acid and DMAP, which can racemise badly.'
+        }),
+        frame(t2, {
+          arrows: [arw('oo', 'cq', { bow: -0.32 })],
+          caption: 'The carboxylate captures the cation',
+          note: 'A plain S<sub>N</sub>1 substitution. DIPEA is there to make the carboxylate and to soak up the HCl. The loading you achieve is deliberately kept below the resin&rsquo;s maximum (typically 0.4&ndash;0.7 mmol/g) because crowded chains couple badly and aggregate.',
+          ask: 'Why would you deliberately under-load a resin?',
+          ans: 'Fewer chains per bead means more space between them, which cuts interchain aggregation and makes difficult couplings behave. For long or hydrophobic sequences, loading at 0.2&ndash;0.4 mmol/g is a standard fix. You lose yield per gram and gain purity.'
+        }),
+        frame(t3, {
+          arrows: [],
+          caption: 'Loaded, and ready to cap',
+          note: 'Unreacted trityl chloride sites are capped with methanol (or DCM/MeOH/DIPEA) so they cannot catch anything later. Determine the real loading by cleaving a weighed sample of dry resin and measuring the Fmoc released at 301 nm. The same ester is cleaved later with 1&ndash;2% TFA in DCM, which gives you the fully side-chain-protected peptide &ndash; the starting point for cyclisation and stapling.',
+          ask: 'Why is 2-chlorotrityl the resin of choice for making protected fragments and cyclic peptides?',
+          ans: 'Because you can take the peptide off with 1% TFA while every tBu, Boc and Pbf group stays on. You then cyclise head-to-tail in dilute solution, or do solution-phase chemistry, and only remove the side-chain groups at the very end. That orthogonality is the whole reason the resin exists.'
+        })
+      ]
+    };
+  })();
+})();
+
+</script>
+<script>
+/* SPPS course widgets.
+ *   mech        a mechanism you step through, with the arrows hidden until you ask for them
+ *   cycle       the SPPS cycle, one step at a time
+ *   aminoacids  the 20 residues: building block, protecting group, what goes wrong
+ *   pgroups     protecting groups, with an orthogonality checker
+ *   strategy    which protecting-group scheme for which kind of peptide
+ *   cocktail    a cleavage cocktail chosen from the residues in your sequence
+ *   sppscalc    scale, loading and how much of everything to weigh out
+ *   pepmass     peptide mass and the m/z values you will see on the LC-MS
+ *   sppstriage  troubleshooting: symptom in, diagnosis out
+ */
+(function () {
+  'use strict';
+  var U = Hub.util, esc = U.esc, el = U.el;
+
+  function field(label, node) { var w = el('div'); w.appendChild(el('label', { class: 'f' }, esc(label))); w.appendChild(node); return w; }
+  function input(type, value, on, ph) {
+    var i = el('input', { type: type });
+    i.value = value; if (ph) i.placeholder = ph;
+    i.oninput = function () { on(i.value); };
+    return i;
+  }
+  function select(opts, value, on) {
+    var s = el('select');
+    opts.forEach(function (o) { var op = el('option', { value: o[0] }, esc(o[1])); if (o[0] === value) op.selected = true; s.appendChild(op); });
+    s.onchange = function () { on(s.value); };
+    return s;
+  }
+  function chipRow(items, onPick) {
+    var row = el('div', { class: 'chips' });
+    items.forEach(function (it) {
+      var b = el('button', { type: 'button' }, esc(it[1]));
+      b.onclick = function () {
+        Array.prototype.forEach.call(row.children, function (x) { x.classList.remove('on'); });
+        b.classList.add('on');
+        onPick(it[0]);
+      };
+      row.appendChild(b);
+    });
+    return row;
+  }
+
+  /* ================================================================= mechanism player */
+  Hub.widget('mech', function (host, props) {
+    var m = Hub.mech.list[props.id];
+    if (!m) { host.textContent = 'Unknown mechanism: ' + props.id; return; }
+    var i = 0, showArrows = false;
+
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, m.title));
+    box.appendChild(el('p', { class: 'msub' }, m.sub));
+    var stage = el('div', { class: 'mechstage' });
+    var dots = el('div', { class: 'mechdots' });
+    var capEl = el('p', { class: 'mechcap' });
+    var noteEl = el('p', { class: 'mechnote' });
+    var askBox = el('div', { class: 'mechask' });
+    var bar = el('div', { class: 'mechbar noprint' });
+
+    var prev = el('button', { type: 'button', class: 'btn small' }, '&larr; Back');
+    var next = el('button', { type: 'button', class: 'btn small primary' }, 'Next step &rarr;');
+    var arrowBtn = el('button', { type: 'button', class: 'btn small' }, 'Show the arrows');
+    prev.onclick = function () { if (i > 0) { i--; showArrows = false; draw(); } };
+    next.onclick = function () { if (i < m.frames.length - 1) { i++; showArrows = false; draw(); } };
+    arrowBtn.onclick = function () { showArrows = !showArrows; draw(); };
+    bar.appendChild(prev); bar.appendChild(arrowBtn); bar.appendChild(next);
+
+    box.appendChild(stage); box.appendChild(dots); box.appendChild(capEl);
+    box.appendChild(noteEl); box.appendChild(askBox); box.appendChild(bar);
+    host.appendChild(box);
+
+    function draw() {
+      var f = m.frames[i];
+      stage.innerHTML = '';
+      stage.appendChild(Hub.mech.render(f.mol, f.arrows, { hideArrows: !showArrows }));
+      dots.innerHTML = '';
+      m.frames.forEach(function (fr, k) {
+        var d = el('button', { type: 'button', class: 'mechdot' + (k === i ? ' on' : '') + (k < i ? ' past' : ''),
+          title: fr.caption.replace(/<[^>]*>/g, '') });
+        d.textContent = k + 1;
+        d.onclick = function () { i = k; showArrows = false; draw(); };
+        dots.appendChild(d);
+      });
+      capEl.innerHTML = '<span class="stepno">Step ' + (i + 1) + ' of ' + m.frames.length + '</span> ' + f.caption;
+      noteEl.innerHTML = f.note;
+      askBox.innerHTML = '';
+      if (f.ask) {
+        var q = el('p', { class: 'askq' }, '<strong>Check yourself.</strong> ' + f.ask);
+        var ansEl = el('p', { class: 'askans' }, f.ans);
+        ansEl.style.display = 'none';
+        var rb = el('button', { type: 'button', class: 'btn small noprint' }, 'Show the answer');
+        rb.onclick = function () {
+          var open = ansEl.style.display === 'none';
+          ansEl.style.display = open ? 'block' : 'none';
+          rb.innerHTML = open ? 'Hide the answer' : 'Show the answer';
+        };
+        askBox.appendChild(q); askBox.appendChild(rb); askBox.appendChild(ansEl);
+      }
+      prev.disabled = i === 0;
+      next.disabled = i === m.frames.length - 1;
+      arrowBtn.style.display = m.frames[i].arrows.length ? '' : 'none';
+      arrowBtn.innerHTML = showArrows ? 'Hide the arrows' : 'Show the arrows';
+    }
+    draw();
+  });
+
+  /* ================================================================= the SPPS cycle */
+  var CYCLE = [
+    { id: 'swell', name: 'Swell the resin', time: '30 min', what: 'DMF (or NBP) on the resin, agitate.',
+      why: 'A dry polystyrene bead is a collapsed network. Solvation opens it so reagents can reach the chains inside, where most of your peptide is. Skipping this is a classic first-synthesis mistake.',
+      wrong: 'Using a solvent that does not swell the resin (methanol, ether, water) shuts the bead and the reaction stops at the surface.',
+      check: 'The beads should look translucent and the bed should roughly double in volume.' },
+    { id: 'deprot', name: 'Remove the Fmoc group', time: '2 &times; 5 min', what: '20% piperidine in DMF, twice.',
+      why: 'Frees the &alpha;-amine for the next coupling. Two short treatments beat one long one: the first does most of the work, the second finishes the slow chains without giving aspartimide and DKP time.',
+      wrong: 'Aspartimide at Asp-Gly, diketopiperazine at the dipeptide stage, and racemisation if you leave it far too long.',
+      check: 'On a synthesiser, the UV absorbance at 301 nm. By hand, a Kaiser test afterwards should be strongly blue.' },
+    { id: 'wash1', name: 'Wash', time: '5 &times;', what: 'DMF, enough to see the yellow colour go.',
+      why: 'Any piperidine left behind will attack the activated ester you are about to add, and any dibenzofulvene adduct left behind will contaminate the product.',
+      wrong: 'Under-washing is the commonest cause of unexplained failed couplings.',
+      check: 'The drainings run colourless.' },
+    { id: 'couple', name: 'Couple the next residue', time: '30&ndash;60 min', what: '3&ndash;5 eq Fmoc-AA-OH, 3&ndash;5 eq HBTU or DIC/Oxyma, 6&ndash;10 eq DIPEA (none with DIC).',
+      why: 'Excess drives the reaction to completion, because you cannot purify resin-bound material. Pre-activate for only 1&ndash;2 minutes before adding to the resin.',
+      wrong: 'Racemisation if there is too much base or too long a pre-activation; guanidinylation if you add the uronium reagent to the resin before the acid; incomplete coupling on &beta;-branched or aggregating sequences.',
+      check: 'Kaiser test: colourless beads mean no free amine, so the coupling is done. Use the chloranil test after proline.' },
+    { id: 'wash2', name: 'Wash', time: '5 &times;', what: 'DMF again.',
+      why: 'Removes the excess activated amino acid, urea by-products and base before the next deprotection.',
+      wrong: 'Carrying activated ester into the piperidine step wastes reagent and makes the UV monitoring meaningless.',
+      check: 'Colourless drainings again.' },
+    { id: 'cap', name: 'Cap (when you need to)', time: '10 min', what: 'Acetic anhydride / DIPEA in DMF, or acetylimidazole.',
+      why: 'If a coupling will not go to completion, acetylate the chains that failed. They stop growing, so you get a short truncated peptide that separates easily instead of a deletion peptide that differs from your product by one residue and co-elutes with it.',
+      wrong: 'Capping when you plan to cyclise or modify the N-terminus later, or capping a sequence where you intended a double coupling instead.',
+      check: 'Kaiser test goes colourless.' },
+    { id: 'repeat', name: 'Repeat for every residue', time: '&times; n', what: 'Deprotect, wash, couple, wash.',
+      why: 'A 20-mer is 20 of these cycles and around 80 operations. Every step has a yield: 99% per coupling over 20 residues still leaves you about 82% of full-length material.',
+      wrong: 'Small, repeated losses are what actually determines crude purity. This is why people care about 99.5% rather than 99%.',
+      check: 'Keep a written record of each cycle. A missed residue is impossible to diagnose later without one.' },
+    { id: 'final', name: 'Final deprotection and drying', time: '',
+      what: 'Remove the last Fmoc (unless you want it kept), wash with DMF, then DCM, then dry.',
+      why: 'DCM shrinks the bead and drives off DMF, so the resin dries to a free-flowing powder and the cleavage cocktail is not diluted.',
+      wrong: 'Cleaving a DMF-wet resin: the water and DMF change the cocktail and the peptide can be hard to precipitate.',
+      check: 'The resin flows freely and does not clump.' },
+    { id: 'cleave', name: 'Cleave and deprotect', time: '2&ndash;3 h',
+      what: '95:2.5:2.5 TFA / TIPS / water, more scavengers if the sequence needs them.',
+      why: 'One acid treatment takes the peptide off the linker and removes every side-chain protecting group. The scavengers trap the cations released.',
+      wrong: 'Too short and Pbf stays on arginine; too long and you alkylate Trp or oxidise Met.',
+      check: 'The resin goes from pale to deeply coloured, and the beads lose their peptide (a test cleavage weighed beforehand tells you the yield).' },
+    { id: 'workup', name: 'Precipitate, analyse, purify', time: '',
+      what: 'Blow down the TFA, precipitate into cold diethyl ether, centrifuge, wash, dissolve and freeze-dry.',
+      why: 'Cold ether precipitates the peptide while scavengers, cleaved protecting groups and TFA stay in solution.',
+      wrong: 'Very short or very hydrophobic peptides may not precipitate at all; recover those by evaporating and going straight to HPLC.',
+      check: 'LC-MS on the crude: look for your mass, and for the by-product masses listed in the troubleshooting lesson.' }
+  ];
+
+  Hub.widget('cycle', function (host) {
+    var i = 1;
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'The SPPS cycle, step by step'));
+    box.appendChild(el('p', { class: 'msub' }, 'Click a step. Everything in a synthesis is one of these, repeated.'));
+    var row = el('div', { class: 'cyclerow' });
+    var body = el('div', { class: 'cyclebody' });
+    box.appendChild(row); box.appendChild(body);
+    host.appendChild(box);
+    function draw() {
+      row.innerHTML = '';
+      CYCLE.forEach(function (s, k) {
+        var b = el('button', { type: 'button', class: 'cyclestep' + (k === i ? ' on' : '') });
+        b.innerHTML = '<span class="n">' + (k + 1) + '</span>' + s.name;
+        b.onclick = function () { i = k; draw(); };
+        row.appendChild(b);
+      });
+      var s = CYCLE[i];
+      body.innerHTML = '<h5>' + s.name + (s.time ? ' <span class="pill">' + s.time + '</span>' : '') + '</h5>' +
+        '<p class="what"><strong>What you do.</strong> ' + s.what + '</p>' +
+        '<p><strong>Why.</strong> ' + s.why + '</p>' +
+        '<p class="warn"><strong>What goes wrong.</strong> ' + s.wrong + '</p>' +
+        '<p class="ok"><strong>How you know it worked.</strong> ' + s.check + '</p>';
+    }
+    draw();
+  });
+
+  /* ================================================================= amino acids */
+  var AA = [
+    /* code3, code1, name, class, mono, avg, block, pg, pka, note */
+    ['Gly', 'G', 'Glycine', 'special', 57.02146, 57.0519, 'Fmoc-Gly-OH', '&ndash;', '',
+      'No side chain and no stereocentre. Flexible, so it promotes turns, aggregation and &ndash; next to Asp &ndash; aspartimide.'],
+    ['Ala', 'A', 'Alanine', 'nonpolar', 71.03711, 71.0788, 'Fmoc-Ala-OH', '&ndash;', '', 'The default small residue. Couples easily.'],
+    ['Val', 'V', 'Valine', 'nonpolar', 99.06841, 99.1326, 'Fmoc-Val-OH', '&ndash;', '',
+      '&beta;-branched: slow to couple and slow to be coupled onto. Val-Val and Ile-Ile pairs often need a double coupling.'],
+    ['Leu', 'L', 'Leucine', 'nonpolar', 113.08406, 113.1594, 'Fmoc-Leu-OH', '&ndash;', '', 'Easy. Strongly helix-forming and hydrophobic.'],
+    ['Ile', 'I', 'Isoleucine', 'nonpolar', 113.08406, 113.1594, 'Fmoc-Ile-OH', '&ndash;', '',
+      '&beta;-branched, and has two stereocentres: watch that you have the L-<em>allo</em>-free material.'],
+    ['Pro', 'P', 'Proline', 'special', 97.05276, 97.1167, 'Fmoc-Pro-OH', '&ndash;', '',
+      'A secondary amine, so the Kaiser test does not work after it &ndash; use chloranil. Breaks helices, promotes cis amides and diketopiperazine at the dipeptide stage.'],
+    ['Phe', 'F', 'Phenylalanine', 'aromatic', 147.06841, 147.1766, 'Fmoc-Phe-OH', '&ndash;', '', 'Easy, hydrophobic, strong UV at 257 nm.'],
+    ['Trp', 'W', 'Tryptophan', 'aromatic', 186.07931, 186.2132, 'Fmoc-Trp(Boc)-OH', 'Boc on the indole N', '',
+      'The indole is electron-rich and is alkylated by cations during cleavage. Boc protection plus good scavengers (EDT, thioanisole). Dominates the UV at 280 nm.'],
+    ['Tyr', 'Y', 'Tyrosine', 'aromatic', 163.06333, 163.1760, 'Fmoc-Tyr(tBu)-OH', 'tBu ether', '10.1',
+      'The phenol must be protected or it gets acylated and alkylated. Also the residue most often sulfated or phosphorylated in modified peptides.'],
+    ['Ser', 'S', 'Serine', 'polar', 87.03203, 87.0782, 'Fmoc-Ser(tBu)-OH', 'tBu ether', '',
+      'Can be used as a pseudoproline dipeptide (Fmoc-Xaa-Ser(&Psi;Me,Mepro)-OH) to break up aggregation.'],
+    ['Thr', 'T', 'Threonine', 'polar', 101.04768, 101.1051, 'Fmoc-Thr(tBu)-OH', 'tBu ether', '',
+      '&beta;-branched as well as polar: slow couplings. Also available as a pseudoproline.'],
+    ['Cys', 'C', 'Cysteine', 'polar', 103.00919, 103.1388, 'Fmoc-Cys(Trt)-OH', 'Trt (also Acm, Mmt, StBu, SIT)',
+      '8.3', 'The most racemisation-prone residue: couple with DIC/Oxyma, little or no tertiary base, at room temperature or below. Its many protecting groups are what makes regioselective disulfide chemistry possible.'],
+    ['Met', 'M', 'Methionine', 'nonpolar', 131.04049, 131.1926, 'Fmoc-Met-OH', '&ndash;', '',
+      'Unprotected thioether: oxidises to the sulfoxide (+16) in air and is alkylated during cleavage. Use EDT in the cocktail and degassed buffers.'],
+    ['Asn', 'N', 'Asparagine', 'polar', 114.04293, 114.1038, 'Fmoc-Asn(Trt)-OH', 'Trt on the amide', '',
+      'Unprotected Asn dehydrates to the nitrile during activation, so always use the Trt-protected block. Asn-Gly deamidates by the aspartimide mechanism.'],
+    ['Gln', 'Q', 'Glutamine', 'polar', 128.05858, 128.1307, 'Fmoc-Gln(Trt)-OH', 'Trt on the amide', '',
+      'Same dehydration problem as Asn. An N-terminal Gln cyclises to pyroglutamate (&minus;17).'],
+    ['Asp', 'D', 'Aspartic acid', 'acidic', 115.02694, 115.0886, 'Fmoc-Asp(OtBu)-OH', 'OtBu ester (OMpe when at risk)',
+      '3.9', 'Aspartimide formation, worst at Asp-Gly. Use OMpe, a backbone-protected dipeptide, or Oxyma in the deprotection solution.'],
+    ['Glu', 'E', 'Glutamic acid', 'acidic', 129.04259, 129.1155, 'Fmoc-Glu(OtBu)-OH', 'OtBu ester', '4.3',
+      'Much better behaved than Asp: the six-membered glutarimide forms far more slowly. An N-terminal Glu can form pyroglutamate.'],
+    ['Lys', 'K', 'Lysine', 'basic', 128.09496, 128.1741, 'Fmoc-Lys(Boc)-OH', 'Boc (orthogonal: Mtt, Mmt, Dde, ivDde, Alloc)',
+      '10.5', 'The handle for everything: labels, staples, lactam bridges, branches. The choice of side-chain group is the choice of what you can do on resin.'],
+    ['Arg', 'R', 'Arginine', 'basic', 156.10111, 156.1875, 'Fmoc-Arg(Pbf)-OH', 'Pbf sulfonamide', '12.5',
+      'Pbf is slow to remove: long cleavages for arginine-rich peptides, and the cation it releases attacks Trp. Also prone to &delta;-lactam formation during activation.'],
+    ['His', 'H', 'Histidine', 'basic', 137.05891, 137.1411, 'Fmoc-His(Trt)-OH', 'Trt on the &pi;-nitrogen', '6.0',
+      'Racemises badly because its own imidazole deprotonates the C&alpha;. Couple cool, with minimal base. Also catalyses acyl transfer, so it can cause unexpected side reactions.']
+  ];
+
+  Hub.widget('aminoacids', function (host) {
+    var filter = 'all', sel = 'Cys';
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'The twenty residues, as building blocks'));
+    box.appendChild(el('p', { class: 'msub' }, 'What you order, what protects the side chain, and what it does to your synthesis.'));
+    var chips = chipRow([['all', 'All'], ['nonpolar', 'Nonpolar'], ['polar', 'Polar'], ['aromatic', 'Aromatic'],
+      ['acidic', 'Acidic'], ['basic', 'Basic'], ['special', 'Gly &amp; Pro'], ['tricky', 'The awkward ones']],
+      function (v) { filter = v; draw(); });
+    chips.firstChild.classList.add('on');
+    box.appendChild(chips);
+    var grid = el('div', { class: 'aagrid' });
+    var card = el('div', { class: 'aacard' });
+    box.appendChild(grid); box.appendChild(card);
+    host.appendChild(box);
+    var TRICKY = { Cys: 1, His: 1, Asp: 1, Arg: 1, Trp: 1, Met: 1, Asn: 1, Gln: 1, Pro: 1 };
+    function draw() {
+      grid.innerHTML = '';
+      AA.forEach(function (a) {
+        if (filter !== 'all' && (filter === 'tricky' ? !TRICKY[a[0]] : a[3] !== filter)) return;
+        var b = el('button', { type: 'button', class: 'aabtn ' + a[3] + (a[0] === sel ? ' on' : '') });
+        b.innerHTML = '<span class="one">' + a[1] + '</span><span class="three">' + a[0] + '</span>';
+        b.onclick = function () { sel = a[0]; draw(); };
+        grid.appendChild(b);
+      });
+      var a2 = null;
+      AA.forEach(function (a) { if (a[0] === sel) a2 = a; });
+      if (!a2) { card.innerHTML = ''; return; }
+      card.innerHTML = '<h5>' + a2[2] + ' <span class="pill">' + a2[1] + ' / ' + a2[0] + '</span></h5>' +
+        '<table class="aatab"><tbody>' +
+        '<tr><th>Building block</th><td><code>' + a2[6] + '</code></td></tr>' +
+        '<tr><th>Side-chain protection</th><td>' + a2[7] + '</td></tr>' +
+        '<tr><th>Side-chain pK<sub>a</sub></th><td>' + (a2[8] || 'not ionisable') + '</td></tr>' +
+        '<tr><th>Residue mass</th><td>' + a2[4].toFixed(4) + ' monoisotopic, ' + a2[5].toFixed(2) + ' average</td></tr>' +
+        '</tbody></table><p class="aanote">' + a2[9] + '</p>';
+    }
+    draw();
+  });
+
+  /* ================================================================= protecting groups */
+  var PG = [
+    { name: 'Fmoc', on: '&alpha;-amine (temporary)', put: 'bought already on the amino acid',
+      off: '20% piperidine in DMF, 2 &times; 5 min', stable: 'acid, including 95% TFA', cls: 'base',
+      note: 'The temporary group of the whole strategy. Comes off by E1cb elimination, not by substitution.' },
+    { name: 'Boc', on: 'amine (Lys, Trp indole), N-terminus', put: 'Boc<sub>2</sub>O, or bought on the residue',
+      off: '95% TFA, with the global cleavage', stable: 'piperidine and every base you use', cls: 'acid',
+      note: 'In Fmoc chemistry Boc is a permanent group. In Boc chemistry it is the temporary one and benzyl groups are permanent &ndash; that scheme needs HF and is now rare.' },
+    { name: 'tBu', on: 'Ser, Thr, Tyr (ethers); Asp, Glu (esters)', put: 'bought on the residue',
+      off: '95% TFA, 2&ndash;3 h', stable: 'base, nucleophiles', cls: 'acid',
+      note: 'The standard permanent group. Releases the tert-butyl cation, which is why you need scavengers.' },
+    { name: 'OMpe', on: 'Asp side-chain ester', put: 'bought as Fmoc-Asp(OMpe)-OH',
+      off: '95% TFA (a little slower than OtBu)', stable: 'base', cls: 'acid',
+      note: 'More hindered than OtBu, so the neighbouring amide cannot reach it as easily: the standard answer to aspartimide.' },
+    { name: 'Trt', on: 'Cys, His, Asn, Gln', put: 'bought on the residue', off: '95% TFA (fast); 1&ndash;5% TFA with scavenger for Cys(Trt) on resin',
+      stable: 'base', cls: 'acid',
+      note: 'Trityl cations are very stable, so Trt comes off in mild acid. Bulky, which also helps suppress side reactions of Asn and Gln.' },
+    { name: 'Pbf', on: 'Arg guanidine', put: 'bought as Fmoc-Arg(Pbf)-OH', off: '95% TFA, but slowly &ndash; 2&ndash;4 h, longer for several Arg',
+      stable: 'base', cls: 'acid',
+      note: 'The slowest group in a standard cleavage, and the source of the cation that alkylates Trp. Replaced Pmc because it is a little faster.' },
+    { name: 'Mtt / Mmt', on: 'Lys, Cys, Asn side chains', put: 'bought on the residue',
+      off: '1&ndash;2% TFA in DCM (Mmt: 0.5&ndash;1%), repeated short treatments', stable: 'piperidine; survives if you are careful with acid', cls: 'mild acid',
+      note: 'Quasi-orthogonal: it comes off with acid, like tBu, but needs so much less of it that you can remove it selectively on resin. Watch that Trt groups elsewhere do not go with it.' },
+    { name: 'Dde / ivDde', on: 'Lys (and Orn, Dap, Dab)', put: 'bought on the residue', off: '2&ndash;4% hydrazine in DMF (or NBP)',
+      stable: 'TFA and piperidine (ivDde much more so than Dde)', cls: 'hydrazine',
+      note: 'Genuinely orthogonal to both Fmoc and tBu: a different reagent class altogether. Dde can migrate between lysines and is partly removed by long piperidine treatments; ivDde is the robust version.' },
+    { name: 'Alloc', on: 'Lys amine, and Allyl on Asp/Glu acids', put: 'bought on the residue',
+      off: 'Pd(PPh<sub>3</sub>)<sub>4</sub> with PhSiH<sub>3</sub> or morpholine, in DCM', stable: 'acid and base', cls: 'palladium',
+      note: 'The other truly orthogonal pair. Allyl/Alloc on a pair of side chains is how most on-resin lactam bridges are made.' },
+    { name: 'Acm', on: 'Cys thiol', put: 'bought on the residue', off: 'I<sub>2</sub>, or Tl(III), or NCS &ndash; which also closes the disulfide',
+      stable: 'TFA and piperidine', cls: 'oxidative',
+      note: 'Stays on through the cleavage, so a second disulfide can be formed afterwards in a controlled way. The basis of regioselective two-disulfide peptides.' },
+    { name: 'StBu / SIT', on: 'Cys thiol', put: 'bought on the residue', off: 'reduction: a phosphine or a thiol (SIT also with thiol, more cleanly)',
+      stable: 'TFA and piperidine', cls: 'reductive',
+      note: 'Removed by yet another reagent class. The Glasgow group showed SIT removal running to 92% in a single 4-hour treatment in NBP (Malone et al. 2026).' },
+    { name: '2-chlorotrityl linker', on: 'the C-terminal acid (the resin itself)', put: 'load with DIPEA in DCM',
+      off: '1&ndash;2% TFA in DCM, 5 &times; 2 min', stable: 'piperidine; also survives Pd and hydrazine', cls: 'mild acid',
+      note: 'Gives the fully protected peptide, which is what you need for head-to-tail cyclisation or for fragment coupling.' },
+    { name: 'Rink amide linker', on: 'the C-terminal amide', put: 'the resin comes ready; remove its Fmoc and couple',
+      off: '95% TFA, with the global cleavage', stable: 'base', cls: 'acid',
+      note: 'Use it whenever the natural peptide has a C-terminal amide, which most bioactive peptides do.' },
+    { name: 'Wang linker', on: 'the C-terminal acid', put: 'esterify with DIC/DMAP or the symmetric anhydride',
+      off: '95% TFA, with the global cleavage', stable: 'base', cls: 'acid',
+      note: 'Cheap and standard for peptide acids, but loading it can racemise the first residue and it is more prone to diketopiperazine than 2-chlorotrityl.' }
+  ];
+
+  Hub.widget('pgroups', function (host) {
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'Protecting groups and what takes them off'));
+    box.appendChild(el('p', { class: 'msub' }, 'Pick two groups to see whether they are orthogonal: can you remove one and leave the other?'));
+    var tbl = el('div', { class: 'pgtable' });
+    box.appendChild(tbl);
+    var pick = el('div', { class: 'row' });
+    var a = 'Fmoc', b = 'Dde / ivDde';
+    var opts = PG.map(function (g) { return [g.name, g.name]; });
+    pick.appendChild(field('Remove this group', select(opts, a, function (v) { a = v; check(); })));
+    pick.appendChild(field('and keep this one', select(opts, b, function (v) { b = v; check(); })));
+    box.appendChild(pick);
+    var verdict = el('div', { class: 'verdict' });
+    box.appendChild(verdict);
+    host.appendChild(box);
+
+    PG.forEach(function (g) {
+      var r = el('div', { class: 'pgrow' });
+      r.innerHTML = '<div class="pgname">' + g.name + '<span class="pgcls ' + g.cls.split(' ')[0] + '">' + g.cls + '</span></div>' +
+        '<div class="pgbody"><p><strong>Protects:</strong> ' + g.on + '</p>' +
+        '<p><strong>Removed by:</strong> ' + g.off + '</p>' +
+        '<p><strong>Survives:</strong> ' + g.stable + '</p><p class="pgnote">' + g.note + '</p></div>';
+      tbl.appendChild(r);
+    });
+
+    function get(n) { var out = null; PG.forEach(function (g) { if (g.name === n) out = g; }); return out; }
+    function check() {
+      var ga = get(a), gb = get(b);
+      if (!ga || !gb) return;
+      var same = ga.cls === gb.cls;
+      var gradation = (ga.cls === 'mild acid' && gb.cls === 'acid');
+      var cls = same ? 'bad' : gradation ? 'warn' : 'good';
+      var text;
+      if (ga.name === gb.name) { cls = 'bad'; text = 'Pick two different groups.'; }
+      else if (same) {
+        text = '<strong>Not orthogonal.</strong> Both come off under the same kind of conditions (' + ga.cls +
+          '), so removing ' + ga.name + ' will take ' + gb.name + ' with it. You need a group from a different class.';
+      } else if (gradation) {
+        text = '<strong>Quasi-orthogonal.</strong> Both are acid-labile, but ' + ga.name +
+          ' needs far less acid than ' + gb.name + '. It works on resin with dilute TFA and short treatments, and you check it by LC-MS of a test cleavage rather than assuming.';
+      } else {
+        text = '<strong>Orthogonal.</strong> ' + ga.name + ' comes off with ' + ga.off.split(',')[0] +
+          '. ' + gb.name + ' survives that, because it needs ' + gb.off.split(',')[0] +
+          ' instead. You can free one side chain and work on it while the rest of the peptide stays protected.';
+      }
+      verdict.className = 'verdict ' + cls;
+      verdict.innerHTML = text;
+    }
+    check();
+  });
+
+  /* ================================================================= strategy builder */
+  var STRAT = {
+    linear: { title: 'A plain linear peptide', resin: 'Rink amide (for a C-terminal amide) or Wang / 2-chlorotrityl (for an acid)',
+      scheme: 'Standard Fmoc/tBu: Boc on Lys and Trp, OtBu on Asp/Glu/Ser/Thr/Tyr, Trt on Cys/His/Asn/Gln, Pbf on Arg.',
+      steps: ['Build the chain with the usual cycle.', 'Cleave with 95:2.5:2.5 TFA/TIPS/water.', 'Precipitate into cold ether, then purify by RP-HPLC.'],
+      why: 'Everything comes off in one step at the end. Nothing needs to be orthogonal.' },
+    sidechain: { title: 'A side-chain to side-chain lactam bridge (Lys to Asp/Glu)',
+      resin: 'Rink amide or Wang &ndash; the bridge is made on resin, so the linker is not involved',
+      scheme: 'Standard Fmoc/tBu everywhere, <strong>except</strong> Lys(Alloc) and Asp(OAll) (or Lys(Mtt) and Asp(ODmab)) on the two residues to be joined.',
+      steps: ['Build the whole chain.', 'Remove Alloc and allyl together with Pd(PPh<sub>3</sub>)<sub>4</sub> / PhSiH<sub>3</sub> in DCM, under argon.',
+        'Cyclise on resin with PyAOP or HATU and DIPEA, dilute, often overnight.', 'Check by test cleavage and LC-MS, then cleave and purify.'],
+      why: 'Pd chemistry touches nothing else, so the two partners are freed while every other side chain stays protected and cannot compete.' },
+    headtotail: { title: 'A head-to-tail cyclic peptide', resin: '2-chlorotrityl chloride, essential',
+      scheme: 'Standard Fmoc/tBu side chains. The point is the linker, not the side chains.',
+      steps: ['Load the first residue onto 2-CTC with DIPEA; cap with methanol.', 'Build the chain and remove the final Fmoc.',
+        'Cleave with 1&ndash;2% TFA in DCM to get the fully protected peptide, and neutralise straight away.',
+        'Cyclise in dilute solution (around 1 mM) with HATU/DIPEA or DIC/Oxyma, to favour the ring over oligomers.',
+        'Then remove the side-chain groups with 95% TFA.'],
+      why: 'You need a free acid and a free amine while every side chain is still protected. Only a hyper-acid-labile linker gives you that.' },
+    disulfide: { title: 'One or two disulfides', resin: 'Rink amide or 2-chlorotrityl',
+      scheme: 'First pair: Cys(Trt). Second pair: Cys(Acm) (or Cys(SIT) / Cys(StBu) if you want a reductive route).',
+      steps: ['Build the chain.', 'For an on-resin disulfide, remove Trt and oxidise on the resin (or cleave first and oxidise by air or DMSO at high dilution).',
+        'Cleave with a cocktail containing EDT.', 'Close the second bridge by treating the Acm pair with iodine, which removes the group and oxidises in one step.'],
+      why: 'Trt comes off with the cleavage, Acm does not. That difference is what lets you decide which cysteines pair with which.' },
+    staple: { title: 'A stapled or macrocyclised peptide (the group&rsquo;s own chemistry)',
+      resin: 'Rink amide, or 2-chlorotrityl if you want protected material',
+      scheme: 'Standard Fmoc/tBu, plus the unnatural residues that carry the staple: alkenes for ring-closing metathesis, or an azide and an alkyne for CuAAC.',
+      steps: ['Incorporate the two anchor residues at the correct spacing (i, i+4 for one helix turn; i, i+7 for two).',
+        'Close the ring on resin: Grubbs II in DCE for metathesis, or CuI/ascorbate for the triazole.',
+        'For the group&rsquo;s 5-iodotriazole route, the iodotriazole can then be arylated by Suzuki coupling on resin, which is how the fluorophore or biotin goes on.',
+        'Cleave, purify, and check the helicity by circular dichroism.'],
+      why: 'Constraining the backbone locks the bioactive conformation. See the diyne-girder p53 staples (DOI 10.1039/d4cb00288a) and the 5-iodotriazole atosiban mimetics (DOI 10.1021/acs.orglett.5c03507).' },
+    label: { title: 'A labelled peptide (fluorophore, biotin, PEG)', resin: 'Rink amide',
+      scheme: 'Standard Fmoc/tBu, with Lys(Mtt), Lys(Dde) or Lys(Alloc) wherever the label is to go.',
+      steps: ['Build the chain and cap the N-terminus if the label is not going there.',
+        'Remove the orthogonal group only: 1% TFA in DCM for Mtt, 2&ndash;4% hydrazine in DMF or NBP for Dde, Pd for Alloc.',
+        'Acylate the freed amine with the label (they are expensive: use 1.5&ndash;2 eq and a long coupling, not 5 eq).',
+        'Cleave in the dark if the label is light-sensitive.'],
+      why: 'The label must go on one specific nitrogen. Orthogonality is what makes "one specific" possible.' }
+  };
+
+  Hub.widget('strategy', function (host) {
+    var sel = 'linear';
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'Choosing a protecting-group strategy'));
+    box.appendChild(el('p', { class: 'msub' }, 'Start from what you want to make, and the protecting groups follow.'));
+    var chips = chipRow([['linear', 'Linear peptide'], ['sidechain', 'Lactam bridge'], ['headtotail', 'Head-to-tail cyclic'],
+      ['disulfide', 'Disulfides'], ['staple', 'Staple / macrocycle'], ['label', 'Labelled peptide']], function (v) { sel = v; draw(); });
+    chips.firstChild.classList.add('on');
+    box.appendChild(chips);
+    var body = el('div', { class: 'cyclebody' });
+    box.appendChild(body);
+    host.appendChild(box);
+    function draw() {
+      var s = STRAT[sel];
+      body.innerHTML = '<h5>' + s.title + '</h5>' +
+        '<p><strong>Resin.</strong> ' + s.resin + '</p>' +
+        '<p><strong>Protecting groups.</strong> ' + s.scheme + '</p>' +
+        '<ol class="stratsteps">' + s.steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol>' +
+        '<p class="ok"><strong>Why it works.</strong> ' + s.why + '</p>';
+    }
+    draw();
+  });
+
+  /* ================================================================= cleavage cocktail */
+  Hub.widget('cocktail', function (host) {
+    var has = { W: false, M: false, C: false, R: false, Y: false, S: false };
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'Build a cleavage cocktail'));
+    box.appendChild(el('p', { class: 'msub' }, 'Tick what your sequence contains. The cocktail follows from the cations that will be released.'));
+    var row = el('div', { class: 'chips' });
+    [['W', 'Trp'], ['Y', 'Tyr'], ['M', 'Met'], ['C', 'Cys'], ['R', 'two or more Arg(Pbf)'], ['S', 'Ser/Thr/Asp/Glu only']].forEach(function (o) {
+      var b = el('button', { type: 'button' }, esc(o[1]));
+      b.onclick = function () { has[o[0]] = !has[o[0]]; b.classList.toggle('on'); draw(); };
+      row.appendChild(b);
+    });
+    box.appendChild(row);
+    var out = el('div', { class: 'cyclebody' });
+    box.appendChild(out);
+    host.appendChild(box);
+    function draw() {
+      var sulfur = has.M || has.C, rich = has.W || has.Y;
+      var recipe, time, why, risk = [];
+      if (sulfur && rich) {
+        recipe = 'TFA 82.5 : thioanisole 5 : water 5 : phenol 5 : EDT 2.5 &nbsp;(&ldquo;Reagent K&rdquo;)';
+        why = 'Sulfur-containing residues and electron-rich aromatics together need both a thiol scavenger (EDT) and aromatic scavengers (thioanisole, phenol). EDT smells appalling: work in a fume hood and quench the waste.';
+      } else if (sulfur) {
+        recipe = 'TFA 94 : EDT 2.5 : water 2.5 : TIPS 1';
+        why = 'EDT is there to protect the thioether and the thiol: it traps cations and keeps cysteine reduced.';
+      } else if (rich) {
+        recipe = 'TFA 92.5 : water 2.5 : TIPS 2.5 : phenol 2.5';
+        why = 'Trp and Tyr are the alkylation targets. More TIPS plus phenol keeps the tert-butyl and Pbf cations away from them.';
+      } else {
+        recipe = 'TFA 95 : TIPS 2.5 : water 2.5';
+        why = 'The default. Water and TIPS between them handle the tert-butyl cations from tBu and Boc.';
+      }
+      time = has.R ? '3&ndash;4 h (Pbf is the slow one; with three or more Arg, 4 h)' : '2&ndash;3 h at room temperature';
+      if (has.W) risk.push('+56 on Trp if the scavengers run out; use Fmoc-Trp(Boc)-OH.');
+      if (has.M) risk.push('Met oxidation (+16): degas, keep it short, and do not leave the crude in air.');
+      if (has.C) risk.push('Disulfide scrambling: keep EDT in and work quickly; store the crude dry and cold.');
+      if (has.R) risk.push('Incomplete Pbf removal shows as +252 per arginine. The fix is more time, not more TFA.');
+      out.innerHTML = '<h5>Suggested cocktail</h5><p class="recipe">' + recipe + '</p>' +
+        '<p><strong>Time.</strong> ' + time + '</p><p><strong>Why.</strong> ' + why + '</p>' +
+        (risk.length ? '<p class="warn"><strong>Watch for.</strong></p><ul>' + risk.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>' : '') +
+        '<p class="muted">Use roughly 10 mL of cocktail per gram of resin, and precipitate into at least ten volumes of cold diethyl ether.</p>';
+    }
+    draw();
+  });
+
+  /* ================================================================= scale calculator */
+  Hub.widget('sppscalc', function (host) {
+    var st = { mass: 100, loading: 0.5, eq: 4, base: 8, reagent: 'hbtu', mw: 350 };
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'Scale and reagent calculator'));
+    box.appendChild(el('p', { class: 'msub' }, 'Everything in SPPS is counted in equivalents of the resin&rsquo;s amine. Work it out once, write it in your notebook.'));
+    var r1 = el('div', { class: 'row' });
+    r1.appendChild(field('Resin (mg)', input('number', st.mass, function (v) { st.mass = parseFloat(v) || 0; draw(); })));
+    r1.appendChild(field('Loading (mmol/g)', input('number', st.loading, function (v) { st.loading = parseFloat(v) || 0; draw(); })));
+    r1.appendChild(field('Equivalents of amino acid', input('number', st.eq, function (v) { st.eq = parseFloat(v) || 0; draw(); })));
+    box.appendChild(r1);
+    var r2 = el('div', { class: 'row' });
+    r2.appendChild(field('Coupling reagent', select([['hbtu', 'HBTU + DIPEA'], ['hatu', 'HATU + DIPEA'], ['dic', 'DIC + Oxyma (no base)']],
+      st.reagent, function (v) { st.reagent = v; draw(); })));
+    r2.appendChild(field('MW of the Fmoc-amino acid (g/mol)', input('number', st.mw, function (v) { st.mw = parseFloat(v) || 0; draw(); })));
+    box.appendChild(r2);
+    var out = el('div', { class: 'cyclebody' });
+    box.appendChild(out);
+    host.appendChild(box);
+    function draw() {
+      var mmol = st.mass / 1000 * st.loading;
+      var aa = mmol * st.eq;
+      var rows = [];
+      rows.push(['Scale (amine on the resin)', mmol.toFixed(4) + ' mmol']);
+      rows.push(['Fmoc-amino acid', aa.toFixed(4) + ' mmol &nbsp;=&nbsp; <strong>' + (aa * st.mw).toFixed(1) + ' mg</strong> at MW ' + st.mw]);
+      if (st.reagent === 'hbtu') {
+        rows.push(['HBTU (MW 379.2)', (aa * 0.95).toFixed(4) + ' mmol = <strong>' + (aa * 0.95 * 379.2).toFixed(1) + ' mg</strong>, slightly under the acid so none is left to guanidinylate your amine']);
+        rows.push(['DIPEA (MW 129.2, d 0.742)', (mmol * st.base).toFixed(4) + ' mmol = <strong>' + (mmol * st.base * 129.2 / 0.742).toFixed(1) + ' &micro;L</strong> (' + st.base + ' eq)']);
+      } else if (st.reagent === 'hatu') {
+        rows.push(['HATU (MW 380.2)', (aa * 0.95).toFixed(4) + ' mmol = <strong>' + (aa * 0.95 * 380.2).toFixed(1) + ' mg</strong>']);
+        rows.push(['DIPEA (MW 129.2, d 0.742)', (mmol * st.base).toFixed(4) + ' mmol = <strong>' + (mmol * st.base * 129.2 / 0.742).toFixed(1) + ' &micro;L</strong> (' + st.base + ' eq)']);
+      } else {
+        rows.push(['Oxyma (MW 142.1)', aa.toFixed(4) + ' mmol = <strong>' + (aa * 142.1).toFixed(1) + ' mg</strong>']);
+        rows.push(['DIC (MW 126.2, d 0.806)', aa.toFixed(4) + ' mmol = <strong>' + (aa * 126.2 / 0.806).toFixed(1) + ' &micro;L</strong>']);
+        rows.push(['Base', 'none &ndash; that is the point of this combination for Cys and His']);
+      }
+      rows.push(['Solvent (DMF or NBP)', (st.mass * 0.01).toFixed(1) + '&ndash;' + (st.mass * 0.015).toFixed(1) + ' mL, enough to cover the resin and let it move freely']);
+      rows.push(['Piperidine solution per deprotection', (st.mass * 0.01).toFixed(1) + ' mL of 20% in DMF, twice']);
+      rows.push(['Cleavage cocktail', (st.mass / 100).toFixed(1) + ' mL, into ' + (st.mass / 10).toFixed(0) + ' mL of cold ether']);
+      out.innerHTML = '<table class="calctab"><tbody>' + rows.map(function (r) {
+        return '<tr><th>' + r[0] + '</th><td>' + r[1] + '</td></tr>';
+      }).join('') + '</tbody></table>' +
+        '<p class="muted">Loading is the resin&rsquo;s own number from the bottle for a pre-loaded resin, or the number you measured by Fmoc UV after loading it yourself. For a difficult sequence, buy or make a resin at 0.2&ndash;0.4 mmol/g instead of pushing the equivalents up.</p>';
+    }
+    draw();
+  });
+
+  /* ================================================================= peptide mass */
+  var RES = {};
+  AA.forEach(function (a) { RES[a[1]] = { mono: a[4], avg: a[5], name: a[2] }; });
+
+  Hub.widget('pepmass', function (host) {
+    var seq = 'LFTRRSLDSPAAR', cterm = 'acid', nterm = 'free';
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'Peptide mass, and what the LC-MS will show'));
+    box.appendChild(el('p', { class: 'msub' }, 'Type a one-letter sequence. Nothing leaves your browser.'));
+    var ta = el('textarea', { rows: 2, placeholder: 'One-letter codes, e.g. LFTRRSLDSPAAR' });
+    ta.value = seq;
+    ta.oninput = function () { seq = ta.value; draw(); };
+    box.appendChild(field('Sequence (N to C)', ta));
+    var r = el('div', { class: 'row' });
+    r.appendChild(field('C-terminus', select([['acid', 'Free acid (Wang, 2-CTC)'], ['amide', 'Amide (Rink)']], cterm, function (v) { cterm = v; draw(); })));
+    r.appendChild(field('N-terminus', select([['free', 'Free amine'], ['acetyl', 'Acetylated'], ['fmoc', 'Fmoc still on']], nterm, function (v) { nterm = v; draw(); })));
+    box.appendChild(r);
+    var out = el('div', { class: 'cyclebody' });
+    box.appendChild(out);
+    host.appendChild(box);
+    function draw() {
+      var s = seq.toUpperCase().replace(/[^A-Z]/g, ''), mono = 0, avg = 0, bad = [], n = 0, aro = { W: 0, Y: 0, F: 0 };
+      for (var k = 0; k < s.length; k++) {
+        var c = s.charAt(k);
+        if (!RES[c]) { if (bad.indexOf(c) < 0) bad.push(c); continue; }
+        mono += RES[c].mono; avg += RES[c].avg; n++;
+        if (aro[c] !== undefined) aro[c]++;
+      }
+      if (!n) { out.innerHTML = '<p class="muted">Type a sequence.</p>'; return; }
+      mono += 18.010565; avg += 18.0153;
+      if (cterm === 'amide') { mono += -0.98402; avg += -0.9847; }
+      if (nterm === 'acetyl') { mono += 42.010565; avg += 42.0367; }
+      if (nterm === 'fmoc') { mono += 222.068; avg += 222.24; }
+      var ext = aro.W * 5500 + aro.Y * 1490;
+      var mz = [1, 2, 3].map(function (z) { return '[M+' + z + 'H]<sup>' + z + '+</sup> = ' + ((mono + z * 1.00728) / z).toFixed(2); });
+      out.innerHTML = '<table class="calctab"><tbody>' +
+        '<tr><th>Residues</th><td>' + n + '</td></tr>' +
+        '<tr><th>Monoisotopic mass</th><td><strong>' + mono.toFixed(3) + '</strong> Da &ndash; this is the one to compare with a high-resolution MS</td></tr>' +
+        '<tr><th>Average mass</th><td>' + avg.toFixed(2) + ' Da &ndash; compare with a low-resolution or deconvoluted spectrum</td></tr>' +
+        '<tr><th>Ions you should see</th><td>' + mz.join('<br>') + '</td></tr>' +
+        '<tr><th>&epsilon; at 280 nm</th><td>' + (ext ? ext + ' M<sup>&minus;1</sup> cm<sup>&minus;1</sup> (' + aro.W + ' Trp, ' + aro.Y + ' Tyr) &ndash; you can quantify this peptide by UV' :
+          'no Trp or Tyr: you cannot quantify this one at 280 nm, use 214 nm or amino-acid analysis') + '</td></tr>' +
+        '</tbody></table>' +
+        (bad.length ? '<p class="warn">Ignored: ' + bad.join(', ') + '. Only the twenty standard one-letter codes are known here.</p>' : '') +
+        '<p class="muted">Common differences from this number: &minus;17 pyroglutamate from an N-terminal Gln, +16 oxidised Met, +42 an acetyl cap, +56 a tert-butyl adduct, +67 a piperidide from aspartimide, +99 guanidinylation by a uronium reagent, +222 an Fmoc group left on, +252 an arginine still carrying Pbf.</p>';
+    }
+    draw();
+  });
+
+  /* ================================================================= troubleshooting */
+  var CASES = [
+    { s: 'The crude LC-MS shows a strong peak at your mass minus 113 Da.',
+      opts: ['A deletion: one leucine or isoleucine never coupled', 'Oxidised methionine', 'The peptide is still on the resin'],
+      a: 0, why: 'A mass difference equal to one residue is a deletion. 113 is Leu or Ile. It means that coupling failed and the chain carried on afterwards, which also tells you that capping would have turned this into an easily separated truncation instead.' },
+    { s: 'Your Kaiser test is colourless after coupling, but you have just coupled onto a proline.',
+      opts: ['The coupling worked', 'The test cannot tell you anything here', 'The resin has collapsed'],
+      a: 1, why: 'Kaiser (ninhydrin) detects primary amines. Proline&rsquo;s nitrogen is secondary, so the test is colourless whether or not the coupling worked. Use the chloranil test after proline.' },
+    { s: 'A peptide containing Asp-Gly gives two peaks of identical mass, plus a peak at +67.',
+      opts: ['Epimerisation at cysteine', 'Aspartimide: the &alpha;/&beta; pair plus the piperidide', 'Incomplete Pbf removal'],
+      a: 1, why: 'The +67 is piperidine opening the aspartimide; the two equal-mass peaks are the &alpha;- and &beta;-peptides. Resynthesise with Asp(OMpe), or with a Dmb-protected glycine, and add Oxyma to the piperidine solution.' },
+    { s: 'After the first few residues everything couples fine; from residue 11 onwards couplings become sluggish and the beads clump.',
+      opts: ['Aggregation of the growing chains', 'Your DMF is wet', 'The resin loading is too low'],
+      a: 0, why: 'Interchain &beta;-sheet formation, usually in hydrophobic or Ala/Val-rich stretches. Fixes: a lower-loading resin, pseudoproline dipeptides, a backbone amide protecting group (Hmb/Dmb), heating or microwave, or a more solvating solvent system such as DMSO/DMF or adding chaotropic salts.' },
+    { s: 'The crude mass is 99 Da higher than expected and the peptide will not elongate.',
+      opts: ['A tert-butyl adduct', 'Guanidinylation by HBTU/HATU', 'A sodium adduct'],
+      a: 1, why: 'If a uronium reagent meets the free amine before it meets the carboxylate, it caps the amine as a tetramethylguanidine. Always pre-activate the acid with the reagent and base first, and never add the reagent to the resin.' },
+    { s: 'You recover almost no peptide, and your sequence has proline as the second residue on a Wang resin.',
+      opts: ['Diketopiperazine', 'The cleavage failed', 'Aspartimide'],
+      a: 0, why: 'After the second Fmoc removal, the free amine attacks the resin ester to form a diketopiperazine, which washes away. Proline and glycine at position 2 are the classic offenders. Use 2-chlorotrityl resin, or couple the first two residues as a pre-formed dipeptide.' },
+    { s: 'An arginine-rich peptide shows masses at +252 and +504 after cleavage.',
+      opts: ['Pbf groups that did not come off', 'Dimerisation', 'Trifluoroacetate adducts'],
+      a: 0, why: 'Each Pbf left on adds 252. The answer is a longer cleavage (3&ndash;4 h), not a more concentrated acid. Resubject the crude to fresh cocktail if you find it after the fact.' },
+    { s: 'Your cysteine-containing peptide shows the right mass but two peaks in roughly equal amounts.',
+      opts: ['Aspartimide', 'Epimerised cysteine', 'A disulfide dimer'],
+      a: 1, why: 'Equal mass, two peaks, cysteine present: suspect D-Cys from racemisation during the coupling. Recouple Cys with DIC/Oxyma and no tertiary base, at room temperature or below, with a short pre-activation. A disulfide dimer would show as roughly double the mass minus two.' },
+    { s: 'The peptide looks right by mass but the yield after HPLC is tiny, and the crude trace is a mess of late-eluting peaks.',
+      opts: ['The peptide is simply hydrophobic and hard to handle', 'The resin never swelled', 'Scavenger-derived by-products'],
+      a: 0, why: 'This is as much a handling problem as a chemistry one: hydrophobic peptides stick to plastic, aggregate on the column and precipitate on dilution. Dissolve in a little DMSO or acetonitrile first, use glass, and pick a gradient and a column (C4 rather than C18 for long or hydrophobic peptides) that suit the peptide.' }
+  ];
+
+  Hub.widget('sppstriage', function (host) {
+    var i = 0, answered = -1, score = 0, done = 0;
+    var box = el('div', { class: 'mechbox' });
+    box.appendChild(el('h4', null, 'Troubleshooting: what went wrong?'));
+    box.appendChild(el('p', { class: 'msub' }, 'Nine real situations. Pick a diagnosis, then read why.'));
+    var body = el('div', { class: 'cyclebody' });
+    var nav = el('div', { class: 'mechbar noprint' });
+    box.appendChild(body); box.appendChild(nav);
+    host.appendChild(box);
+    function draw() {
+      var c = CASES[i];
+      body.innerHTML = '<p class="case"><strong>Case ' + (i + 1) + ' of ' + CASES.length + '.</strong> ' + c.s + '</p>';
+      var list = el('div', { class: 'triopts' });
+      c.opts.forEach(function (o, k) {
+        var b = el('button', { type: 'button', class: 'triopt' + (answered >= 0 ? (k === c.a ? ' right' : (k === answered ? ' wrong' : '')) : '') });
+        b.innerHTML = o;
+        b.onclick = function () {
+          if (answered >= 0) return;
+          answered = k; done++; if (k === c.a) score++;
+          draw();
+        };
+        list.appendChild(b);
+      });
+      body.appendChild(list);
+      if (answered >= 0) {
+        body.appendChild(el('p', { class: answered === c.a ? 'ok' : 'warn' },
+          (answered === c.a ? '<strong>Yes.</strong> ' : '<strong>Not this time.</strong> ') + c.why));
+        body.appendChild(el('p', { class: 'muted' }, 'Score so far: ' + score + ' of ' + done + '.'));
+      }
+      nav.innerHTML = '';
+      var nb = el('button', { type: 'button', class: 'btn small primary' }, i < CASES.length - 1 ? 'Next case &rarr;' : 'Start again');
+      nb.onclick = function () { i = i < CASES.length - 1 ? i + 1 : 0; answered = -1; draw(); };
+      nav.appendChild(nb);
+    }
+    draw();
+  });
+})();
+
+</script>
+<script>
+/* Solid phase peptide synthesis: the chemistry an undergraduate joining the group needs.
+ * Written as a reference as much as a course: the mechanism and lookup widgets are the point,
+ * the text is there to connect them. Chemistry checked against standard Fmoc/tBu practice;
+ * group-specific examples are from published work only (this repository is public). */
+(function () {
+  'use strict';
+  var p = function (html) { return { t: 'p', html: html }; };
+  var h = function (text, id) { return { t: 'h', text: text, id: id }; };
+  var sub = function (text) { return { t: 'sub', text: text }; };
+  var ul = function (items) { return { t: 'list', items: items }; };
+  var ol = function (items) { return { t: 'list', ordered: true, items: items }; };
+  var co = function (kind, label, html) { return { t: 'callout', kind: kind, label: label, html: html }; };
+  var table = function (head, rows) { return { t: 'table', head: head, rows: rows }; };
+  var check = function (title, items) { return { t: 'check', title: title, items: items }; };
+  var quiz = function (q, opts, answer, why) { return { t: 'quiz', q: q, opts: opts, answer: answer, why: why }; };
+  var widget = function (name, props) { return { t: 'widget', name: name, props: props || {} }; };
+  var mech = function (id) { return widget('mech', { id: id }); };
+
+  Hub.register({
+    id: 'spps',
+    title: 'Solid Phase Peptide Synthesis',
+    tag: 'Chemistry',
+    minutes: 150,
+    blurb: 'The chemistry you run at the bench, mechanism by mechanism: Fmoc removal, coupling, cleavage and the side reactions that spoil a synthesis, with protecting-group strategy, troubleshooting and a peptide-mass calculator. Built for undergraduates joining the group, and kept as a reference afterwards.',
+    modules: [
+
+      /* ======================================================= 1. peptides and amino acids */
+      {
+        id: 'background',
+        title: 'Peptides and amino acids',
+        lessons: [
+          {
+            id: 'what-is-a-peptide',
+            title: 'What a peptide is, and why we make them',
+            blocks: [
+              p('A peptide is a short chain of amino acids joined by amide bonds. Everything in this course is about making one bond, the amide, over and over again, in a controlled order, without damaging anything else.'),
+              p('Three conventions you will see everywhere in the group:'),
+              ul([
+                'Sequences are written <strong>N-terminus first</strong>, left to right. <code>LFTRRSLDSPAAR</code> starts with leucine and ends with arginine.',
+                'A peptide is built on resin in the <strong>opposite</strong> direction: you attach the C-terminal residue first and add each new residue to the free N-terminus. The sequence on paper runs backwards from the order you do the chemistry.',
+                'Residues are counted from the N-terminus, and positions in a staple or a bridge are quoted as <em>i</em> and <em>i</em>+4 or <em>i</em>+7, meaning one or two turns of an &alpha;-helix apart.'
+              ]),
+              sub('Why peptides are worth the trouble'),
+              p('Peptides sit between small molecules and biologics. They bind large, flat protein surfaces that a small molecule cannot, and they are made by chemistry rather than by cells, so every atom can be changed. The costs are the familiar ones: they are degraded by proteases, cleared quickly, and usually do not cross membranes without help. Most of the group&rsquo;s chemistry &ndash; stapling, macrocyclisation, non-natural residues &ndash; exists to fix one of those three problems.'),
+              co('note', 'Where this fits', 'If you also want to predict a structure for a peptide or a complex you have made, the <a href="#/af3/overview">AlphaFold3</a> and <a href="#/boltz/overview">Boltz-2</a> courses cover the tools on Woody. Boltz can model a head-to-tail cyclic peptide directly, which is useful for the macrocycles made here.'),
+              quiz('You are asked to make Ac-WKKLFTR-NH<sub>2</sub>. Which residue is coupled to the resin first?',
+                ['Tryptophan, because it is written first', 'Arginine, because synthesis runs C to N', 'Whichever is cheapest'],
+                1, 'Synthesis goes C-terminus to N-terminus. Arginine is attached to the resin first and tryptophan is coupled last, after which the N-terminus is acetylated. The -NH<sub>2</sub> tells you it is a C-terminal amide, so you need a Rink amide resin.'),
+              check('Before you move on', ['I can read a sequence and say which end is attached to the resin', 'I know what Ac- and -NH<sub>2</sub> mean at the ends of a sequence'])
+            ]
+          },
+          {
+            id: 'amino-acids',
+            title: 'The twenty residues, as reagents',
+            blocks: [
+              p('You will handle these as bottles of Fmoc-protected building blocks, not as the free amino acids in a textbook. What matters at the bench is: what protects the side chain, what the residue does to a coupling, and what it does to your analysis.'),
+              widget('aminoacids'),
+              sub('Stereochemistry'),
+              p('All twenty are used as the <strong>L</strong> enantiomer unless you deliberately buy a D-residue. Glycine has no stereocentre; isoleucine and threonine have two. Keeping that L configuration through every activation step is the whole subject of the racemisation lesson later: the mass spectrum will never tell you that you have lost it.'),
+              sub('Non-natural residues'),
+              p('The group uses plenty of residues that are not in this list: azido- and alkynyl-amino acids for click chemistry, &alpha;-methylated alkenyl residues for ring-closing metathesis staples, N-methylated residues to block hydrogen bonds and protease cleavage, and &beta;-amino acids. They are coupled by the same chemistry; they are simply more expensive and often slower, so they get longer couplings and fewer equivalents.'),
+              quiz('Why is Fmoc-Asn(Trt)-OH used rather than plain Fmoc-Asn-OH?',
+                ['It is cheaper', 'The unprotected side-chain amide dehydrates to a nitrile during activation', 'Trt makes the residue more soluble only'],
+                1, 'An unprotected primary amide is dehydrated by the coupling reagent to the nitrile. The trityl group prevents it, and also improves solubility. The same applies to glutamine.'),
+              check('Before you move on', ['I can find the standard building block for any residue', 'I know which residues are the awkward ones and roughly why'])
+            ]
+          },
+          {
+            id: 'ionisation',
+            title: 'Charge, pKa and how a peptide behaves',
+            blocks: [
+              p('Which groups are charged decides whether your peptide dissolves, where it elutes on HPLC, what it binds and what charge states you see by mass spectrometry. It is worth being able to do this in your head.'),
+              table(['Group', 'Approximate pK<sub>a</sub>', 'Charged when'], [
+                ['C-terminal COOH', '2.3', 'negative above pH ~3.5'],
+                ['Asp side chain', '3.9', 'negative at pH 7'],
+                ['Glu side chain', '4.3', 'negative at pH 7'],
+                ['His imidazole', '6.0', 'partly positive at pH 7 &ndash; the only residue that switches near physiological pH'],
+                ['N-terminal NH<sub>2</sub>', '9.0', 'positive at pH 7'],
+                ['Cys thiol', '8.3', 'mostly neutral at pH 7; the thiolate is the reactive form'],
+                ['Tyr phenol', '10.1', 'neutral at pH 7'],
+                ['Lys side chain', '10.5', 'positive at pH 7'],
+                ['Arg guanidine', '12.5', 'positive at any pH you will work at']
+              ]),
+              co('practice', 'Rules of thumb', '<ul><li>A peptide is least soluble at its isoelectric point. If a peptide will not dissolve in water, move the pH a unit or two away from the pI, not further towards it.</li><li>More positive charge means later elution on a cation exchange column and generally earlier elution on reversed phase.</li><li>Arginine is positive under every condition you will use. An arginine-rich peptide is almost always water-soluble and almost always sticks to glass and plastic.</li><li>After HPLC with TFA your peptide is a TFA salt. Each basic residue carries a trifluoroacetate, which affects the mass you weigh and can be toxic in cell assays &ndash; exchange it for acetate or chloride if that matters.</li></ul>'),
+              quiz('A peptide contains 3 Arg, 1 Lys, 2 Glu and a free C-terminal acid. Roughly what is its net charge at pH 7?',
+                ['+1', '+2', '+4'],
+                1, '4 positives (3 Arg + 1 Lys) against 3 negatives (2 Glu + the C-terminus) gives about +1... count again: 4 &minus; 3 = +1. The N-terminal amine adds another, so around +2 if the N-terminus is free, +1 if it is acetylated. Being able to make this estimate tells you what charge states to expect by ESI-MS.'),
+              check('Before you move on', ['I can estimate a peptide&rsquo;s net charge at pH 7', 'I know what a TFA salt is and why it matters'])
+            ]
+          },
+          {
+            id: 'conformation',
+            title: 'Shape: helices, sheets, turns and why we constrain them',
+            blocks: [
+              p('A short peptide in water is mostly disordered. It pays a large entropic price to fold into the shape that binds its target, which is why a peptide taken out of a protein usually binds far more weakly than the same sequence does inside the protein.'),
+              ul([
+                '<strong>&alpha;-helix.</strong> 3.6 residues per turn, so residues <em>i</em> and <em>i</em>+4 sit on the same face one turn apart, and <em>i</em> and <em>i</em>+7 two turns apart. Those are exactly the spacings used for staples.',
+                '<strong>&beta;-sheet.</strong> Extended strands hydrogen-bonded side by side. On resin this is the enemy: growing chains form sheets with each other and the reagents cannot get in.',
+                '<strong>Turns.</strong> Proline and glycine promote them. Useful in a macrocycle, and the reason Pro and Gly cause diketopiperazine.'
+              ]),
+              p('Constraining the peptide &ndash; a staple, a lactam bridge, a macrocycle, a disulfide mimetic &ndash; pre-pays that entropic cost. The group&rsquo;s diyne-girder staples on the p53 transactivation domain raised helicity and gave nanomolar affinity for MDM2 with roughly 100-fold selectivity over MDMX (<a href="https://doi.org/10.1039/d4cb00288a">DOI 10.1039/d4cb00288a</a>), and the 5-iodotriazole macrocycles replace the disulfide of atosiban while leaving a handle for late-stage arylation (<a href="https://doi.org/10.1021/acs.orglett.5c03507">DOI 10.1021/acs.orglett.5c03507</a>).'),
+              co('note', 'How you would check it', 'Circular dichroism is the standard measurement: an &alpha;-helix gives minima at 208 and 222 nm, and you quote helicity from the signal at 222 nm. It is a quick way to tell whether a constraint actually did anything.'),
+              check('Before you move on', ['I know why <em>i</em>, <em>i</em>+4 and <em>i</em>, <em>i</em>+7 are the spacings used for staples', 'I can say in one sentence why constraining a peptide can improve binding'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 2. solid phase */
+      {
+        id: 'solid-phase',
+        title: 'Why solid phase',
+        lessons: [
+          {
+            id: 'merrifield',
+            title: 'Merrifield\u2019s idea, and the bargain it makes',
+            blocks: [
+              p('Making a peptide in solution means isolating and purifying an intermediate after every single bond. For a ten-residue peptide that is nine purifications, each losing material. Merrifield&rsquo;s idea in 1963 was to anchor the growing chain to an insoluble bead, so that purification becomes <strong>filtration and washing</strong>.'),
+              p('That one change has two consequences, and they shape everything else:'),
+              ol([
+                '<strong>You can use a large excess of everything.</strong> Nothing has to be stoichiometric, because excess reagent is simply washed away. Couplings are run with 3&ndash;5 equivalents to push them to completion.',
+                '<strong>You cannot purify the intermediate.</strong> Every failed or side reaction stays attached and comes off at the end. The crude peptide is the sum of every mistake in the synthesis, which is why each step has to be driven to completion rather than merely to a good yield.'
+              ]),
+              co('summary', 'The arithmetic that matters', 'Crude purity is roughly the per-step yield to the power of the number of steps. At 99% per coupling a 20-mer is 0.99<sup>19</sup> &asymp; 83% full-length; at 95% it is 0.95<sup>19</sup> &asymp; 38%. This is why a chemist will spend an hour on an extra coupling to move from 97% to 99.5%.'),
+              quiz('Why can you not just run a longer coupling instead of worrying about completeness?',
+                ['You can, time is free', 'Time at the activated stage causes racemisation and other side reactions', 'The resin dissolves'],
+                1, 'Longer is not always better: the activated species is what racemises, rearranges to N-acylurea and over-reacts. Two short couplings with fresh reagent beat one very long one.'),
+              check('Before you move on', ['I can explain why SPPS uses a big excess of reagents', 'I understand why crude purity falls so fast with length'])
+            ]
+          },
+          {
+            id: 'resins',
+            title: 'Resins, linkers and loading',
+            blocks: [
+              p('The &ldquo;solid phase&rdquo; is not really a surface. A polystyrene bead crosslinked with 1% divinylbenzene swells several-fold in DMF or DCM into a gel, and most of your peptide is <em>inside</em> it. Solvent choice is therefore a chemical variable, not a convenience: a solvent that does not swell the bead stops the reaction.'),
+              table(['Resin', 'Use it for', 'Notes'], [
+                ['Polystyrene (1% DVB)', 'almost everything', 'Swells in DMF, NBP, DCM, NMP. Does not swell in water, methanol or ether.'],
+                ['PEG-polystyrene (TentaGel, ChemMatrix)', 'long, aggregating or hydrophobic sequences', 'Swells in water as well; better solvation of difficult sequences; more expensive and lower loading.'],
+                ['Rink amide', 'peptides with a C-terminal amide', 'Linker and resin in one. Cleaved by 95% TFA.'],
+                ['Wang', 'peptides with a C-terminal acid', 'Cheap. Loading the first residue needs activation, and can racemise it.'],
+                ['2-chlorotrityl chloride', 'acids, protected fragments, cyclic peptides', 'Load with DIPEA only, no activation. Cleaved by 1&ndash;2% TFA with side chains intact. Suppresses diketopiperazine.']
+              ]),
+              sub('Loading'),
+              p('Loading is how much peptide the resin carries, in mmol of attachment points per gram. It is printed on the bottle for a pre-loaded resin; if you load it yourself you must measure it. The standard method is to treat a weighed, dry sample with piperidine and measure the absorbance of the dibenzofulvene&ndash;piperidine adduct at 301 nm (&epsilon; &asymp; 7800 M<sup>&minus;1</sup> cm<sup>&minus;1</sup>).'),
+              co('practice', 'Deliberately under-load', 'For a long or hydrophobic peptide, use a resin at 0.2&ndash;0.4 mmol/g rather than 0.8. Chains that are far apart on the bead aggregate less, and aggregation is the usual reason a synthesis fails after residue ten. You lose yield per gram of resin and gain crude purity, which is nearly always the better trade.'),
+              mech('loading'),
+              quiz('You need a fully side-chain-protected peptide to cyclise head to tail. Which resin?',
+                ['Rink amide', 'Wang', '2-chlorotrityl chloride'],
+                2, 'Only the 2-chlorotrityl linker can be cleaved with 1&ndash;2% TFA, which leaves tBu, Boc and Pbf groups in place. Rink and Wang both need 95% TFA, which removes everything at once.'),
+              check('Before you move on', ['I can choose a resin from the C-terminus I need and the chemistry I plan', 'I know what loading means and how it is measured'])
+            ]
+          },
+          {
+            id: 'the-cycle',
+            title: 'The cycle you will actually run',
+            blocks: [
+              p('A synthesis is this loop, repeated once per residue, then a cleavage. Click through it before your first day at the bench; it is also the thing to re-read when a synthesis has gone wrong and you are trying to work out where.'),
+              widget('cycle'),
+              co('safety', 'Before you touch any of it', '<ul><li><strong>TFA</strong> causes severe burns and the vapour damages your lungs. Fume hood, gloves (and change them, TFA permeates nitrile), face protection.</li><li><strong>DMF and NMP</strong> are reproductive toxins and are absorbed through skin. This is why the group works on NBP as an alternative.</li><li><strong>Piperidine</strong> is a controlled precursor: it is logged and locked.</li><li><strong>EDT</strong> is one of the worst-smelling compounds in the building. Keep it contained and quench the waste with bleach.</li><li><strong>Hydrazine</strong> (for Dde removal) is toxic and a suspected carcinogen; <strong>Pd(PPh<sub>3</sub>)<sub>4</sub></strong> work is done under argon.</li><li>Always read the group&rsquo;s own risk assessment for the procedure you are running. Nothing in this course replaces it.</li></ul>'),
+              check('Before you move on', ['I can list the steps of one cycle from memory', 'I have read the risk assessment for the synthesis I am about to run'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 3. protecting groups */
+      {
+        id: 'protection',
+        title: 'Protecting groups and orthogonality',
+        lessons: [
+          {
+            id: 'orthogonality',
+            title: 'Temporary, permanent and orthogonal',
+            blocks: [
+              p('An amino acid has at least two reactive groups and often three. To make one specific bond you have to mask the rest. Fmoc SPPS divides the masks into two jobs:'),
+              ul([
+                '<strong>Temporary</strong>: the Fmoc on the &alpha;-amine, removed before every coupling, once per cycle.',
+                '<strong>Permanent</strong>: the side-chain groups (tBu, Boc, Trt, Pbf), which survive every cycle and come off together in the final TFA cleavage.'
+              ]),
+              p('The pair works because the two jobs use <em>chemically different</em> conditions: base removes Fmoc, acid removes the rest. That is what orthogonality means. Two groups are orthogonal when each can be removed by a reagent that does not touch the other, in either order.'),
+              co('note', 'Orthogonal, or just different?', 'Mtt comes off with 1% TFA and tBu needs 95% TFA. Both are acid-labile, so they are not orthogonal in the strict sense &ndash; they are <em>quasi-orthogonal</em>, separated by a difference in rate rather than in mechanism. That distinction matters in practice: a quasi-orthogonal removal needs checking by LC-MS, because it can creep. A genuinely orthogonal one (hydrazine, or palladium) can be pushed to completion without risk to anything else.'),
+              p('A third job appears as soon as you want to do chemistry on one specific side chain while the peptide is still on the resin: a <strong>third, orthogonal</strong> group on just that residue. That is what Dde, Alloc, Mtt and Acm are for, and it is the step from making peptides to making the modified peptides this group works on.'),
+              quiz('Why is Fmoc/tBu described as an orthogonal strategy, while Boc/benzyl is not?',
+                ['Fmoc is bigger', 'Fmoc comes off with base and tBu with acid; Boc and benzyl both come off with acid, differing only in strength',
+                  'Boc/benzyl needs no protecting groups'],
+                1, 'Boc chemistry removes the temporary Boc with moderate acid (TFA) and the permanent benzyl groups with very strong acid (HF): a difference of degree, not of kind, and it needs HF handling. Fmoc/tBu uses base for one and acid for the other, which is why it took over.'),
+              check('Before you move on', ['I can define orthogonality in one sentence', 'I can explain the difference between orthogonal and quasi-orthogonal'])
+            ]
+          },
+          {
+            id: 'the-groups',
+            title: 'The groups themselves',
+            blocks: [
+              p('This is the reference table to come back to. The orthogonality checker at the bottom answers the question you will actually ask: <em>if I remove this, does that survive?</em>'),
+              widget('pgroups'),
+              co('practice', 'Reading a building block name', 'Fmoc-Lys(Dde)-OH: Fmoc on the &alpha;-amine, Dde on the side chain, free acid for coupling. Everything in brackets is the side-chain group. If you see a residue with no bracket, its side chain needs no protection.'),
+              check('Before you move on', ['I can look up what removes any group I meet in a procedure', 'I checked at least three pairs in the orthogonality checker'])
+            ]
+          },
+          {
+            id: 'strategy',
+            title: 'Choosing a strategy for what you want to make',
+            blocks: [
+              p('Protecting groups are not chosen residue by residue. They are chosen by working backwards from the molecule you want, and the choice is made before you order anything.'),
+              widget('strategy'),
+              co('note', 'A worked example from the group', 'The 5-iodotriazole atosiban mimetics are made entirely on resin: the linear chain is built with standard Fmoc/tBu, the two partners carry an azide and an alkyne, CuAAC closes the macrocycle, and the resulting 5-iodotriazole is then arylated by Suzuki coupling &ndash; which is how the fluorescent and biotinylated analogues are made from the same resin-bound intermediate (<a href="https://doi.org/10.1021/acs.orglett.5c03507">DOI 10.1021/acs.orglett.5c03507</a>). The group has also shown that these post-linear steps, and selective removal of Cys(SIT), Cys(Acm), Cys(Trt) and Lys(Dde), run in NBP rather than DMF (<a href="https://doi.org/10.1039/d5ob01890k">DOI 10.1039/d5ob01890k</a>).'),
+              quiz('You want to attach a fluorophore to one lysine of a peptide that contains three lysines. What do you order?',
+                ['Fmoc-Lys(Boc)-OH for all three', 'Fmoc-Lys(Boc)-OH for two and Fmoc-Lys(Mtt)-OH or Fmoc-Lys(Dde)-OH for the one you want to label',
+                  'Fmoc-Lys(Dde)-OH for all three'],
+                1, 'The labelled lysine needs a group you can remove on its own while the other two stay protected. Boc on the others, Mtt (1% TFA) or Dde (hydrazine) on the target.'),
+              check('Before you move on', ['I can design a protecting-group scheme for a cyclic or labelled peptide', 'I know which resin each strategy needs'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 4. mechanisms */
+      {
+        id: 'mechanisms',
+        title: 'The mechanisms',
+        lessons: [
+          {
+            id: 'mech-fmoc',
+            title: 'Fmoc removal',
+            blocks: [
+              p('Step through it with the arrows hidden first and try to predict each one. This is the reaction you run most often, and almost every Fmoc-specific side reaction &ndash; aspartimide, diketopiperazine, the UV monitoring on the synthesiser &ndash; follows from the details of this mechanism.'),
+              mech('fmoc'),
+              co('practice', 'At the bench', '20% piperidine in DMF, 2 &times; 5 min, is the standard. Alternatives you will see: 20% 4-methylpiperidine (not a controlled precursor), piperazine with a little DBU (gentler on Asp), and 2% DBU + 2% piperidine for fast automated protocols. For an aspartimide-prone sequence, add 0.1 M Oxyma to the piperidine solution.'),
+              quiz('Why are two short treatments better than one long one?',
+                ['Only for convenience', 'The first removes most of the Fmoc; the second finishes the job without giving aspartimide and DKP extra time',
+                  'Piperidine is expensive'],
+                1, 'Deprotection is fast; the side reactions are slow and cumulative. Two short treatments give near-complete removal with the least total exposure to base.'),
+              check('Before you move on', ['I can draw Fmoc removal from memory, including the dibenzofulvene trap', 'I know what the 301 nm reading on a synthesiser is telling me'])
+            ]
+          },
+          {
+            id: 'mech-coupling',
+            title: 'Activation and coupling',
+            blocks: [
+              p('An amine and a carboxylic acid do not form an amide at room temperature: they form a salt. Every coupling reagent exists to turn the acid into something electrophilic enough to be attacked, while releasing as little free energy as possible into side reactions.'),
+              mech('coupling'),
+              sub('Which reagent, and when'),
+              table(['Reagent', 'Additive released', 'Use it for'], [
+                ['HBTU / HCTU', 'HOBt / 6-Cl-HOBt', 'routine couplings; cheap and reliable'],
+                ['HATU', 'HOAt', 'difficult couplings, hindered residues, cyclisations'],
+                ['COMU', 'Oxyma', 'as effective as HATU, safer (no explosive benzotriazole), colour change shows activation'],
+                ['PyBOP / PyAOP', 'HOBt / HOAt', 'phosphonium: cannot guanidinylate your amine, so preferred for slow cyclisations'],
+                ['DIC + Oxyma', 'Oxyma', 'the default for automated and green synthesis, and for Cys and His (no tertiary base)']
+              ]),
+              co('mistake', 'The order of addition matters', 'Pre-mix the amino acid, the coupling reagent and the base, wait a minute or two, then add that to the resin. If a uronium reagent meets your resin-bound amine first, it caps it as a tetramethylguanidine (+99 Da) and that chain is finished. Phosphonium reagents such as PyBOP do not have this failure mode, which is why they are used for long cyclisation reactions.'),
+              quiz('Which combination would you choose to couple Fmoc-Cys(Trt)-OH?',
+                ['HATU with 10 eq DIPEA, 1 h', 'DIC/Oxyma with no tertiary base, short pre-activation', 'HBTU with DBU'],
+                1, 'Cysteine racemises readily, and base is what does it. DIC/Oxyma needs no tertiary amine at all, so it is the standard choice for Cys and His.'),
+              check('Before you move on', ['I can draw activation and aminolysis from memory', 'I know why the acid and the reagent are pre-mixed before the resin sees them'])
+            ]
+          },
+          {
+            id: 'mech-carbodiimide',
+            title: 'Carbodiimides, Oxyma and greener solvents',
+            blocks: [
+              p('The carbodiimide route is older, cheaper and &ndash; with the right additive &ndash; just as good. It is also the route used in most automated synthesisers and in the group&rsquo;s work on replacing DMF.'),
+              mech('carbodiimide'),
+              co('note', 'Why the solvent is a research question', 'SPPS consumes enormous volumes of solvent, almost all of it in washing, and DMF is a reproductive toxin under REACH restriction. N-butyl-2-pyrrolidinone (NBP) swells resin and dissolves reagents well enough to replace it. The group has shown that the steps <em>after</em> the linear chain &ndash; selective removal of Cys(SIT), Cys(Acm), Cys(Trt) and Lys(Dde), on-resin disulfide and triazole formation, and N-terminal acetylation &ndash; also run in NBP, with SIT removal reaching 92% conversion in a single 4-hour treatment (<a href="https://doi.org/10.1039/d5ob01890k">Malone et al., Org. Biomol. Chem. 2026</a>).'),
+              quiz('What is the role of Oxyma or HOBt in a DIC coupling?',
+                ['It is a base', 'It traps the O-acylisourea as a less reactive active ester, suppressing racemisation and N-acylurea formation',
+                  'It dissolves the resin'],
+                1, 'The additive converts the over-reactive O-acylisourea into a well-behaved active ester. Without it you get epimerisation and the dead-end N-acylurea.'),
+              check('Before you move on', ['I can explain what N-acylurea is and how to avoid it', 'I know why the group works on NBP'])
+            ]
+          },
+          {
+            id: 'mech-cleavage',
+            title: 'Cleavage, global deprotection and scavengers',
+            blocks: [
+              p('The last chemical step does two jobs at once: it cuts the peptide off the linker and strips every side-chain protecting group. Both happen by the same mechanism, and both generate carbocations that will attack your peptide if you let them.'),
+              mech('cleavage'),
+              widget('cocktail'),
+              co('practice', 'Doing it properly', 'Use about 10 mL of cocktail per gram of resin. Prepare it fresh and cold &ndash; TIPS and water do not mix with TFA until you shake them. Agitate for 2&ndash;3 h at room temperature, filter off the resin, rinse it with a little neat TFA, reduce the volume under a stream of nitrogen, then add the solution dropwise to at least ten volumes of ice-cold diethyl ether. Centrifuge, decant, wash the pellet twice with cold ether, dissolve in water/acetonitrile and freeze-dry.'),
+              quiz('Your peptide contains two Trp, one Met and three Arg. Which is the biggest risk?',
+                ['Too little acid to cleave the linker', 'Cations from Pbf and tBu alkylating the tryptophans during a long cleavage',
+                  'The peptide not precipitating'],
+                1, 'Three arginines force a long cleavage to remove Pbf, and the longer it runs the more chance the released cations have to alkylate Trp (+56) and oxidise or alkylate Met. That is exactly the case for a scavenger-rich cocktail with EDT and thioanisole.'),
+              check('Before you move on', ['I can choose a cleavage cocktail from a sequence', 'I understand what each scavenger is for'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 5. side reactions */
+      {
+        id: 'side-reactions',
+        title: 'The side reactions',
+        lessons: [
+          {
+            id: 'mech-racemisation',
+            title: 'Racemisation',
+            blocks: [
+              p('This is the side reaction you cannot see. The epimer has the same mass as your peptide, so only chromatography or chiral analysis will find it &ndash; and an epimeric peptide can be completely inactive.'),
+              mech('racemisation'),
+              co('summary', 'The four levers', '<ol><li><strong>Base.</strong> Less of it, and weaker. DIC/Oxyma uses none.</li><li><strong>Time.</strong> Pre-activate for 1&ndash;2 min, not 10.</li><li><strong>Temperature.</strong> Room temperature or below for Cys and His; be careful with microwave protocols for those two residues.</li><li><strong>Additive.</strong> HOAt or Oxyma, always.</li></ol>'),
+              quiz('Which of these is most likely to racemise?',
+                ['Coupling Fmoc-Ala-OH with HBTU for 30 min', 'Coupling a protected peptide fragment at its C-terminal His with HATU and 10 eq DIPEA',
+                  'Removing Fmoc with piperidine'],
+                1, 'A fragment presents an acyl group on the nitrogen next to the activated carbonyl, so it forms the oxazolone easily; histidine is the worst residue for epimerisation; and a large excess of base makes it worse. Fragment couplings are done at Gly or Pro for exactly this reason.'),
+              check('Before you move on', ['I can draw the oxazolone and explain why C4-H is acidic', 'I know the four things I would change to suppress it'])
+            ]
+          },
+          {
+            id: 'mech-aspartimide',
+            title: 'Aspartimide',
+            blocks: [
+              p('The commonest sequence-specific problem in Fmoc chemistry, and the one you should check for before you start a synthesis: look for Asp-Gly, and then for Asp-Asn, Asp-Ser, Asp-Thr and Asn-Gly.'),
+              mech('aspartimide'),
+              co('mistake', 'Why it is worse in Fmoc chemistry', 'Every cycle exposes the peptide to piperidine, and every exposure is another chance to cyclise. The damage therefore grows with the number of residues added <em>after</em> the aspartate. An Asp near the C-terminus of a 30-mer sees the base thirty times.'),
+              quiz('Which change would you make first for a peptide containing Asp-Gly?',
+                ['Use Fmoc-Asp(OMpe)-OH, or the Fmoc-Asp(OtBu)-(Dmb)Gly-OH dipeptide', 'Couple for longer', 'Use more DIPEA'],
+                0, 'Both work on the mechanism directly: OMpe is a more hindered ester that the amide nitrogen cannot reach as easily, and Dmb protects the backbone nitrogen so there is nothing to attack with. Adding Oxyma to the piperidine solution helps too.'),
+              check('Before you move on', ['I check every new sequence for Asp-Gly before ordering', 'I know the three standard fixes'])
+            ]
+          },
+          {
+            id: 'mech-dkp',
+            title: 'Diketopiperazine',
+            blocks: [
+              p('A one-step loss of your first two residues, at exactly one moment in the synthesis. If a synthesis gives almost no material and the sequence has Pro or Gly in position 2, this is the first thing to suspect.'),
+              mech('dkp'),
+              check('Before you move on', ['I know when in a synthesis DKP can happen, and when it cannot', 'I know which resin suppresses it'])
+            ]
+          },
+          {
+            id: 'other-side-reactions',
+            title: 'The rest of the list',
+            blocks: [
+              p('Keep this table beside the LC-MS. Most unexplained peaks in a crude peptide are in it.'),
+              table(['Mass shift', 'What it is', 'Why, and what to do'], [
+                ['+16', 'Methionine sulfoxide', 'Air oxidation. Degas solvents, add EDT to the cleavage, do not leave the crude standing. Reducible with NH<sub>4</sub>I or TCEP.'],
+                ['+42', 'Acetylation', 'Intended if you capped the N-terminus; unintended if acetic anhydride got onto a side chain.'],
+                ['+56', 'tert-Butyl adduct', 'A cation from tBu or Boc caught by Trp, Tyr, Met or Cys. More scavenger, shorter cleavage.'],
+                ['+67', 'Piperidide', 'Aspartimide opened by piperidine. See the aspartimide lesson.'],
+                ['+99', 'Guanidinylation', 'A uronium reagent met your free amine. Always pre-activate; or use PyBOP.'],
+                ['+222', 'Fmoc still attached', 'A deprotection failed, or you cleaved before the final Fmoc removal.'],
+                ['+252', 'Pbf still on an arginine', 'Cleavage too short. Resubject the crude to fresh cocktail.'],
+                ['&minus;17', 'Pyroglutamate', 'An N-terminal Gln (or Glu) cyclising. Acetylate the N-terminus, or keep the crude cold and neutral.'],
+                ['&minus;18', 'Dehydration', 'Unprotected Asn/Gln going to the nitrile during activation, or an Asp/Ser condensation. Use Trt-protected blocks.'],
+                ['&minus;2, or double the mass &minus;2', 'Disulfide', 'Intramolecular or dimeric. Expected if you have two Cys; otherwise keep the crude reduced.'],
+                ['&minus;1 residue', 'Deletion', 'A coupling failed and the chain continued. Cap next time so it shows as a truncation instead.']
+              ]),
+              sub('Two more worth knowing'),
+              ul([
+                '<strong>Arginine &delta;-lactam.</strong> On activation, the guanidine nitrogen can attack the activated carbonyl of the same residue and form a five-membered lactam, which is unreactive. It is the reason arginine couplings are sometimes doubled.',
+                '<strong>Over-acylation of serine and threonine.</strong> If the tBu ether has been lost (for example by an accidental acid exposure), the free hydroxyl is acylated and you get a branch. Any unexplained +residue mass should make you think of this.'
+              ]),
+              check('Before you move on', ['I can identify the common mass shifts without looking them up', 'I know which of them are preventable and how'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 6. in the lab */
+      {
+        id: 'lab',
+        title: 'Running a synthesis',
+        lessons: [
+          {
+            id: 'planning',
+            title: 'Planning and weighing out',
+            blocks: [
+              p('Before you touch the resin: read the sequence for trouble, decide the resin and protecting groups, and work out every quantity. Ten minutes here saves a week.'),
+              co('practice', 'The pre-flight check', '<ol><li>Does the sequence contain Asp-Gly, Asn-Gly, or Asp followed by Ser/Thr/Asn? Order Asp(OMpe) or a Dmb dipeptide.</li><li>Is there Pro or Gly at position 2? Use 2-chlorotrityl resin.</li><li>Are there runs of &beta;-branched or hydrophobic residues? Plan pseudoprolines and a low-loading resin.</li><li>Is the C-terminus an acid or an amide? That chooses the resin.</li><li>Does anything need to be modified on resin? That chooses the orthogonal group.</li><li>How many arginines? That sets the cleavage time.</li></ol>'),
+              widget('sppscalc'),
+              check('Before you move on', ['I have done the pre-flight check for my own sequence', 'My notebook has the quantities worked out before I start'])
+            ]
+          },
+          {
+            id: 'monitoring',
+            title: 'Knowing whether a step worked',
+            blocks: [
+              p('You cannot take a TLC of a resin. These are the tests that tell you where you are.'),
+              table(['Test', 'What it detects', 'How to read it'], [
+                ['Kaiser (ninhydrin)', 'free primary amine', 'Deep blue beads and solution: free amine present. After a coupling that means failure; after a deprotection it means success.'],
+                ['Chloranil / acetaldehyde', 'free secondary amine', 'Use after proline, where Kaiser is blind. Blue-green beads mean free amine.'],
+                ['TNBS', 'free primary amine', 'Orange-red beads. An alternative to Kaiser, gentler on the resin.'],
+                ['Fmoc UV at 301 nm', 'how much Fmoc came off', 'Quantitative. Used by synthesisers to report each cycle, and the standard way to measure resin loading.'],
+                ['Test cleavage + LC-MS', 'the actual molecule', 'The only test that tells you the truth. Take a few mg of resin, cleave for 1&ndash;2 h, and run it. Do this at the halfway point of any long synthesis.']
+              ]),
+              co('mistake', 'The trap in the Kaiser test', 'It is qualitative, and it is reading a very small amount of amine. Faint blue after a coupling can mean 2% failure &ndash; which over fifteen more residues is a serious impurity. When in doubt, double couple; it costs an hour and an amino acid.'),
+              quiz('After coupling onto a proline residue your Kaiser test is colourless. What do you conclude?',
+                ['The coupling worked', 'Nothing &ndash; run a chloranil test instead', 'The resin is dead'],
+                1, 'Kaiser detects primary amines only. Proline&rsquo;s secondary amine does not give the colour whether or not it coupled.'),
+              check('Before you move on', ['I know which test to use after proline', 'I plan a test cleavage into any synthesis longer than about 15 residues'])
+            ]
+          },
+          {
+            id: 'difficult-sequences',
+            title: 'Difficult sequences',
+            blocks: [
+              p('Around residue 8 to 15, some syntheses simply stop working: couplings become sluggish, the Kaiser test stays blue, the beads clump and shrink. This is aggregation &ndash; the growing chains hydrogen-bond to each other as &beta;-sheets and the reagents cannot reach them. It is a physical problem, not a reactivity problem, so reagent strength alone will not fix it.'),
+              sub('What actually helps'),
+              ol([
+                '<strong>Lower loading.</strong> 0.2&ndash;0.4 mmol/g. Space the chains out.',
+                '<strong>Pseudoproline dipeptides.</strong> Fmoc-Xaa-Ser(&Psi;<sup>Me,Me</sup>pro)-OH or the Thr version. The ring forces a kink that breaks the sheet, and reverts to plain Ser or Thr on TFA cleavage. The single most effective fix, placed every 6&ndash;8 residues.',
+                '<strong>Backbone protection.</strong> Hmb or Dmb on a backbone nitrogen does the same job and doubles as aspartimide protection.',
+                '<strong>Better solvation.</strong> PEG-based resin, or DMF/DMSO mixtures, or adding a chaotrope.',
+                '<strong>Heat.</strong> Microwave or a heated block at 50&ndash;75 &deg;C speeds difficult couplings dramatically. Avoid for Cys and His (racemisation) and for Asp-Gly (aspartimide).',
+                '<strong>Double couplings and capping.</strong> Not a cure, but it keeps the failures separable.'
+              ]),
+              co('note', 'Recognising it early', 'The warning signs are a sudden drop in the 301 nm Fmoc readings, beads that shrink or clump, and a coupling that was fine at residue 9 and sluggish at residue 11. If you see them, change the chemistry at once rather than pushing on and hoping.'),
+              quiz('A 24-mer stalls at residue 13 with persistent blue Kaiser tests. Which single change is most likely to rescue it?',
+                ['Use 10 equivalents instead of 5', 'Insert a pseudoproline dipeptide a few residues back and restart from a lower-loading resin',
+                  'Cleave and purify what you have'],
+                1, 'Aggregation is about access, not concentration. More equivalents of a reagent that cannot reach the chain changes nothing; breaking up the sheet does.'),
+              check('Before you move on', ['I can recognise aggregation from the symptoms', 'I know what a pseudoproline is and where to put one'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 7. analysis */
+      {
+        id: 'analysis',
+        title: 'Analysis, purification and troubleshooting',
+        lessons: [
+          {
+            id: 'lcms',
+            title: 'Reading the LC-MS',
+            blocks: [
+              p('Electrospray gives multiply charged ions, so a peptide appears as a family of peaks rather than one. Each basic site can carry a proton: a peptide with three arginines will typically show [M+2H]<sup>2+</sup> and [M+3H]<sup>3+</sup> more strongly than the singly charged ion.'),
+              widget('pepmass'),
+              co('practice', 'How to look at a crude trace', '<ol><li>Find your mass first. Check every charge state, not just +1.</li><li>Then look at the differences between the other peaks and yours, and match them against the mass-shift table.</li><li>Only then look at the UV trace, and ask whether the biggest peak is actually your product &ndash; a Trp-containing impurity can dominate at 280 nm.</li><li>Remember that two peaks of identical mass usually means stereochemistry or an &alpha;/&beta; isomer, not an instrument artefact.</li></ol>'),
+              check('Before you move on', ['I can calculate a peptide&rsquo;s monoisotopic mass and its charge states', 'I know what to do when the mass is right but there are two peaks'])
+            ]
+          },
+          {
+            id: 'purification',
+            title: 'Purification and handling',
+            blocks: [
+              p('Crude peptide is purified by reversed-phase HPLC, almost always with 0.1% TFA in water and acetonitrile. TFA is there as an ion-pairing agent: it masks the positive charges and sharpens the peaks.'),
+              ul([
+                '<strong>Column.</strong> C18 for most peptides; C4 or C8 for long or very hydrophobic ones, which can stick irreversibly to C18.',
+                '<strong>Gradient.</strong> Start shallow around the elution point found by analytical LC. Peptides elute over a narrow window, so a 1%/min gradient resolves far better than a fast one.',
+                '<strong>Dissolving the crude.</strong> Water with a little acetonitrile; if it will not dissolve, a drop of DMSO or a trace of acid or base, depending on the pI. Filter before injecting.',
+                '<strong>Collecting.</strong> Freeze-dry the fractions promptly. Peptides in acidic acetonitrile left at room temperature will oxidise and epimerise.',
+                '<strong>Counterion.</strong> The product is a TFA salt. For cell work, exchange to acetate or hydrochloride, and remember that the salt is part of the weight when you make a stock solution.'
+              ]),
+              co('mistake', 'Where material actually goes missing', 'Not usually on the column. It is lost by sticking to plastic tubes, by precipitating when a DMSO stock is diluted into buffer, and by being weighed as a salt and assumed to be pure peptide. Quantify by UV at 280 nm when there is a Trp or Tyr, rather than by mass on a balance.'),
+              check('Before you move on', ['I know why TFA is in the HPLC solvent', 'I know how to quantify a peptide properly'])
+            ]
+          },
+          {
+            id: 'troubleshooting',
+            title: 'Troubleshooting practice',
+            blocks: [
+              p('Nine situations from real syntheses. Work through them now, and come back when something has gone wrong.'),
+              widget('sppstriage'),
+              check('Before you move on', ['I scored at least 7 of 9', 'I know where to look up the ones I got wrong'])
+            ]
+          }
+        ]
+      },
+
+      /* ======================================================= 8. reference */
+      {
+        id: 'reference',
+        title: 'Reference',
+        lessons: [
+          {
+            id: 'cheat-sheet',
+            title: 'Cheat sheet',
+            blocks: [
+              sub('The cycle'),
+              table(['Step', 'Conditions'], [
+                ['Swell', 'DMF or NBP, 30 min'],
+                ['Fmoc removal', '20% piperidine in DMF, 2 &times; 5 min'],
+                ['Wash', 'DMF, 5 &times;'],
+                ['Couple', '4 eq Fmoc-AA, 3.8 eq HBTU, 8 eq DIPEA, 30&ndash;60 min (or 4 eq each DIC and Oxyma, no base)'],
+                ['Wash', 'DMF, 5 &times;'],
+                ['Cap (optional)', 'Ac<sub>2</sub>O / DIPEA in DMF, 10 min'],
+                ['Final wash', 'DMF, then DCM, then dry'],
+                ['Cleave', '95:2.5:2.5 TFA/TIPS/water, 2&ndash;3 h; longer with several Arg'],
+                ['Work up', 'cold ether, centrifuge, wash, freeze-dry']
+              ]),
+              sub('Default building blocks'),
+              p('<code>Arg(Pbf)</code> &middot; <code>Asn(Trt)</code> &middot; <code>Asp(OtBu)</code> or <code>Asp(OMpe)</code> &middot; <code>Cys(Trt)</code> &middot; <code>Gln(Trt)</code> &middot; <code>Glu(OtBu)</code> &middot; <code>His(Trt)</code> &middot; <code>Lys(Boc)</code> &middot; <code>Ser(tBu)</code> &middot; <code>Thr(tBu)</code> &middot; <code>Trp(Boc)</code> &middot; <code>Tyr(tBu)</code>. Everything else needs no side-chain group.'),
+              sub('Orthogonal handles'),
+              p('<code>Lys(Mtt)</code> 1% TFA/DCM &middot; <code>Lys(Dde)</code> or <code>Lys(ivDde)</code> 2&ndash;4% hydrazine &middot; <code>Lys(Alloc)</code> and <code>Asp(OAll)</code> Pd(PPh<sub>3</sub>)<sub>4</sub>/PhSiH<sub>3</sub> &middot; <code>Cys(Acm)</code> I<sub>2</sub> &middot; <code>Cys(StBu)</code> or <code>Cys(SIT)</code> reduction &middot; 2-chlorotrityl resin 1&ndash;2% TFA/DCM.'),
+              sub('Mass shifts'),
+              p('+16 Met oxide &middot; +42 acetyl &middot; +56 tBu adduct &middot; +67 piperidide (aspartimide) &middot; +99 guanidinylation &middot; +222 Fmoc &middot; +252 Pbf &middot; &minus;17 pyroglutamate &middot; &minus;18 dehydration &middot; &minus;2 disulfide.'),
+              sub('Red flags in a sequence'),
+              p('Asp-Gly (aspartimide) &middot; Pro or Gly at position 2 (DKP) &middot; Cys or His (racemisation) &middot; three or more Arg (long cleavage, Trp alkylation) &middot; runs of Val/Ile/Leu/Ala (aggregation) &middot; N-terminal Gln (pyroglutamate).'),
+              co('summary', 'The three questions to ask about any step', '<ol><li>What is the electrophile, and what made it electrophilic?</li><li>What else in the molecule could attack it?</li><li>What is the leaving group, and where does it go?</li></ol>Almost every side reaction in this course is the answer to question 2.')
+            ]
+          },
+          {
+            id: 'further',
+            title: 'Where to go next',
+            blocks: [
+              p('Reading, in the order that is actually useful:'),
+              ul([
+                '<strong>Chan &amp; White, <em>Fmoc Solid Phase Peptide Synthesis: A Practical Approach</em>.</strong> The procedures book. Everything in the lab manual traces back to it.',
+                '<strong>Isidro-Llobet, &Aacute;lvarez &amp; Albericio, &ldquo;Amino acid-protecting groups&rdquo;, <em>Chem. Rev.</em> 2009, 109, 2455.</strong> The protecting-group reference.',
+                '<strong>The group&rsquo;s own papers.</strong> Sustainable SPPS and post-linear modification in NBP (<a href="https://doi.org/10.1039/d5ob01890k">DOI 10.1039/d5ob01890k</a>); on-resin macrocyclisation and late-stage functionalisation with 5-iodotriazoles (<a href="https://doi.org/10.1021/acs.orglett.5c03507">DOI 10.1021/acs.orglett.5c03507</a>); diyne-girder stapled p53 peptides for MDM2 (<a href="https://doi.org/10.1039/d4cb00288a">DOI 10.1039/d4cb00288a</a>). Reading these three tells you what the group actually does with the chemistry in this course.'
+              ]),
+              p('Other courses in this hub: <a href="#/woody/overview">Using Woody</a> for the group&rsquo;s compute server, <a href="#/python/overview">Python for Chemists</a> for automating your analysis, and <a href="#/af3/overview">AlphaFold3</a> or <a href="#/boltz/overview">Boltz-2</a> for modelling the peptides you make.'),
+              co('todo', 'Lab-specific details to add', 'Where the resins and amino acids are kept, which synthesiser the group uses and its protocol names, the local HPLC methods, and the group&rsquo;s own risk assessments. Ask your supervisor, then add them to this lesson so the next person does not have to.')
             ]
           }
         ]
