@@ -88,6 +88,16 @@
   .mechdot{width:26px;height:26px;border-radius:50%;border:1px solid var(--line-strong);background:var(--paper);color:var(--muted);font-size:.78rem}
   .mechdot.past{border-color:var(--teal);color:var(--teal)}
   .mechdot.on{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+  .mechsvg .hit{fill:transparent;stroke:transparent;pointer-events:none}
+  .mechsvg .hitbond{stroke-width:2}
+  .mechsvg.picking .hit{pointer-events:all;cursor:crosshair}
+  .mechsvg.picking .hitatom:hover{fill:var(--teal);fill-opacity:.18}
+  .mechsvg.picking .hitbond:hover{fill:var(--teal);fill-opacity:.2}
+  .mechsvg .hit.picked{fill:var(--teal);fill-opacity:.28}
+  .mechsvg .hit.hint{fill:var(--amber);fill-opacity:.22}
+  .mechprompt{font-size:.9rem;margin:8px 0 0;min-height:1.4em}
+  .mechprompt.ok{color:var(--good)}
+  .mechprompt.warn{color:var(--danger)}
   .mechcap{margin:6px 0 2px;font-weight:600}
   .mechcap .stepno{display:inline-block;color:var(--muted);font-weight:400;font-size:.8rem;margin-right:6px}
   .mechnote{margin:2px 0 8px;font-size:.94rem}

@@ -40,16 +40,20 @@
     return row;
   }
 
-  /* ================================================================= mechanism player */
+  /* ================================================================= mechanism player
+     The learner draws the arrows: click where the electrons come from (a lone pair, a
+     negative charge or a bond), then where they go. Each click is matched against the
+     frame's own arrows, so nothing has to be hard-coded twice. */
   Hub.widget('mech', function (host, props) {
     var m = Hub.mech.list[props.id];
     if (!m) { host.textContent = 'Unknown mechanism: ' + props.id; return; }
-    var i = 0, showArrows = false;
+    var i = 0, found = [], pick = null, wrong = 0, revealed = false;
 
     var box = el('div', { class: 'mechbox' });
     box.appendChild(el('h4', null, m.title));
     box.appendChild(el('p', { class: 'msub' }, m.sub));
     var stage = el('div', { class: 'mechstage' });
+    var prompt = el('p', { class: 'mechprompt noprint' });
     var dots = el('div', { class: 'mechdots' });
     var capEl = el('p', { class: 'mechcap' });
     var noteEl = el('p', { class: 'mechnote' });
@@ -57,27 +61,98 @@
     var bar = el('div', { class: 'mechbar noprint' });
 
     var prev = el('button', { type: 'button', class: 'btn small' }, '&larr; Back');
+    var showBtn = el('button', { type: 'button', class: 'btn small' }, 'Show me');
     var next = el('button', { type: 'button', class: 'btn small primary' }, 'Next step &rarr;');
-    var arrowBtn = el('button', { type: 'button', class: 'btn small' }, 'Show the arrows');
-    prev.onclick = function () { if (i > 0) { i--; showArrows = false; draw(); } };
-    next.onclick = function () { if (i < m.frames.length - 1) { i++; showArrows = false; draw(); } };
-    arrowBtn.onclick = function () { showArrows = !showArrows; draw(); };
-    bar.appendChild(prev); bar.appendChild(arrowBtn); bar.appendChild(next);
+    prev.onclick = function () { if (i > 0) { i--; reset(); } };
+    next.onclick = function () { if (i < m.frames.length - 1) { i++; reset(); } };
+    showBtn.onclick = function () {
+      revealed = !revealed;
+      if (revealed) found = m.frames[i].arrows.map(function (x, k) { return k; });
+      else { found = []; wrong = 0; }
+      pick = null; draw();
+    };
+    bar.appendChild(prev); bar.appendChild(showBtn); bar.appendChild(next);
 
-    box.appendChild(stage); box.appendChild(dots); box.appendChild(capEl);
+    box.appendChild(stage); box.appendChild(prompt); box.appendChild(dots); box.appendChild(capEl);
     box.appendChild(noteEl); box.appendChild(askBox); box.appendChild(bar);
     host.appendChild(box);
 
+    function reset() { found = []; pick = null; wrong = 0; revealed = false; draw(); }
+    function targets() {
+      return m.frames[i].arrows.map(function (ar) {
+        return { s: Hub.mech.hitId(ar.from), t: Hub.mech.hitId(ar.to) };
+      });
+    }
+    function ghosts() {
+      var out = [];
+      m.frames[i].arrows.forEach(function (ar) {
+        [ar.from, ar.to].forEach(function (tok) {
+          if (typeof tok === 'string' && tok.indexOf('~') > 0) out.push(tok.split('~'));
+        });
+      });
+      return out;
+    }
+    function say(text, kind) { prompt.className = 'mechprompt noprint' + (kind ? ' ' + kind : ''); prompt.innerHTML = text; }
+
+    function click(id) {
+      var T = targets();
+      if (!pick) {
+        var isSource = T.some(function (t, k) { return t.s === id && found.indexOf(k) < 0; });
+        pick = id;
+        draw();
+        say(isSource ? 'Good start. Now click where those electrons end up.'
+          : 'Now click where those electrons end up. (Arrows start at a lone pair, a negative charge or a bond.)',
+          isSource ? 'ok' : '');
+        return;
+      }
+      var from = pick, to = id;
+      pick = null;
+      var hit = -1, reversed = false;
+      T.forEach(function (t, k) {
+        if (found.indexOf(k) >= 0) return;
+        if (t.s === from && t.t === to) hit = k;
+        else if (t.s === to && t.t === from) reversed = true;
+      });
+      if (hit >= 0) {
+        found.push(hit);
+        wrong = 0;
+        draw();
+        if (found.length === T.length) {
+          say(T.length > 1 ? 'Both arrows right. That is the step.' : 'That is the arrow.', 'ok');
+        } else {
+          say('Right &ndash; ' + found.length + ' of ' + T.length + '. Keep going.', 'ok');
+        }
+        return;
+      }
+      wrong++;
+      draw();
+      if (reversed) say('Nearly: the arrow goes the other way. Electrons flow <em>from</em> the lone pair or bond <em>to</em> where they end up.', 'warn');
+      else if (wrong >= 2) say('Not that one. The places an arrow can start are highlighted &ndash; try one of those.', 'warn');
+      else say('Not that one. Ask yourself what the richest pair of electrons is, and what the best electrophile is.', 'warn');
+    }
+
     function draw() {
-      var f = m.frames[i];
+      var f = m.frames[i], T = targets(), total = T.length;
       stage.innerHTML = '';
-      stage.appendChild(Hub.mech.render(f.mol, f.arrows, { hideArrows: !showArrows }));
+      var shown = f.arrows.filter(function (x, k) { return found.indexOf(k) >= 0; });
+      var svg = Hub.mech.render(f.mol, shown, { ghosts: ghosts() });
+      stage.appendChild(svg);
+      var interactive = total > 0 && found.length < total;
+      if (interactive) {
+        svg.classList.add('picking');
+        Array.prototype.forEach.call(svg.querySelectorAll('[data-hit]'), function (n) {
+          var id = n.getAttribute('data-hit');
+          if (pick === id) n.classList.add('picked');
+          if (wrong >= 2 && T.some(function (t, k) { return t.s === id && found.indexOf(k) < 0; })) n.classList.add('hint');
+          n.onclick = function (e) { e.preventDefault(); click(id); };
+        });
+      }
       dots.innerHTML = '';
       m.frames.forEach(function (fr, k) {
         var d = el('button', { type: 'button', class: 'mechdot' + (k === i ? ' on' : '') + (k < i ? ' past' : ''),
           title: fr.caption.replace(/<[^>]*>/g, '') });
         d.textContent = k + 1;
-        d.onclick = function () { i = k; showArrows = false; draw(); };
+        d.onclick = function () { i = k; reset(); };
         dots.appendChild(d);
       });
       capEl.innerHTML = '<span class="stepno">Step ' + (i + 1) + ' of ' + m.frames.length + '</span> ' + f.caption;
@@ -97,10 +172,14 @@
       }
       prev.disabled = i === 0;
       next.disabled = i === m.frames.length - 1;
-      arrowBtn.style.display = m.frames[i].arrows.length ? '' : 'none';
-      arrowBtn.innerHTML = showArrows ? 'Hide the arrows' : 'Show the arrows';
+      showBtn.style.display = total ? '' : 'none';
+      showBtn.innerHTML = revealed ? 'Let me try' : 'Show me';
+      if (!total) say('No arrows in this step &ndash; read it and move on.');
+      else if (found.length === total) { if (revealed) say('These are the arrows. Press &ldquo;Let me try&rdquo; to draw them yourself.'); }
+      else if (!pick) say('<strong>Your turn.</strong> Click where the electrons come from (a lone pair, a negative charge or a bond), then where they go. ' +
+        (total > 1 ? total + ' arrows.' : '1 arrow.'));
     }
-    draw();
+    reset();
   });
 
   /* ================================================================= the SPPS cycle */
